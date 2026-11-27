@@ -1,0 +1,18 @@
+{
+  "n_certified_ideal_bad_packets": 3,
+  "packets": [
+    {
+      "file": "screen_S3R4n3_t-1_0002296.json",
+      "sha256": "cf5477f1c721d6824ef6089eda1f61b6e2b3af8980e83da9c85849d64f79c010"
+    },
+    {
+      "file": "screen_S3R4n3_t-1_0002699.json",
+      "sha256": "e7f3ae66ac86fa4c23b9bf005f5df1eec8c4ad66e9d2ac610849752983da13ad"
+    },
+    {
+      "file": "confirmation_S3R4n3_t-1_0000233.json",
+      "sha256": "6a404438618fdf28df2de3c8dca5638afce84ed8606ac41b864567c619fe83dd"
+    }
+  ],
+  "scope": "Every positive case exported, no synthetic fixtures or cherry-picked cases; zero means no certified positives in fixed selected sets, not universal sufficiency."
+}

@@ -1,0 +1,26 @@
+{
+  "n_positive_action_witnesses": 4,
+  "checks": [
+    {
+      "file": "S3R4n3_t-1_0001477_a1.json",
+      "sha256": "b3488891cee697fd8d9d19f5a26c07dad150050a278ca944543811563529b773",
+      "exact_marginals_and_strict_wrong_winner_pass": true
+    },
+    {
+      "file": "S3R4n3_t-1_0001965_a0.json",
+      "sha256": "f6061dd0a6230144eaca9187ee2220836114a32f15914e02e97487bd34c8e9c0",
+      "exact_marginals_and_strict_wrong_winner_pass": true
+    },
+    {
+      "file": "S3R4n3_t0_0003825_a0.json",
+      "sha256": "56d0d5e8c45ab7410992273cb3fa7a37cf5bf7154dd9e91bae35790c375b1191",
+      "exact_marginals_and_strict_wrong_winner_pass": true
+    },
+    {
+      "file": "S3R4n3_t0_0003825_a2.json",
+      "sha256": "7ab6b2d8c818a54dc1a7fab1b992e8f3d2bb3492cee052b333792c4dbc56b1d3",
+      "exact_marginals_and_strict_wrong_winner_pass": true
+    }
+  ],
+  "scope": "Independent algebra-only witness check; policy/payoff correctness comes from separate manual replay; external audit pending."
+}

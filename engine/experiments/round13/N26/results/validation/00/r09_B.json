@@ -1,0 +1,141 @@
+{
+  "method": "B",
+  "actual_method": "B",
+  "target": "bid L on uniform structural F",
+  "address_prefix": [
+    2440000000,
+    20054,
+    0,
+    9
+  ],
+  "pilot_batches": 8,
+  "effective_M": 128,
+  "pilot_seconds": 0.10840900000039255,
+  "main_seconds": 0.04099580000183778,
+  "sampler_seconds": 0.14956179999717278,
+  "pilot_cap_hit": false,
+  "resets": 0,
+  "fallbacks": 0,
+  "ess": 3.263814989443753,
+  "max_weight": 0.31954518081807715,
+  "unique_proposals": 128,
+  "unique_output_worlds": 3,
+  "unique_output_indices": 3,
+  "resampling_u": 0.9212591373365441,
+  "K": 16,
+  "stage": "validation",
+  "g": 0,
+  "round_index": 9,
+  "hero": 0,
+  "info": {
+    "seat": 0,
+    "n_players": 4,
+    "dealer": 1,
+    "n_cards": 4,
+    "trump": -1,
+    "hand": 618475290624,
+    "bids": [
+      [
+        2,
+        0
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "tricks_won": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "current_trick": [
+      [
+        1,
+        18
+      ],
+      [
+        2,
+        32
+      ],
+      [
+        3,
+        11
+      ]
+    ],
+    "history": [
+      [
+        2,
+        42
+      ],
+      [
+        3,
+        49
+      ],
+      [
+        0,
+        40
+      ],
+      [
+        1,
+        29
+      ],
+      [
+        3,
+        14
+      ],
+      [
+        0,
+        20
+      ],
+      [
+        1,
+        24
+      ],
+      [
+        2,
+        8
+      ],
+      [
+        1,
+        18
+      ],
+      [
+        2,
+        32
+      ],
+      [
+        3,
+        11
+      ]
+    ],
+    "trick_winners": [
+      3,
+      1
+    ],
+    "voids": [
+      0,
+      8,
+      2,
+      2
+    ],
+    "phase": 1,
+    "cards_left_counts": [
+      2,
+      1,
+      1,
+      1
+    ]
+  },
+  "legal": 618475290624,
+  "raw_sha256": "be595e15a82bf59c8376a2c159bab128c43f7a157468dcbc4eceacab70bd9591"
+}

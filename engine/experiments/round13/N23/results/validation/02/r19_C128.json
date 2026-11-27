@@ -1,0 +1,48 @@
+{
+  "requested_method": "C",
+  "actual_method": "C",
+  "target": "bid-L on uniform structural F",
+  "requested_M": 128,
+  "effective_M": 128,
+  "K": 16,
+  "fallbacks": 0,
+  "resets": 0,
+  "ess": 15.816294004048629,
+  "max_weight": 0.1189234992535328,
+  "proposal_distinct_worlds": 128,
+  "selected_distinct_indices": 12,
+  "selected_distinct_worlds": 12,
+  "resampling_u": 0.9065311650965328,
+  "sampler_sec": 0.010349399999540765,
+  "proposal_sec": 0.009392799998749979,
+  "likelihood_sec": 0.000873099997988902,
+  "resampling_sec": 8.299999899463728e-05,
+  "search_sec": 0.007637800001248252,
+  "proposal_address": [
+    2420000000,
+    20051,
+    2,
+    19,
+    0
+  ],
+  "resample_address": [
+    2420000000,
+    20051,
+    2,
+    19,
+    1
+  ],
+  "search_action_values": {
+    "7": 70.0,
+    "34": 56.0,
+    "39": 28.0
+  },
+  "stage": "validation",
+  "g": 2,
+  "hero": 2,
+  "round_index": 19,
+  "original_n": 8,
+  "utc": "2026-11-23T20:30:14.020186+00:00",
+  "snapshot_sha256": "5ea46f6b8d4ac38a1579062691740ef3939038cb6417507f37cd47d2e132f3cd",
+  "raw_sha256": "940db049f0cc081e226838c8437d3a813d297a8eae706ebd239fd4ee097fccef"
+}

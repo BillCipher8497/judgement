@@ -1,0 +1,172 @@
+{
+  "method": "C",
+  "actual_method": "C",
+  "target": "bidL on structuralF",
+  "clock": "process_time",
+  "address_prefix": [
+    2530000000,
+    20056,
+    2,
+    19
+  ],
+  "pilot_batches": 9,
+  "effective_M": 144,
+  "pilot_seconds": 0.109375,
+  "main_seconds": 0.09375,
+  "sampler_seconds": 0.203125,
+  "sampler_cpu_seconds": 0.203125,
+  "sampler_wall_seconds": 3.0038191999992705,
+  "pilot_wall_seconds": 1.1400689000001876,
+  "main_wall_seconds": 1.8355401000007987,
+  "pilot_cap_hit": false,
+  "resets": 0,
+  "fallbacks": 0,
+  "ess": 4.084182238144149,
+  "max_weight": 0.4199589559924611,
+  "unique_proposals": 144,
+  "unique_output_worlds": 7,
+  "unique_output_indices": 7,
+  "resampling_u": 0.2897891142223248,
+  "K": 16,
+  "stage": "calibration",
+  "g": 2,
+  "round_index": 19,
+  "hero": 2,
+  "info": {
+    "seat": 2,
+    "n_players": 4,
+    "dealer": 3,
+    "n_cards": 8,
+    "trump": -1,
+    "hand": 261,
+    "bids": [
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        3,
+        0
+      ]
+    ],
+    "tricks_won": [
+      1,
+      0,
+      4,
+      0
+    ],
+    "current_trick": [],
+    "history": [
+      [
+        0,
+        25
+      ],
+      [
+        1,
+        24
+      ],
+      [
+        2,
+        20
+      ],
+      [
+        3,
+        16
+      ],
+      [
+        0,
+        41
+      ],
+      [
+        1,
+        45
+      ],
+      [
+        2,
+        50
+      ],
+      [
+        3,
+        49
+      ],
+      [
+        2,
+        23
+      ],
+      [
+        3,
+        14
+      ],
+      [
+        0,
+        13
+      ],
+      [
+        1,
+        15
+      ],
+      [
+        2,
+        11
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        1,
+        7
+      ],
+      [
+        2,
+        37
+      ],
+      [
+        3,
+        33
+      ],
+      [
+        0,
+        42
+      ],
+      [
+        1,
+        30
+      ]
+    ],
+    "trick_winners": [
+      0,
+      2,
+      2,
+      2,
+      2
+    ],
+    "voids": [
+      4,
+      0,
+      0,
+      0
+    ],
+    "phase": 1,
+    "cards_left_counts": [
+      3,
+      3,
+      3,
+      3
+    ]
+  },
+  "legal": 261,
+  "raw_sha256": "2bdf7e9aa1622f5a6d0aa99d8f833ebed369a5802a2ae6b15fbcbed38e76ed11"
+}

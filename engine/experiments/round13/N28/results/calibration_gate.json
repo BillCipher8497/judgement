@@ -1,0 +1,28 @@
+{
+  "clock": "process_time",
+  "sampler_ratio": {
+    "mean": 1.0325166555615284,
+    "lower": 0.9237454651835535,
+    "upper": 1.1412878459395033,
+    "n": 8,
+    "CI": "paired source-game t95%df7, nominal on shared-load host"
+  },
+  "wall_sampler_ratio": {
+    "mean": 1.0634916721636312,
+    "lower": 0.8379268386455134,
+    "upper": 1.289056505681749,
+    "n": 8,
+    "CI": "paired source-game t95%df7, nominal on shared-load host"
+  },
+  "C_minus_B_output_diversity": {
+    "mean": -2.36875,
+    "lower": -3.674262129210523,
+    "upper": -1.063237870789477,
+    "n": 8,
+    "CI": "paired source-game t95%df7, nominal on shared-load host"
+  },
+  "pilot_cap_hits": 0,
+  "timing_gate_pass": true,
+  "cpu_gate_pass": true,
+  "policy_games_authorized": false
+}

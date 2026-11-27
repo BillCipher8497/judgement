@@ -1,0 +1,82 @@
+{
+  "selected_M": 128,
+  "equal_sampler_time_gate": false,
+  "results": {
+    "source_ratios": [
+      0.7534756419655739,
+      0.3250504099096872,
+      0.243622535545562,
+      0.6285591951893487,
+      0.6538015471530222,
+      1.4142462921599421,
+      0.44515759315693815,
+      0.7923552782898495
+    ],
+    "sampler_ratio": {
+      "mean": 0.6570335616712405,
+      "lower": 0.35266513749254386,
+      "upper": 0.9614019858499372,
+      "n": 8,
+      "CI": "paired source-game t95%df7, SciPy ppf; secondary unless primary"
+    },
+    "C_minus_B": {
+      "selected_distinct_worlds": {
+        "mean": -3.40625,
+        "lower": -4.1823283032455505,
+        "upper": -2.6301716967544495,
+        "n": 8,
+        "CI": "paired source-game t95%df7, SciPy ppf; secondary unless primary"
+      },
+      "ess_fraction": {
+        "mean": -0.12209908724310733,
+        "lower": -0.2370200490068849,
+        "upper": -0.007178125479329792,
+        "n": 8,
+        "CI": "paired source-game t95%df7, SciPy ppf; secondary unless primary"
+      },
+      "max_weight": {
+        "mean": 0.20214053546323346,
+        "lower": 0.15385865391793493,
+        "upper": 0.25042241700853196,
+        "n": 8,
+        "CI": "paired source-game t95%df7, SciPy ppf; secondary unless primary"
+      },
+      "sampler_sec": {
+        "mean": -0.023869364999200116,
+        "lower": -0.04444203661866078,
+        "upper": -0.003296693379739455,
+        "n": 8,
+        "CI": "paired source-game t95%df7, SciPy ppf; secondary unless primary"
+      },
+      "search_sec": {
+        "mean": 1.0582499544398212e-05,
+        "lower": -0.0026366289722108407,
+        "upper": 0.0026577939712996374,
+        "n": 8,
+        "CI": "paired source-game t95%df7, SciPy ppf; secondary unless primary"
+      },
+      "total_sec": {
+        "mean": -0.023858782499655718,
+        "lower": -0.046547764102931544,
+        "upper": -0.001169800896379889,
+        "n": 8,
+        "CI": "paired source-game t95%df7, SciPy ppf; secondary unless primary"
+      },
+      "proposal_distinct_worlds": {
+        "mean": -112.26875,
+        "lower": -124.5168118871342,
+        "upper": -100.0206881128658,
+        "n": 8,
+        "CI": "paired source-game t95%df7, SciPy ppf; secondary unless primary"
+      }
+    }
+  },
+  "primary": {
+    "mean": -3.40625,
+    "lower": -4.1823283032455505,
+    "upper": -2.6301716967544495,
+    "n": 8,
+    "CI": "paired source-game t95%df7, SciPy ppf; secondary unless primary"
+  },
+  "scope": "Equal-time only if independent timing gate passes; otherwise unequal-time diagnostic. No game policy performance."
+}

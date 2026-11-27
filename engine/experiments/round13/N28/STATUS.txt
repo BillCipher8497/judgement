@@ -1,0 +1,35 @@
+2026-11-23T23:16:50.4088823+00:00 PREDECLARED: newCPU-time estimand, NOTwall matching. Independentpilot0.100processCPU seconds,batches16,max2048,freshfixedNmain,K16,B L vs C L/q.8calibration+16independentvalidation, primaryCPUratio/gatesfixed; wallsecondaryreportedseparately. NO policygames evenifCPUgatespass; no changeN26 gates. Fresh2530M/2540M domain0x4e58 beforedraws. Oneworker,sourcefreeze/read-onlyolddependencies, allnewlocalpendingexternal. Preflightfreshstop 2026-11-23T23:36:50.4088823+00:00; command root bounded_job.py N28/preflight.py viafullworkspacepaths.
+2026-11-23T23:24:59.5121147+00:00 SeedpreflightPASS384roots/2304states,0collisions against498486addresses/2991021states and0integerbasehits. Run deterministicCPU-v-wallclock/phasecontrols, then freezesources+models beforefirstdraw. Fixed8cal+16val,CPUprimary/wallsecondary, NOgames. Freshhardstop 2026-11-24T00:09:59.5121147+00:00; perdecision/sourcecheckpoints. Commands root N28/self_check.py then bounded_job.py N28/run.py viafullpaths. Oneworker/localpendingexternal/no oldedits/commit/push.
+2026-11-23T23:25:37.961155+00:00 calibration source1/8 complete
+2026-11-23T23:25:58.725136+00:00 calibration source2/8 complete
+2026-11-23T23:26:21.783072+00:00 calibration source3/8 complete
+2026-11-23T23:26:34.743106+00:00 calibration source4/8 complete
+2026-11-23T23:27:06.352892+00:00 calibration source5/8 complete
+2026-11-23T23:27:31.384220+00:00 calibration source6/8 complete
+2026-11-23T23:28:21.987499+00:00 calibration source7/8 complete
+2026-11-23T23:29:07.555213+00:00 calibration source8/8 complete
+2026-11-23T23:29:26.339705+00:00 calibration CPU gate True: {'mean': 1.0325166555615284, 'lower': 0.9237454651835535, 'upper': 1.1412878459395033, 'n': 8, 'CI': 'paired source-game t95%df7, nominal on shared-load host'}
+2026-11-23T23:29:57.492696+00:00 validation source1/16 complete
+2026-11-23T23:30:29.799096+00:00 validation source2/16 complete
+2026-11-23T23:31:10.213229+00:00 validation source3/16 complete
+2026-11-23T23:31:39.671738+00:00 validation source4/16 complete
+2026-11-23T23:32:15.962850+00:00 validation source5/16 complete
+2026-11-23T23:32:47.660363+00:00 validation source6/16 complete
+2026-11-23T23:33:35.802087+00:00 validation source7/16 complete
+2026-11-23T23:33:51.420144+00:00 validation source8/16 complete
+2026-11-23T23:34:01.100056+00:00 validation source9/16 complete
+2026-11-23T23:34:08.477900+00:00 validation source10/16 complete
+2026-11-23T23:34:19.953839+00:00 validation source11/16 complete
+2026-11-23T23:34:29.620210+00:00 validation source12/16 complete
+2026-11-23T23:34:42.078010+00:00 validation source13/16 complete
+2026-11-23T23:34:52.840559+00:00 validation source14/16 complete
+2026-11-23T23:35:07.719936+00:00 validation source15/16 complete
+2026-11-23T23:35:21.032477+00:00 validation source16/16 complete
+2026-11-23T23:35:24.955073+00:00 validation CPU gate True: {'mean': 1.0330654877262684, 'lower': 0.9466582008189575, 'upper': 1.1194727746335793, 'n': 16, 'CI': 'paired source-game t95%df15, nominal on shared-load host'}
+2026-11-23T23:36:37.0495102+00:00 Main24sources complete. CPUcalpass1.03251666[0.92374547,1.14128785],n8; CPUvalpass1.03306549[0.94665820,1.11947277],n16,95t. Independent rawdensity/weights/savedN/firstness/CPU-CI adapter + separatewall-CI/unit/address audit now. Legacyreader gamesgate field is renamedCPUgates andexplicitpolicy_games_authorized=False; any legacylog wording does NOTauthorizegames. Freshhardstop 2026-11-24T00:21:37.0495102+00:00; command root bounded_job.py N28/verify.py viafullpaths. Oneworker,no oldedits/localpendingexternal.
+2026-11-23T23:38:03.721778+00:00 N28 CPU reader timing check complete; games gate=True
+2026-11-23T23:38:03.914884+00:00 CPU raw and separate wall-time audit complete; NO policy games
+2026-11-23T23:38:04.2366402+00:00 Scientificstagecomplete, separateCPU/raw/firstness andwallunit/CIs pass. BothCPUgatesonly; policygamesNOTauthorized. Sessionreport/test/ready-for-review closure follows.
+
+2026-11-23T23:47:05.195432+00:00 READY-FOR-REVIEW. calibration CPU C/B 1.0325167 [0.92374547, 1.1412878], n=8, paired source-game t95%, gate=True, wall C/B 1.0634917 [0.83792684, 1.2890565], n=8, paired source-game t95%; validation CPU C/B 1.0330655 [0.9466582, 1.1194728], n=16, paired source-game t95%, gate=True, wall C/B 1.0726605 [0.93523383, 1.2100872], n=16, paired source-game t95% Sources/scripts/raw/results/independent receipts retained in task folder; report source session20261123d/finish.py. Exact commands/stops above. No publication/commit/push; pending Claude external. Engine 283 passed, 1 skipped in 71.68s (0:01:11),wall73.8441246s; scientific checks separate.
+2026-11-27T17:01:57.010452+00:00 CLARIFICATION (Claude external audit): the earlier field 'games gate=True' means the CPU gates passed; it authorized NO policy games. CPU-matched, not wall-matched.

@@ -1427,3 +1427,98 @@ free-potential optimizer reached 0.174416047921740 — lower bound < infimum <
 numerical upper, agreeing to eleven decimals across three independent code paths.
 The context is action-indifferent by selection; N17 tests whether zero regret
 survives when actions genuinely differ in value.
+
+## M20 — Exact holder-marginal error radii on fixed decision contexts
+
+**External verdict (Claude, 2026-11-27): VALIDATED-with-changes.** Re-derived by hand and all 224 radii recomputed with an independent exact simplex (77 infinite / 9 zero / 138 positive finite; 15 allow strict reversal). Required qualifications: (i) the setting is two-action (all N12 tables have two columns; more actions need a minimum over inferior actions); (ii) key S2R4n2_t-1/161 has radius 0 **and** admits a strict reversal, so '5/22' is the minimum over positive radii only; (iii) any finite radius is at most 1. The radius is a sufficient safety condition and the infimum (not necessarily attained) distance to a strict reversal. See CLAUDE_AUDIT_2026-11-27.md.
+
+**Status: exact certificates separately checked by Codex, pending external audit (2026-11-23).**
+This is an application of standard finite LP duality, not a novelty claim.
+N20 closes the missing global-optimality certificate in N19: all 448 endpoints
+now have exact primal/dual feasibility and zero gaps; old values are unchanged.
+N21 minimizes epsilon subject to q>=0, sum q=1, |Mq-b|<=epsilon and
+E_q[g]<=0, where g is the true-better minus inferior action payoff vector.
+All 224 declared contexts have separate exact verification. There are 77
+pointwise-strict-dominance infinite radii, nine zero radii and 138 positive
+finite radii. With at least one negative g entry, the tie radius is the
+infimum distance to strict reversal, not necessarily strict reversal at the
+boundary. Only 15 contexts permit strict reversal under any structural belief;
+the remaining 209 are pointwise weak/strict dominance cases. Minimum positive
+strict-reversal radii are 5/22 smallNT,1/20 largeTR,1/4 largeNT; smallTR none.
+No sampling CI or full-game/general-population guarantee. See round13/N21
+BOUND_PENDING_EXTERNAL.md, RESULTS.md and the complete certificates. Model
+screening is separate, numerically buffered, sufficient only, and carries all
+optimizer-only CIs/nulls in N21 RESULTS; it is not a learned calibration theorem.
+
+## M21 — Exact marginal-preserving inferior-action witnesses with private continuation
+
+**External verdict (Claude, 2026-11-27, first session): witnesses VERIFIED.** All four witnesses replayed in exact rational arithmetic with zero marginal mismatches, strict unique inferior preference and regrets 60/31, 6/13, 341/67, 473/67; all 25 margin LPs carry zero-gap primal/dual certificates. Scope: fixed private-TA continuation, payoff tables checked by invariants not re-derived from the engine. See CLAUDE_AUDIT_2026-11-27.md (N22).
+
+**Status: exact finite witnesses separately replayed by Codex, pending external audit (2026-11-23).**
+N22 fixes private TA for all future moves after forcing the current hero card,
+including hero future choices. Of 64 fixed known three-card contexts,19 have
+unequal true action values. Three admit an arbitrary structural belief with
+exactly true holder marginals that uniquely selects a truly inferior action.
+Four action witnesses have exact true regrets60/31,6/13,341/67,473/67.
+All64reachsupports/113060integerpayoffs/25marginLPs were separately checked,
+then all four full-world witnesses checked algebraically without game/optimizer
+imports. This disproves a universal extension of one-step marginal sufficiency
+to this fixed private continuation, not a causal horizon comparison, an optimal
+private-BR theorem, product-family failure, neural gain or prevalence claim.
+No sampling CI applies. N24's128numerical product-oracle candidates decode zero
+regret; solver/residual/tie flags remain and no exact ideal projection theorem
+is claimed. See round13/N22 RESULTS/witnesses and N24 RESULTS.
+
+## M22 — Finite entropy-to-decision certificates for the product oracle
+
+**External verdict (Claude, 2026-11-27): VALIDATED-with-changes.** Every step checked: for exactly feasible q, 0 <= KL(p*||Q_theta) <= log Z - theta.b - H(q) = G for any finite theta; Pinsker (natural log) gives TV <= sqrt(G/2); a contrast's error is at most its range times TV; lo > 0 and 2 lo^2 > range^2 G certifies its sign under p*. Two assumptions must be stated: (1) action values are linear in the belief over a FIXED payoff table (a belief-adaptive continuation breaks the argument); (2) the Pythagorean link KL(P||Q_theta)=KL(P||p*)+KL(p*||Q_theta) makes p* the closure of the I-projection (Csiszar). Independent 400-bit integer exp/ln reproduces all 64 bounds. See CLAUDE_AUDIT_2026-11-27.md (N25).
+
+**Status: exact feasible/interval certificates separately checked by Codex,
+pending external audit, 2026-11-23.** Standard entropy duality/Pinsker, no novelty.
+For exact moment-matching q and maximum-entropy p*, finite theta gives
+KL(p*||Qtheta)<=logZ-theta.b-H(q). The contrast error is at most its full
+range times sqrt(gap/2). Directed exp/ln enclosures and exact Fraction arithmetic
+verify positivity and the squared separation inequality without rounded sqrt.
+All19decision-relevant contexts of the fixed64N22keys exclude every truly
+inferior action at p*. All45true-action-indifferent contexts are separate.
+Thirteen fixed reconstructions fell back to trueP; all attempts retained.
+Separate75digit calculations/feasible checks pass versus100digit primary;
+both share Decimal correctly-rounded primitives, not independent transcendental
+implementations. No old N24 flag or fit changed. No samplingCI for complete
+finite bounds, no universal product-sufficiency/neural/52-card gain theorem.
+See round13/N25/BOUND_PENDING_EXTERNAL.md,RESULTS,raw64certificates and reader.
+
+## M23 — Fresh-key finite ideal-product decision diagnostics
+
+**External verdict (Claude, 2026-11-27): VALIDATED.** Certificate logic re-derived (as M22, holds with zeros in p*, no finite-theta attainment needed); 100 safe / 3 inferior / 0 uncertified recomputed with independent enclosures. In all three positives the ideal decision is fully determined, so the ideal regrets 70/67, 10/29, 20/59 are exact. See CLAUDE_AUDIT_2026-11-27.md (N27).
+
+**Status: exact tables/certificates separately checked by Codex, pending external audit (23 November 2026).**
+All 256 fresh selected keys completed: 103 decision-relevant, 153 indifferent, 100 certified safe, 3 certified ideal-inferior preferences and 0 uncertified. Numerical wrong choices: 3.
+These are complete selected finite toy subsets on2470M/2480M disjoint selector
+roots, excluding earlier N11/N6 payoff keys, not fresh chance or held hands.
+All463102integer payoffs/manual supports and
+256forwards/certificate classes pass separate checks.
+Inherited M22 entropy/Pinsker assumptions remain pending external. A positive
+inferior-action separation excludes every truly optimal action under the ideal
+max-entropy belief; its regret lower bound is the smallest gap among inferior
+actions, not the numerical chosen-action regret. All uncertified/indifferent
+and failed stage replications are retained. No samplingCI on exact values,
+population prevalence, neural/game-score benefit or universal sufficiency claim.
+See round13/N27/PROTOCOL.md,RESULTS.md and full exact certificate records.
+
+## M24 — Known-witness constructive objective/family controls
+
+**External verdict (Claude, 2026-11-27): VALIDATED-with-changes.** Tilt stays in the unary family; positive certified contrast implies correct decision; mixtures preserve marginals linearly. Required: (a) two of the three joint-mixture successes in the fixed grid are the lambda=1 identity endpoint (genuine sub-1 mixtures exist post hoc at ~0.789 and ~0.706); (b) unary 2/3 holds along the predeclared posterior-world direction only, not for the product family (233 admits an off-posterior repair post hoc); (c) inputs are N27's witnesses. See CLAUDE_AUDIT_2026-11-27.md (N29).
+
+**Status: verified numerically with exact feasibility and interval certificates; separately checked by Codex, pending external audit (23Nov2026).**
+2/3 known witnesses have a finite unary-product repair in the fixed grid; 3/3 have an exact-marginal-preserving joint-mixture repair. Each unary candidate is a finite holder-potential tilt in the same
+capacity-conditioned product family; certified strict true-optimal versus all
+inferior contrasts establish feasible correct decisions on the known contexts,
+not globally minimal distortion or universal expressivity. Each exact joint
+mixture of the N27 entropy primal and trueP preserves all true holder moments;
+strict ranking is checked with exact fractions. Separate65digit enclosures
+versus80digit primary cover unary moments/KL/value signs. Shared Decimal
+primitive and N27 payoff/dual-closure assumptions await external review.
+These are privileged targeted controls, not fresh samples/learning/game gains.
+No samplingCI on deterministic bounds, no population/52card/novelty claim.
+See round13/N29 PROTOCOL/RESULTS and all16unary/21joint records.

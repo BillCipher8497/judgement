@@ -1,0 +1,47 @@
+{
+  "action_index": 1,
+  "true_regret_exact": "10",
+  "certificate": {
+    "floating_success": true,
+    "floating_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "certified": true,
+    "reason": "exact optimum",
+    "reconstruction": "bounded-denominator proposal",
+    "primal": {
+      "18": "1/6",
+      "19": "1/3",
+      "21": "1/6",
+      "23": "1/3"
+    },
+    "dual": [
+      "0",
+      "-10",
+      "-10",
+      "0",
+      "0",
+      "-10",
+      "-10",
+      "0",
+      "-10",
+      "0",
+      "0",
+      "-10",
+      "0",
+      "0",
+      "0",
+      "0",
+      "10",
+      "10",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "-1"
+    ],
+    "objective_exact": "0",
+    "floating_objective": 0.0
+  },
+  "maximum_unique_winner_margin_exact": "-10",
+  "classification": "excluded from top"
+}

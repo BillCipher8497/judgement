@@ -1,0 +1,59 @@
+{
+  "utc": "2026-11-23T17:37:05.178351+00:00",
+  "summaries": {
+    "S2R4n2_t0": {
+      "n_contexts": 54,
+      "reach": 231,
+      "n_certified": 54,
+      "n_infinite": 33,
+      "n_zero": 1,
+      "n_positive_finite": 20,
+      "n_strict_wrong_belief_exists": 0,
+      "minimum_positive_radius_with_strict_wrong_alternative": null,
+      "median_finite_radius_exact": "1",
+      "n_entire_advantage_value_identified": 51,
+      "sampling_CI": null
+    },
+    "S2R4n2_t-1": {
+      "n_contexts": 57,
+      "reach": 317,
+      "n_certified": 57,
+      "n_infinite": 16,
+      "n_zero": 6,
+      "n_positive_finite": 35,
+      "n_strict_wrong_belief_exists": 4,
+      "minimum_positive_radius_with_strict_wrong_alternative": "5/22",
+      "median_finite_radius_exact": "13/18",
+      "n_entire_advantage_value_identified": 51,
+      "sampling_CI": null
+    },
+    "S3R4n3_t0": {
+      "n_contexts": 53,
+      "reach": 235,
+      "n_certified": 53,
+      "n_infinite": 15,
+      "n_zero": 1,
+      "n_positive_finite": 37,
+      "n_strict_wrong_belief_exists": 7,
+      "minimum_positive_radius_with_strict_wrong_alternative": "1/20",
+      "median_finite_radius_exact": "1/2",
+      "n_entire_advantage_value_identified": 52,
+      "sampling_CI": null
+    },
+    "S3R4n3_t-1": {
+      "n_contexts": 60,
+      "reach": 205,
+      "n_certified": 60,
+      "n_infinite": 13,
+      "n_zero": 1,
+      "n_positive_finite": 46,
+      "n_strict_wrong_belief_exists": 4,
+      "minimum_positive_radius_with_strict_wrong_alternative": "1/4",
+      "median_finite_radius_exact": "1/2",
+      "n_entire_advantage_value_identified": 58,
+      "sampling_CI": null
+    }
+  },
+  "n_certified": 224,
+  "scope": "Exact finite marginal-error radii, not empirical CIs or new-hand replication."
+}

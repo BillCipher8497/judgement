@@ -1,0 +1,32 @@
+S3R4n3_t0 default {'n': 32, 'relevant': 11, 'pos_regret_relevant': 0, 'pos_regret_any': 0, 'solver_fail': 8, 'res_flag': 12, 'amb_relevant': 3, 'amb_all': 23, 'max_res': 4.43243072245636e-08, 'all_match': True, 'max_nit': 60}
+S3R4n3_t0 tight {'n': 32, 'relevant': 11, 'pos_regret_relevant': 0, 'pos_regret_any': 0, 'solver_fail': 8, 'res_flag': 12, 'amb_relevant': 3, 'amb_all': 23, 'max_res': 4.43243072245636e-08, 'all_match': True, 'max_nit': 60}
+S3R4n3_t-1 default {'n': 32, 'relevant': 8, 'pos_regret_relevant': 0, 'pos_regret_any': 0, 'solver_fail': 8, 'res_flag': 12, 'amb_relevant': 3, 'amb_all': 26, 'max_res': 4.679030296550479e-08, 'all_match': True, 'max_nit': 62}
+S3R4n3_t-1 tight {'n': 32, 'relevant': 8, 'pos_regret_relevant': 0, 'pos_regret_any': 0, 'solver_fail': 8, 'res_flag': 12, 'amb_relevant': 3, 'amb_all': 26, 'max_res': 4.679030296550479e-08, 'all_match': True, 'max_nit': 62}
+ALL default {'n': 64, 'relevant': 19, 'pos_regret_relevant': 0, 'pos_regret_any': 0, 'solver_fail': 16, 'res_flag': 24, 'amb_relevant': 6, 'amb_all': 49, 'max_res': 4.679030296550479e-08, 'all_match': True, 'max_nit': 62}
+ALL tight {'n': 64, 'relevant': 19, 'pos_regret_relevant': 0, 'pos_regret_any': 0, 'solver_fail': 16, 'res_flag': 24, 'amb_relevant': 6, 'amb_all': 49, 'max_res': 4.679030296550479e-08, 'all_match': True, 'max_nit': 62}
+same theta all True choices stable True
+extra files []
+messages Counter({'CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH': 42, 'ABNORMAL: ': 16, 'CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL': 6}) Counter({'CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH': 42, 'ABNORMAL: ': 16, 'CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL': 6})
+mtime span 1795456566.3145356 1795456575.5252964
+-- relevant contexts
+S3R4n3_t0 653 choice 0 regret 0 margin 4.44e-15 res 3.7e-09 succ True near [0, 1] ['0', '0']
+S3R4n3_t0 1294 choice 0 regret 0 margin 1.26 res 4.6e-09 succ True near [0] ['0']
+S3R4n3_t0 2561 choice 1 regret 0 margin 2.29 res 4.4e-08 succ True near [1] ['0']
+S3R4n3_t0 3825 choice 1 regret 0 margin 5.51 res 2.7e-09 succ True near [1] ['0']
+S3R4n3_t0 498039 choice 1 regret 0 margin 9.81 res 7.4e-09 succ True near [1] ['0']
+S3R4n3_t0 501753 choice 0 regret 0 margin 3.88 res 1.9e-09 succ True near [0] ['0']
+S3R4n3_t0 505456 choice 0 regret 0 margin 3.26 res 5.8e-09 succ True near [0] ['0']
+S3R4n3_t0 1015976 choice 1 regret 0 margin 13 res 3.8e-12 succ True near [1] ['0']
+S3R4n3_t0 1052770 choice 0 regret 0 margin 3.66e-11 res 6.1e-11 succ False near [0, 2] ['0', '0']
+S3R4n3_t0 1572038 choice 1 regret 0 margin 9.21 res 1e-08 succ True near [1] ['0']
+S3R4n3_t0 1621288 choice 0 regret 0 margin 0 res 7.1e-09 succ True near [0, 1] ['0', '0']
+S3R4n3_t-1 494 choice 1 regret 0 margin 0 res 1.5e-08 succ True near [1, 2] ['0', '0']
+S3R4n3_t-1 1477 choice 2 regret 0 margin 0.196 res 6.9e-11 succ True near [2] ['0']
+S3R4n3_t-1 1965 choice 1 regret 0 margin 0 res 8.4e-10 succ True near [1, 2] ['0', '0']
+S3R4n3_t-1 2458 choice 0 regret 0 margin 2.59 res 3e-08 succ True near [0] ['0']
+S3R4n3_t-1 2950 choice 1 regret 0 margin 11 res 1.7e-09 succ False near [1] ['0']
+S3R4n3_t-1 492695 choice 1 regret 0 margin 1.16 res 7.7e-09 succ True near [1] ['0']
+S3R4n3_t-1 494948 choice 0 regret 0 margin 0 res 3.6e-08 succ False near [0, 1] ['0', '0']
+S3R4n3_t-1 1658799 choice 1 regret 0 margin 11 res 4.7e-08 succ True near [1] ['0']
+-- flagged irrelevant? (any flag)
+44

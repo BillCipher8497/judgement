@@ -1,0 +1,3 @@
+C:\Users\Arvin\OneDrive\Desktop\Judgement Research\engine\experiments\round13\N20\exact_lp.py:62: OptimizeWarning: Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+  lp = linprog(np.array(cost, float), A_eq=np.array(matrix, float),
+N21 analytic radius fixtures passed

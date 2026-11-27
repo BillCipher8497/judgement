@@ -1,0 +1,779 @@
+{
+  "M_selected": 128,
+  "calibration_pass": true,
+  "grid": {
+    "16": {
+      "source_ratios": [
+        0.3401535678784943,
+        1.3238695238829712,
+        0.5816006178502174,
+        0.3731679187782572,
+        0.7456381919381821,
+        0.9464012553979713,
+        1.1022934657536274,
+        0.3733035427274455
+      ],
+      "sampler_ratio": {
+        "mean": 0.7233035105258958,
+        "lower": 0.41264505538850743,
+        "upper": 1.0339619656632841,
+        "n": 8,
+        "CI": "paired source-game t95%df7, SciPy ppf; secondary unless primary"
+      },
+      "C_minus_B": {
+        "selected_distinct_worlds": {
+          "mean": -7.4625,
+          "lower": -8.472606144790715,
+          "upper": -6.4523938552092845,
+          "n": 8,
+          "CI": "paired source-game t95%df7, SciPy ppf; secondary unless primary"
+        },
+        "ess_fraction": {
+          "mean": 0.00946399833387287,
+          "lower": -0.06967296061356108,
+          "upper": 0.08860095728130683,
+          "n": 8,
+          "CI": "paired source-game t95%df7, SciPy ppf; secondary unless primary"
+        },
+        "max_weight": {
+          "mean": 0.3671889083489723,
+          "lower": 0.3323528425589302,
+          "upper": 0.40202497413901433,
+          "n": 8,
+          "CI": "paired source-game t95%df7, SciPy ppf; secondary unless primary"
+        },
+        "sampler_sec": {
+          "mean": -0.02954442062441558,
+          "lower": -0.060672379138001664,
+          "upper": 0.001583537889170504,
+          "n": 8,
+          "CI": "paired source-game t95%df7, SciPy ppf; secondary unless primary"
+        },
+        "search_sec": null,
+        "total_sec": {
+          "mean": -0.02954442062441558,
+          "lower": -0.060672379138001664,
+          "upper": 0.001583537889170504,
+          "n": 8,
+          "CI": "paired source-game t95%df7, SciPy ppf; secondary unless primary"
+        },
+        "proposal_distinct_worlds": {
+          "mean": -199.4625,
+          "lower": -209.4267368758288,
+          "upper": -189.49826312417122,
+          "n": 8,
+          "CI": "paired source-game t95%df7, SciPy ppf; secondary unless primary"
+        }
+      }
+    },
+    "32": {
+      "source_ratios": [
+        0.4849868507073342,
+        0.5579035152550725,
+        0.5394299697023421,
+        0.7186932477410334,
+        0.47470566788876434,
+        1.2630488464811764,
+        1.074128669870225,
+        0.5728522412999704
+      ],
+      "sampler_ratio": {
+        "mean": 0.7107186261182398,
+        "lower": 0.46280424126365705,
+        "upper": 0.9586330109728225,
+        "n": 8,
+        "CI": "paired source-game t95%df7, SciPy ppf; secondary unless primary"
+      },
+      "C_minus_B": {
+        "selected_distinct_worlds": {
+          "mean": -5.9875,
+          "lower": -7.5409426356954,
+          "upper": -4.4340573643046,
+          "n": 8,
+          "CI": "paired source-game t95%df7, SciPy ppf; secondary unless primary"
+        },
+        "ess_fraction": {
+          "mean": -0.06825853395405927,
+          "lower": -0.18326849206572043,
+          "upper": 0.046751424157601876,
+          "n": 8,
+          "CI": "paired source-game t95%df7, SciPy ppf; secondary unless primary"
+        },
+        "max_weight": {
+          "mean": 0.3138882467968727,
+          "lower": 0.20923866733366597,
+          "upper": 0.41853782626007946,
+          "n": 8,
+          "CI": "paired source-game t95%df7, SciPy ppf; secondary unless primary"
+        },
+        "sampler_sec": {
+          "mean": -0.026738419999719553,
+          "lower": -0.04715004505153074,
+          "upper": -0.0063267949479083666,
+          "n": 8,
+          "CI": "paired source-game t95%df7, SciPy ppf; secondary unless primary"
+        },
+        "search_sec": null,
+        "total_sec": {
+          "mean": -0.026738419999719553,
+          "lower": -0.04715004505153074,
+          "upper": -0.0063267949479083666,
+          "n": 8,
+          "CI": "paired source-game t95%df7, SciPy ppf; secondary unless primary"
+        },
+        "proposal_distinct_worlds": {
+          "mean": -186.15625,
+          "lower": -195.75384501980704,
+          "upper": -176.55865498019296,
+          "n": 8,
+          "CI": "paired source-game t95%df7, SciPy ppf; secondary unless primary"
+        }
+      }
+    },
+    "48": {
+      "source_ratios": [
+        0.694898051734139,
+        1.6078441887019594,
+        0.2575984986671209,
+        0.1725467017550375,
+        1.3455157834489877,
+        0.7996870953545316,
+        1.542561516109323,
+        0.39149751832537505
+      ],
+      "sampler_ratio": {
+        "mean": 0.8515186692620592,
+        "lower": 0.3675146682220091,
+        "upper": 1.3355226703021092,
+        "n": 8,
+        "CI": "paired source-game t95%df7, SciPy ppf; secondary unless primary"
+      },
+      "C_minus_B": {
+        "selected_distinct_worlds": {
+          "mean": -4.7,
+          "lower": -5.584761379791694,
+          "upper": -3.815238620208306,
+          "n": 8,
+          "CI": "paired source-game t95%df7, SciPy ppf; secondary unless primary"
+        },
+        "ess_fraction": {
+          "mean": -0.07198661714910372,
+          "lower": -0.16262285358765027,
+          "upper": 0.01864961928944285,
+          "n": 8,
+          "CI": "paired source-game t95%df7, SciPy ppf; secondary unless primary"
+        },
+        "max_weight": {
+          "mean": 0.23493949904762657,
+          "lower": 0.17203708815476132,
+          "upper": 0.2978419099404918,
+          "n": 8,
+          "CI": "paired source-game t95%df7, SciPy ppf; secondary unless primary"
+        },
+        "sampler_sec": {
+          "mean": -0.021740804999535613,
+          "lower": -0.0637927844882555,
+          "upper": 0.020311174489184267,
+          "n": 8,
+          "CI": "paired source-game t95%df7, SciPy ppf; secondary unless primary"
+        },
+        "search_sec": null,
+        "total_sec": {
+          "mean": -0.021740804999535613,
+          "lower": -0.0637927844882555,
+          "upper": 0.020311174489184267,
+          "n": 8,
+          "CI": "paired source-game t95%df7, SciPy ppf; secondary unless primary"
+        },
+        "proposal_distinct_worlds": {
+          "mean": -172.675,
+          "lower": -181.58511068776784,
+          "upper": -163.76488931223219,
+          "n": 8,
+          "CI": "paired source-game t95%df7, SciPy ppf; secondary unless primary"
+        }
+      }
+    },
+    "64": {
+      "source_ratios": [
+        0.4528403553093465,
+        1.4558771244408633,
+        0.3670899798530779,
+        0.49067918280373257,
+        1.0174853686777903,
+        0.6789804854299596,
+        0.534942329769099,
+        0.31885971975878835
+      ],
+      "sampler_ratio": {
+        "mean": 0.6645943182553321,
+        "lower": 0.34068076880418524,
+        "upper": 0.9885078677064789,
+        "n": 8,
+        "CI": "paired source-game t95%df7, SciPy ppf; secondary unless primary"
+      },
+      "C_minus_B": {
+        "selected_distinct_worlds": {
+          "mean": -4.2125,
+          "lower": -5.697593153184892,
+          "upper": -2.7274068468151094,
+          "n": 8,
+          "CI": "paired source-game t95%df7, SciPy ppf; secondary unless primary"
+        },
+        "ess_fraction": {
+          "mean": -0.10367867434335643,
+          "lower": -0.205626520136697,
+          "upper": -0.001730828550015856,
+          "n": 8,
+          "CI": "paired source-game t95%df7, SciPy ppf; secondary unless primary"
+        },
+        "max_weight": {
+          "mean": 0.25543164425720166,
+          "lower": 0.17159246917997262,
+          "upper": 0.3392708193344307,
+          "n": 8,
+          "CI": "paired source-game t95%df7, SciPy ppf; secondary unless primary"
+        },
+        "sampler_sec": {
+          "mean": -0.03135348499890824,
+          "lower": -0.05950703857090938,
+          "upper": -0.003199931426907103,
+          "n": 8,
+          "CI": "paired source-game t95%df7, SciPy ppf; secondary unless primary"
+        },
+        "search_sec": null,
+        "total_sec": {
+          "mean": -0.03135348499890824,
+          "lower": -0.05950703857090938,
+          "upper": -0.003199931426907103,
+          "n": 8,
+          "CI": "paired source-game t95%df7, SciPy ppf; secondary unless primary"
+        },
+        "proposal_distinct_worlds": {
+          "mean": -159.7875,
+          "lower": -168.22787399524458,
+          "upper": -151.3471260047554,
+          "n": 8,
+          "CI": "paired source-game t95%df7, SciPy ppf; secondary unless primary"
+        }
+      }
+    },
+    "96": {
+      "source_ratios": [
+        0.5540789130732567,
+        1.495622506102584,
+        0.4056223845054211,
+        0.8349908619858039,
+        0.9822817824867914,
+        1.3142349065456007,
+        1.8130263210828075,
+        0.8429383793193367
+      ],
+      "sampler_ratio": {
+        "mean": 1.0303495068877002,
+        "lower": 0.6303592715706634,
+        "upper": 1.430339742204737,
+        "n": 8,
+        "CI": "paired source-game t95%df7, SciPy ppf; secondary unless primary"
+      },
+      "C_minus_B": {
+        "selected_distinct_worlds": {
+          "mean": -2.9875000000000003,
+          "lower": -4.975170038382118,
+          "upper": -0.9998299616178821,
+          "n": 8,
+          "CI": "paired source-game t95%df7, SciPy ppf; secondary unless primary"
+        },
+        "ess_fraction": {
+          "mean": -0.10952980251574355,
+          "lower": -0.22473621101260605,
+          "upper": 0.0056766059811189234,
+          "n": 8,
+          "CI": "paired source-game t95%df7, SciPy ppf; secondary unless primary"
+        },
+        "max_weight": {
+          "mean": 0.1703558043356943,
+          "lower": 0.0883433243991635,
+          "upper": 0.25236828427222513,
+          "n": 8,
+          "CI": "paired source-game t95%df7, SciPy ppf; secondary unless primary"
+        },
+        "sampler_sec": {
+          "mean": -0.008144069374293395,
+          "lower": -0.039470550796450635,
+          "upper": 0.02318241204786384,
+          "n": 8,
+          "CI": "paired source-game t95%df7, SciPy ppf; secondary unless primary"
+        },
+        "search_sec": null,
+        "total_sec": {
+          "mean": -0.008144069374293395,
+          "lower": -0.039470550796450635,
+          "upper": 0.02318241204786384,
+          "n": 8,
+          "CI": "paired source-game t95%df7, SciPy ppf; secondary unless primary"
+        },
+        "proposal_distinct_worlds": {
+          "mean": -134.0125,
+          "lower": -142.52285245464748,
+          "upper": -125.5021475453525,
+          "n": 8,
+          "CI": "paired source-game t95%df7, SciPy ppf; secondary unless primary"
+        }
+      }
+    },
+    "128": {
+      "source_ratios": [
+        0.5572344995480727,
+        1.2490438087199405,
+        1.005995943754571,
+        0.6543357120892366,
+        0.7928646549678822,
+        1.287098523361131,
+        1.2153730633817759,
+        1.3332044826709486
+      ],
+      "sampler_ratio": {
+        "mean": 1.0118938360616947,
+        "lower": 0.7553423113365236,
+        "upper": 1.2684453607868658,
+        "n": 8,
+        "CI": "paired source-game t95%df7, SciPy ppf; secondary unless primary"
+      },
+      "C_minus_B": {
+        "selected_distinct_worlds": {
+          "mean": -2.5375,
+          "lower": -3.8906719632666675,
+          "upper": -1.1843280367333324,
+          "n": 8,
+          "CI": "paired source-game t95%df7, SciPy ppf; secondary unless primary"
+        },
+        "ess_fraction": {
+          "mean": -0.12713891862622084,
+          "lower": -0.22593018664409742,
+          "upper": -0.028347650608344266,
+          "n": 8,
+          "CI": "paired source-game t95%df7, SciPy ppf; secondary unless primary"
+        },
+        "max_weight": {
+          "mean": 0.1555296143616329,
+          "lower": 0.09446194123667001,
+          "upper": 0.2165972874865958,
+          "n": 8,
+          "CI": "paired source-game t95%df7, SciPy ppf; secondary unless primary"
+        },
+        "sampler_sec": {
+          "mean": -0.0074035593742337365,
+          "lower": -0.030764174683289687,
+          "upper": 0.015957055934822217,
+          "n": 8,
+          "CI": "paired source-game t95%df7, SciPy ppf; secondary unless primary"
+        },
+        "search_sec": null,
+        "total_sec": {
+          "mean": -0.0074035593742337365,
+          "lower": -0.030764174683289687,
+          "upper": 0.015957055934822217,
+          "n": 8,
+          "CI": "paired source-game t95%df7, SciPy ppf; secondary unless primary"
+        },
+        "proposal_distinct_worlds": {
+          "mean": -107.93125,
+          "lower": -115.4168871329377,
+          "upper": -100.44561286706231,
+          "n": 8,
+          "CI": "paired source-game t95%df7, SciPy ppf; secondary unless primary"
+        }
+      }
+    },
+    "192": {
+      "source_ratios": [
+        0.4048438847869667,
+        2.806361237163427,
+        1.0733795698471662,
+        0.6713043957148003,
+        0.8973967434647578,
+        0.9823955300692233,
+        0.7389276337528952,
+        0.6259799131659092
+      ],
+      "sampler_ratio": {
+        "mean": 1.0250736134956433,
+        "lower": 0.397506013579476,
+        "upper": 1.6526412134118105,
+        "n": 8,
+        "CI": "paired source-game t95%df7, SciPy ppf; secondary unless primary"
+      },
+      "C_minus_B": {
+        "selected_distinct_worlds": {
+          "mean": -1.9,
+          "lower": -2.911155862619079,
+          "upper": -0.8888441373809208,
+          "n": 8,
+          "CI": "paired source-game t95%df7, SciPy ppf; secondary unless primary"
+        },
+        "ess_fraction": {
+          "mean": -0.15045112715055553,
+          "lower": -0.24586940691463247,
+          "upper": -0.055032847386478595,
+          "n": 8,
+          "CI": "paired source-game t95%df7, SciPy ppf; secondary unless primary"
+        },
+        "max_weight": {
+          "mean": 0.14331626353708998,
+          "lower": 0.10104592643822657,
+          "upper": 0.1855866006359534,
+          "n": 8,
+          "CI": "paired source-game t95%df7, SciPy ppf; secondary unless primary"
+        },
+        "sampler_sec": {
+          "mean": -0.008447806874210073,
+          "lower": -0.046981569525362435,
+          "upper": 0.030085955776942286,
+          "n": 8,
+          "CI": "paired source-game t95%df7, SciPy ppf; secondary unless primary"
+        },
+        "search_sec": null,
+        "total_sec": {
+          "mean": -0.008447806874210073,
+          "lower": -0.046981569525362435,
+          "upper": 0.030085955776942286,
+          "n": 8,
+          "CI": "paired source-game t95%df7, SciPy ppf; secondary unless primary"
+        },
+        "proposal_distinct_worlds": {
+          "mean": -57.1625,
+          "lower": -64.31356003901745,
+          "upper": -50.011439960982564,
+          "n": 8,
+          "CI": "paired source-game t95%df7, SciPy ppf; secondary unless primary"
+        }
+      }
+    },
+    "256": {
+      "source_ratios": [
+        0.3755227308354127,
+        1.0524784123131774,
+        1.1292533140054017,
+        0.49540586904929373,
+        1.3462127797974661,
+        1.5019339718177238,
+        2.2971660580831794,
+        0.9585362096101275
+      ],
+      "sampler_ratio": {
+        "mean": 1.1445636681889728,
+        "lower": 0.6396756207976899,
+        "upper": 1.6494517155802557,
+        "n": 8,
+        "CI": "paired source-game t95%df7, SciPy ppf; secondary unless primary"
+      },
+      "C_minus_B": {
+        "selected_distinct_worlds": {
+          "mean": -1.575,
+          "lower": -2.745216000204147,
+          "upper": -0.4047839997958531,
+          "n": 8,
+          "CI": "paired source-game t95%df7, SciPy ppf; secondary unless primary"
+        },
+        "ess_fraction": {
+          "mean": -0.1435640009366249,
+          "lower": -0.23540651133214413,
+          "upper": -0.05172149054110568,
+          "n": 8,
+          "CI": "paired source-game t95%df7, SciPy ppf; secondary unless primary"
+        },
+        "max_weight": {
+          "mean": 0.1254228040810274,
+          "lower": 0.10619113555599201,
+          "upper": 0.14465447260606282,
+          "n": 8,
+          "CI": "paired source-game t95%df7, SciPy ppf; secondary unless primary"
+        },
+        "sampler_sec": {
+          "mean": -0.00159269187524842,
+          "lower": -0.04308169457196765,
+          "upper": 0.039896310821470805,
+          "n": 8,
+          "CI": "paired source-game t95%df7, SciPy ppf; secondary unless primary"
+        },
+        "search_sec": null,
+        "total_sec": {
+          "mean": -0.00159269187524842,
+          "lower": -0.04308169457196765,
+          "upper": 0.039896310821470805,
+          "n": 8,
+          "CI": "paired source-game t95%df7, SciPy ppf; secondary unless primary"
+        },
+        "proposal_distinct_worlds": {
+          "mean": -6.15,
+          "lower": -13.08199130439867,
+          "upper": 0.7819913043986686,
+          "n": 8,
+          "CI": "paired source-game t95%df7, SciPy ppf; secondary unless primary"
+        }
+      }
+    },
+    "384": {
+      "source_ratios": [
+        0.5072075381692418,
+        2.891559168180286,
+        1.5057896943652844,
+        0.5051241921777019,
+        1.7030423518292352,
+        1.402718896646015,
+        1.3605441796016247,
+        1.446770658719299
+      ],
+      "sampler_ratio": {
+        "mean": 1.415344584961086,
+        "lower": 0.7891236995057519,
+        "upper": 2.04156547041642,
+        "n": 8,
+        "CI": "paired source-game t95%df7, SciPy ppf; secondary unless primary"
+      },
+      "C_minus_B": {
+        "selected_distinct_worlds": {
+          "mean": -0.8125,
+          "lower": -1.9884081857197586,
+          "upper": 0.36340818571975864,
+          "n": 8,
+          "CI": "paired source-game t95%df7, SciPy ppf; secondary unless primary"
+        },
+        "ess_fraction": {
+          "mean": -0.1555355517907854,
+          "lower": -0.26256392350742624,
+          "upper": -0.04850718007414456,
+          "n": 8,
+          "CI": "paired source-game t95%df7, SciPy ppf; secondary unless primary"
+        },
+        "max_weight": {
+          "mean": 0.07989699351129467,
+          "lower": 0.012472221349840773,
+          "upper": 0.14732176567274857,
+          "n": 8,
+          "CI": "paired source-game t95%df7, SciPy ppf; secondary unless primary"
+        },
+        "sampler_sec": {
+          "mean": 0.01521296687569702,
+          "lower": -0.029265296445837138,
+          "upper": 0.059691230197231174,
+          "n": 8,
+          "CI": "paired source-game t95%df7, SciPy ppf; secondary unless primary"
+        },
+        "search_sec": null,
+        "total_sec": {
+          "mean": 0.01521296687569702,
+          "lower": -0.029265296445837138,
+          "upper": 0.059691230197231174,
+          "n": 8,
+          "CI": "paired source-game t95%df7, SciPy ppf; secondary unless primary"
+        },
+        "proposal_distinct_worlds": {
+          "mean": 93.81875,
+          "lower": 84.51586873338941,
+          "upper": 103.12163126661058,
+          "n": 8,
+          "CI": "paired source-game t95%df7, SciPy ppf; secondary unless primary"
+        }
+      }
+    },
+    "512": {
+      "source_ratios": [
+        0.5841534384949051,
+        2.0995874590990056,
+        1.392286370964866,
+        0.7698890633482891,
+        1.0195617852700702,
+        1.614722360467391,
+        1.8178047452553052,
+        1.6285324066028053
+      ],
+      "sampler_ratio": {
+        "mean": 1.3658172036878298,
+        "lower": 0.9233906302077346,
+        "upper": 1.808243777167925,
+        "n": 8,
+        "CI": "paired source-game t95%df7, SciPy ppf; secondary unless primary"
+      },
+      "C_minus_B": {
+        "selected_distinct_worlds": {
+          "mean": -0.4375,
+          "lower": -1.7509824864192154,
+          "upper": 0.8759824864192154,
+          "n": 8,
+          "CI": "paired source-game t95%df7, SciPy ppf; secondary unless primary"
+        },
+        "ess_fraction": {
+          "mean": -0.15281562918772526,
+          "lower": -0.24755127372287872,
+          "upper": -0.05807998465257182,
+          "n": 8,
+          "CI": "paired source-game t95%df7, SciPy ppf; secondary unless primary"
+        },
+        "max_weight": {
+          "mean": 0.056653705765804724,
+          "lower": 0.005155106854990502,
+          "upper": 0.10815230467661895,
+          "n": 8,
+          "CI": "paired source-game t95%df7, SciPy ppf; secondary unless primary"
+        },
+        "sampler_sec": {
+          "mean": 0.014477373126101156,
+          "lower": -0.017572032632827413,
+          "upper": 0.04652677888502972,
+          "n": 8,
+          "CI": "paired source-game t95%df7, SciPy ppf; secondary unless primary"
+        },
+        "search_sec": null,
+        "total_sec": {
+          "mean": 0.014477373126101156,
+          "lower": -0.017572032632827413,
+          "upper": 0.04652677888502972,
+          "n": 8,
+          "CI": "paired source-game t95%df7, SciPy ppf; secondary unless primary"
+        },
+        "proposal_distinct_worlds": {
+          "mean": 192.6,
+          "lower": 180.17406588943356,
+          "upper": 205.02593411056642,
+          "n": 8,
+          "CI": "paired source-game t95%df7, SciPy ppf; secondary unless primary"
+        }
+      }
+    },
+    "768": {
+      "source_ratios": [
+        1.6044658891888517,
+        3.8746230338879686,
+        2.103796272655667,
+        1.4092685955416646,
+        1.5191872427306683,
+        3.8741381806424955,
+        2.5564398022314094,
+        1.5092276314200577
+      ],
+      "sampler_ratio": {
+        "mean": 2.3063933310373477,
+        "lower": 1.436803042507547,
+        "upper": 3.1759836195671483,
+        "n": 8,
+        "CI": "paired source-game t95%df7, SciPy ppf; secondary unless primary"
+      },
+      "C_minus_B": {
+        "selected_distinct_worlds": {
+          "mean": -0.10625,
+          "lower": -1.095048926508692,
+          "upper": 0.8825489265086921,
+          "n": 8,
+          "CI": "paired source-game t95%df7, SciPy ppf; secondary unless primary"
+        },
+        "ess_fraction": {
+          "mean": -0.15356221757060776,
+          "lower": -0.24959247156534525,
+          "upper": -0.057531963575870246,
+          "n": 8,
+          "CI": "paired source-game t95%df7, SciPy ppf; secondary unless primary"
+        },
+        "max_weight": {
+          "mean": 0.05163552108171491,
+          "lower": 0.009707993698619868,
+          "upper": 0.09356304846480995,
+          "n": 8,
+          "CI": "paired source-game t95%df7, SciPy ppf; secondary unless primary"
+        },
+        "sampler_sec": {
+          "mean": 0.07709020750103264,
+          "lower": 0.04564856387454496,
+          "upper": 0.10853185112752031,
+          "n": 8,
+          "CI": "paired source-game t95%df7, SciPy ppf; secondary unless primary"
+        },
+        "search_sec": null,
+        "total_sec": {
+          "mean": 0.07709020750103264,
+          "lower": 0.04564856387454496,
+          "upper": 0.10853185112752031,
+          "n": 8,
+          "CI": "paired source-game t95%df7, SciPy ppf; secondary unless primary"
+        },
+        "proposal_distinct_worlds": {
+          "mean": 389.44375,
+          "lower": 369.6657717262875,
+          "upper": 409.22172827371253,
+          "n": 8,
+          "CI": "paired source-game t95%df7, SciPy ppf; secondary unless primary"
+        }
+      }
+    },
+    "1024": {
+      "source_ratios": [
+        1.5135343898229057,
+        3.650209226174441,
+        2.4340551832951176,
+        0.8120187665072884,
+        1.6152939848950691,
+        3.40354861977386,
+        2.353525961799215,
+        1.5031933927058108
+      ],
+      "sampler_ratio": {
+        "mean": 2.1606724406217133,
+        "lower": 1.3340944148275151,
+        "upper": 2.9872504664159116,
+        "n": 8,
+        "CI": "paired source-game t95%df7, SciPy ppf; secondary unless primary"
+      },
+      "C_minus_B": {
+        "selected_distinct_worlds": {
+          "mean": 0.10624999999999998,
+          "lower": -1.1847455732540613,
+          "upper": 1.3972455732540612,
+          "n": 8,
+          "CI": "paired source-game t95%df7, SciPy ppf; secondary unless primary"
+        },
+        "ess_fraction": {
+          "mean": -0.16569458577372365,
+          "lower": -0.26224707491815924,
+          "upper": -0.06914209662928805,
+          "n": 8,
+          "CI": "paired source-game t95%df7, SciPy ppf; secondary unless primary"
+        },
+        "max_weight": {
+          "mean": 0.031359298816959896,
+          "lower": -0.03778655509363396,
+          "upper": 0.10050515272755375,
+          "n": 8,
+          "CI": "paired source-game t95%df7, SciPy ppf; secondary unless primary"
+        },
+        "sampler_sec": {
+          "mean": 0.06665333312548682,
+          "lower": 0.021775440624216727,
+          "upper": 0.11153122562675692,
+          "n": 8,
+          "CI": "paired source-game t95%df7, SciPy ppf; secondary unless primary"
+        },
+        "search_sec": null,
+        "total_sec": {
+          "mean": 0.06665333312548682,
+          "lower": 0.021775440624216727,
+          "upper": 0.11153122562675692,
+          "n": 8,
+          "CI": "paired source-game t95%df7, SciPy ppf; secondary unless primary"
+        },
+        "proposal_distinct_worlds": {
+          "mean": 583.69375,
+          "lower": 554.6285283005857,
+          "upper": 612.7589716994144,
+          "n": 8,
+          "CI": "paired source-game t95%df7, SciPy ppf; secondary unless primary"
+        }
+      }
+    }
+  },
+  "window": [
+    0.9,
+    1.1
+  ],
+  "selection": "nearest mean paired source-game ratio; lowerM tie"
+}

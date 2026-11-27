@@ -1,0 +1,32 @@
+{
+  "utc": "2026-11-23T17:54:13.334188+00:00",
+  "n_contexts": 64,
+  "n_integer_world_action_values": 113060,
+  "n_exact_maximum_margin_certificates": 25,
+  "all_private_reach_manual_payoffs_and_dual_certificates_pass": true,
+  "resource_scope_failure": false,
+  "summaries": {
+    "S3R4n3_t0": {
+      "n_contexts": 32,
+      "reach": 929,
+      "n_no_true_inferior_action": 21,
+      "n_decision_relevant": 11,
+      "n_strict_wrong_winner_possible": 1,
+      "n_top_tie_possible": 4,
+      "n_uncertified_action_cases": 0,
+      "sampling_CI": null
+    },
+    "S3R4n3_t-1": {
+      "n_contexts": 32,
+      "reach": 983,
+      "n_no_true_inferior_action": 24,
+      "n_decision_relevant": 8,
+      "n_strict_wrong_winner_possible": 2,
+      "n_top_tie_possible": 2,
+      "n_uncertified_action_cases": 0,
+      "sampling_CI": null
+    }
+  },
+  "source_sha256": "5d6117c35e936a26418b7754d3728adddc4a7a0cb561763515e668bae1b3d010",
+  "scope": "Separate Codex state/LP check, fixed private continuation, new artifacts pending external audit."
+}

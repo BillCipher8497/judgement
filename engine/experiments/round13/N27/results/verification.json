@@ -1,0 +1,63 @@
+{
+  "utc": "2026-11-23T22:03:56.401292+00:00",
+  "n_contexts": 256,
+  "n_integer_world_action_values": 463102,
+  "n_fits_and_certificates": 256,
+  "resource_scope_failure": false,
+  "all_selection_support_manual_forward_entropy_checks_pass": true,
+  "summaries": {
+    "screen": {
+      "S3R4n3_t0": {
+        "contexts": 64,
+        "relevant": 24,
+        "indifferent": 40,
+        "certified_safe": 24,
+        "certified_bad": 0,
+        "uncertified": 0,
+        "numeric_wrong": 0,
+        "solver_failures": 11,
+        "moment_flags": 31,
+        "ambiguity_flags": 8
+      },
+      "S3R4n3_t-1": {
+        "contexts": 64,
+        "relevant": 23,
+        "indifferent": 41,
+        "certified_safe": 21,
+        "certified_bad": 2,
+        "uncertified": 0,
+        "numeric_wrong": 2,
+        "solver_failures": 9,
+        "moment_flags": 28,
+        "ambiguity_flags": 7
+      }
+    },
+    "confirmation": {
+      "S3R4n3_t0": {
+        "contexts": 64,
+        "relevant": 28,
+        "indifferent": 36,
+        "certified_safe": 28,
+        "certified_bad": 0,
+        "uncertified": 0,
+        "numeric_wrong": 0,
+        "solver_failures": 11,
+        "moment_flags": 31,
+        "ambiguity_flags": 10
+      },
+      "S3R4n3_t-1": {
+        "contexts": 64,
+        "relevant": 28,
+        "indifferent": 36,
+        "certified_safe": 27,
+        "certified_bad": 1,
+        "uncertified": 0,
+        "numeric_wrong": 1,
+        "solver_failures": 9,
+        "moment_flags": 27,
+        "ambiguity_flags": 19
+      }
+    }
+  },
+  "scope": "Separate Codex paths; shared private TA and Decimal primitive, no external verdict or population inference."
+}

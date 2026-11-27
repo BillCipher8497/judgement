@@ -1,0 +1,80 @@
+{
+  "method": "C",
+  "actual_method": "C",
+  "target": "bid L on uniform structural F",
+  "address_prefix": [
+    2440000000,
+    20054,
+    7,
+    14
+  ],
+  "pilot_batches": 1,
+  "effective_M": 16,
+  "pilot_seconds": 0.10710339999786811,
+  "main_seconds": 0.055228599994734395,
+  "sampler_seconds": 0.16252620000159368,
+  "pilot_cap_hit": false,
+  "resets": 0,
+  "fallbacks": 0,
+  "ess": 4.949662558030129,
+  "max_weight": 0.38225307650261686,
+  "unique_proposals": 16,
+  "unique_output_worlds": 8,
+  "unique_output_indices": 8,
+  "resampling_u": 0.4161011974629243,
+  "K": 16,
+  "stage": "validation",
+  "g": 7,
+  "round_index": 14,
+  "hero": 3,
+  "info": {
+    "seat": 3,
+    "n_players": 4,
+    "dealer": 2,
+    "n_cards": 3,
+    "trump": -1,
+    "hand": 1266706114674688,
+    "bids": [
+      [
+        3,
+        3
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        2,
+        1
+      ]
+    ],
+    "tricks_won": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "current_trick": [],
+    "history": [],
+    "trick_winners": [],
+    "voids": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "phase": 1,
+    "cards_left_counts": [
+      3,
+      3,
+      3,
+      3
+    ]
+  },
+  "legal": 1266706114674688,
+  "raw_sha256": "abc464c5aec05f95be662d26f5afa91a33c23b1bbf4baa3a2467161c4fe754e4"
+}

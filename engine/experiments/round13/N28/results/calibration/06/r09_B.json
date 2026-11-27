@@ -1,0 +1,130 @@
+{
+  "method": "B",
+  "actual_method": "B",
+  "target": "bidL on structuralF",
+  "clock": "process_time",
+  "address_prefix": [
+    2530000000,
+    20056,
+    6,
+    9
+  ],
+  "pilot_batches": 201,
+  "effective_M": 3216,
+  "pilot_seconds": 0.109375,
+  "main_seconds": 0.140625,
+  "sampler_seconds": 0.25,
+  "sampler_cpu_seconds": 0.25,
+  "sampler_wall_seconds": 6.574408000000403,
+  "pilot_wall_seconds": 3.471893400004774,
+  "main_wall_seconds": 3.102189899997029,
+  "pilot_cap_hit": false,
+  "resets": 0,
+  "fallbacks": 0,
+  "ess": 396.2061260276099,
+  "max_weight": 0.0025838525532185606,
+  "unique_proposals": 3215,
+  "unique_output_worlds": 16,
+  "unique_output_indices": 16,
+  "resampling_u": 0.8677909985159742,
+  "K": 16,
+  "stage": "calibration",
+  "g": 6,
+  "round_index": 9,
+  "hero": 2,
+  "info": {
+    "seat": 2,
+    "n_players": 4,
+    "dealer": 1,
+    "n_cards": 4,
+    "trump": -1,
+    "hand": 140737488355330,
+    "bids": [
+      [
+        2,
+        1
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        4
+      ]
+    ],
+    "tricks_won": [
+      0,
+      2,
+      0,
+      0
+    ],
+    "current_trick": [
+      [
+        1,
+        22
+      ]
+    ],
+    "history": [
+      [
+        2,
+        36
+      ],
+      [
+        3,
+        29
+      ],
+      [
+        0,
+        31
+      ],
+      [
+        1,
+        37
+      ],
+      [
+        1,
+        21
+      ],
+      [
+        2,
+        15
+      ],
+      [
+        3,
+        20
+      ],
+      [
+        0,
+        17
+      ],
+      [
+        1,
+        22
+      ]
+    ],
+    "trick_winners": [
+      1,
+      1
+    ],
+    "voids": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "phase": 1,
+    "cards_left_counts": [
+      2,
+      1,
+      2,
+      2
+    ]
+  },
+  "legal": 140737488355330,
+  "raw_sha256": "07adda37926b5dd050d4350197f7c4f458464bcd4f741e50c8a5e9e3ccbef45e"
+}

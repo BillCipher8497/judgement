@@ -1,0 +1,17 @@
+{
+  "df": 7,
+  "probability": ".975",
+  "critical_bracket_decimal": [
+    "2.364624251592785341680901473780490283123847073650114652511342517732854506801567009977027566947072044",
+    "2.364624251592785341680901473780490283131370237495377292562342431571076879139606469540368927084728055"
+  ],
+  "original_constant": "2.3646242510102993",
+  "scipy_comparator_constant": "2.364624251592784",
+  "cdf_original_minus_target": "-2.14203263849418123948975328114722867835138438980690235833295800263471446280932690384561845E-11",
+  "cdf_scipy_minus_target": "-4.93389381803939738374040201015906744333395153357079279778955425735108793539458565791E-17",
+  "original_absolute_quantile_error_upper": "5.82486041680901473780490283131370237495377292562342431571076879139606469540368927084728055E-10",
+  "scipy_absolute_quantile_error_lower": "1.341680901473780490283123847073650114652511342517732854506801567009977027566947072044E-15",
+  "nearest_binary_float": 2.3646242515927853,
+  "method": "Closed-form integral of cos^6: CDF=.5+(theta+3sin2theta/4+3sin4theta/20+sin6theta/60)/pi. Machin pi and80term alternating atan series, Decimal100,120 bisections. Tail/roundoff vastly below separation; not a formally interval-certified special-function implementation.",
+  "scope": "Independent quantile diagnostic; do not assume scipy inverse more accurate than original. Proof interpretation pending external audit."
+}

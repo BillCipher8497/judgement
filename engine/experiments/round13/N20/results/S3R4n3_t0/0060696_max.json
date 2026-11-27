@@ -1,0 +1,39 @@
+{
+  "floating_success": true,
+  "floating_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+  "certified": true,
+  "reason": "exact optimum",
+  "reconstruction": "bounded-denominator proposal",
+  "primal": {
+    "0": "1/5",
+    "1": "1/5",
+    "2": "1/5",
+    "4": "1/5",
+    "11": "1/5"
+  },
+  "dual": [
+    "0",
+    "0",
+    "-10",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "-10",
+    "0",
+    "0",
+    "-10",
+    "0"
+  ],
+  "objective_exact": "-4",
+  "floating_objective": -4.0,
+  "sense": -1,
+  "tag": "S3R4n3_t0",
+  "key_id": 60696,
+  "n_constraints": 13,
+  "n_worlds": 12,
+  "previous_exact_value": "4",
+  "exact_value": "4",
+  "matches_previous_endpoint": true
+}

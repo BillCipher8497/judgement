@@ -1,0 +1,53 @@
+{
+  "utc": "2026-11-23T17:34:13.159404+00:00",
+  "n_complete_exact_optimality_certificates": 448,
+  "all_original_endpoints_match": true,
+  "summaries": {
+    "S2R4n2_t0": {
+      "n_contexts": 54,
+      "reach": 231,
+      "n_fully_certified": 54,
+      "n_strict_identified": 53,
+      "n_tie_reachable": 1,
+      "n_wrong_preference_reachable": 0,
+      "n_entire_advantage_identified": 51,
+      "tie_sensitive_cost_exact": "48/77",
+      "sampling_CI": null
+    },
+    "S2R4n2_t-1": {
+      "n_contexts": 57,
+      "reach": 317,
+      "n_fully_certified": 57,
+      "n_strict_identified": 51,
+      "n_tie_reachable": 6,
+      "n_wrong_preference_reachable": 0,
+      "n_entire_advantage_identified": 51,
+      "tie_sensitive_cost_exact": "910/317",
+      "sampling_CI": null
+    },
+    "S3R4n3_t0": {
+      "n_contexts": 53,
+      "reach": 235,
+      "n_fully_certified": 53,
+      "n_strict_identified": 52,
+      "n_tie_reachable": 1,
+      "n_wrong_preference_reachable": 0,
+      "n_entire_advantage_identified": 52,
+      "tie_sensitive_cost_exact": "12/47",
+      "sampling_CI": null
+    },
+    "S3R4n3_t-1": {
+      "n_contexts": 60,
+      "reach": 205,
+      "n_fully_certified": 60,
+      "n_strict_identified": 59,
+      "n_tie_reachable": 1,
+      "n_wrong_preference_reachable": 0,
+      "n_entire_advantage_identified": 58,
+      "tie_sensitive_cost_exact": "66/205",
+      "sampling_CI": null
+    }
+  },
+  "source_sha256": "3d6833b0453e57b8b1af5329c13d698ed8c12560944f46a93121802b346adfd9",
+  "scope": "Independent Fraction-only Codex reader; all-world dual bounds and zero gaps, not external approval."
+}

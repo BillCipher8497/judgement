@@ -1,0 +1,30 @@
+{
+  "n_source_games": 8,
+  "source_ratios": [
+    0.778153067021342,
+    1.3584302751553408,
+    0.8440010593538482,
+    1.3387568951197062,
+    1.0312050669487283,
+    1.256668487545447,
+    1.1066998316771166,
+    1.376207810404983
+  ],
+  "sampler_ratio": {
+    "mean": 1.1362653116533141,
+    "lower": 0.9394376109649769,
+    "upper": 1.3330930123416513,
+    "n": 8,
+    "CI": "paired source-game t95%df7, nominal on shared-load host"
+  },
+  "C_minus_B_output_diversity": {
+    "mean": -4.208333333333334,
+    "lower": -6.146711194372566,
+    "upper": -2.269955472294102,
+    "n": 8,
+    "CI": "paired source-game t95%df7, nominal on shared-load host"
+  },
+  "pilot_cap_hits": 0,
+  "arm_decisions": 76,
+  "timing_gate_pass": false
+}

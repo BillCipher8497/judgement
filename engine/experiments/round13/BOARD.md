@@ -1,3 +1,7 @@
+Current 2026-11-27 (Claude, continuation): **round13 external audit COMPLETE.** Every task R0, N20–N29 independently recomputed (own readers, exact arithmetic) and passed; most with documentation changes now appended to each RESULTS.md. Proofs: M20/M22/M24 VALIDATED-with-changes, M21 witnesses verified, M23 VALIDATED. Key qualifications: N29's joint repair succeeds at a non-identity grid point in 1/3 (2/3 only at lambda=1); N21 key 161 has radius 0 with strict reversal; N28 is CPU-matched only. See CLAUDE_AUDIT_2026-11-27.md. N30 protocol written (CPU-budgeted policy games). Earlier header lines are historical.
+
+Current 2026-11-27 (Claude, partial session): round13 is now IN GIT, commit 42fc6f3d6 — 4,935 files that had been untracked only. External audit reached N22 only before the owner stopped work. **N22 PASS**: all four positive witnesses replay exactly with zero marginal mismatches (regrets 60/31, 6/13, 341/67, 473/67), all 25 maximum-margin LPs verified with exact primal/dual feasibility and zero duality gap, counts 19 decision-relevant / 45 all-tied reproduced, selector confirmed frozen before values, and 113,060 integer payoff entries pass six structural invariants with 0 violations. The one-step/multi-step boundary is real. Every OTHER task — N27, N20, N25/M24, N29, N23, N26, N28, N21, N24, R0 — remains ready-for-review and unaudited; N27 was in progress when work stopped and has no verdict. See CLAUDE_AUDIT_2026-11-27.md. Nothing pushed. Paragraphs below are dated historical checkpoints.
+
 # Round 13 — post-audit ML continuation (2026-11-20/21 ET)
 
 Opened after the Claude external audit of 2026-11-20 cleared N9, N10, N12,
@@ -13,6 +17,27 @@ empirical number keeps its n and 95% CI, and exact enumerations, optimizer-seed
 intervals and paired-game intervals stay strictly distinct.
 
 ## Current
+
+**N28/N29 complete (2026-11-23T23:47:05.195432+00:00), all new scope local pending external.** CPU timing and targeted family/objective controls; read HANDOFF_N28_N29.md first. No policy games or neural training. Engine 283 passed, 1 skipped in 71.68s (0:01:11),wall73.8441246s. Earlier checkpoints are historical.
+
+**N26/N27 complete (2026-11-23T23:02:16.497512+00:00), all new scope local pending external.** N26: Calibration failed (1.1362653 [0.93943761, 1.333093], n=8, paired source-game t95%); independent validation passed (1.0680649 [0.96452264, 1.1716073], n=16, paired source-game t95%). Both were required, so no resource or policy games ran. N27: All 256 fresh selected keys completed: 103 decision-relevant, 153 indifferent, 100 certified safe, 3 certified ideal-inferior preferences and 0 uncertified. Numerical wrong choices: 3. Tests: 283 passed, 1 skipped in 95.33s (0:01:35), wall99.6754286s. Read HANDOFF_N26_N27.md first; earlier blocks are historical checkpoints.
+
+**N25/N23 continuation complete (2026-11-23T20:37:28.336171+00:00).** N25 certifies all19 relevant ideal maximum-entropy decisions; N23: Calibration selected C M=128. Independent equal-sampler-time gate=False; C/B ratio 0.65703356 [0.35266514, 0.96140199], n=8 paired source games, t95%df7. Primary distinct-output-world C-B -3.40625 [-4.1823283, -2.6301717], n=8 paired source games, t95%df7. Interpret as equal-time only if that independent gate passes; otherwise unequal-time diagnostic. No game-score gain tested. Separate checks pass; all new work local pending external. Fresh engine 283 passed, 1 skipped in 57.94s; wall 59.5324864s.
+
+**Earlier 23 November batch — historical checkpoint, local pending external audit.**
+R0 replayed N14 completely without modifying its science; original gate failure
+and zero games stand. N20 now supplies exact primal-dual optimality certificates
+for all 448 N19 endpoints, with no changed values. N21 certifies all 224
+calibration radii and exposes limited benchmark power: only 15 contexts allow
+strict reversal under any structural belief. N22 finds four exact action
+witnesses at three multi-step fixed-private-TA contexts. N24's numerical product
+oracle still has zero measured action regret, with every optimizer flag kept;
+it is not an exact optimizer theorem. New prospective N25 and N23 remain
+unrun. Fresh suite: 283 passed, 1 skipped, 93.60s pytest / 95.7528723s wall.
+All new work stays local/uncommitted pending external review. The older N17
+phrase "exact projection" below means numerical fitting on exact finite tables;
+N20 separately supplies exact global certificates for N19's LP bounds.
+See CODEX_REVIEW_2026-11-23.md and HANDOFF_CODEX_20261123.md.
 
 **2026-11-21T03:20Z** — N17 and N19 complete and separately verified. N19
 explains N17's zero structurally: the card-holder marginals identify the
@@ -45,3 +70,21 @@ once N4 clears, or with that quotation replaced by a reference.
   round12/N16, and 2340000000 occurs in seven older files. The replacements
   pass with 0 collisions against 491,930 recorded addresses and 2,481,612
   recorded derived states. No N16 reservation was taken or edited.
+
+## 23 November continuation
+
+| id | task | status | notes |
+|---|---|---|---|
+| R0 | Read-only full N14 context/model/gate verification | **validated (Claude 27Nov, with changes)** | All 34,656 contexts, 20 fits, 480 candidates pass. Original seeded tapes replayed; no new seeds/fits/games or round12 writes. N14 scope failure retained. |
+| N20 | Exact primal-dual optimality audit of all N19 endpoints | **validated (Claude 27Nov)** | All 448 endpoint dual/primal/zero-gap certificates and all old vertices pass separate exact readers; values unchanged. |
+| N21 | Decision-safe holder-marginal calibration radius | **validated (Claude 27Nov, with changes)** | All 224 exact bounds checked: 77 infinite, 9 zero, 138 positive finite; only 15 allow any strict reversal. All 13,440 old-model screen cases and 24 optimizer-only CIs separately checked; all nulls retained. |
+| N22 | Multi-step correlation question under fixed private TA continuation | **validated (Claude 27Nov)** | All 64 reach supports / 113,060 payoffs / 25 margin LPs separately checked. Four positive action witnesses at three contexts, 19 relevant / 45 indifferent; exact finite existence, not neural/product failure. |
+| N24 | Numerical product oracle on all N22 contexts | **validated (Claude 27Nov, with changes)** | All 128 fits independently forwarded: zero true regret on 19 relevant contexts. Per procedure: 16 solver failures, 24 residual flags, 6 ambiguous margins. Larger cap nonbinding; no ideal projection theorem. |
+| N25 | Certify numerical product-oracle optimization-to-decision error | **validated (Claude 27Nov, with changes)** | All 19 relevant of64fixed contexts certified via exact feasible entropy / directed bounds / Pinsker;45indifferent separate,13Pfallbacks. Separate75digit reader passed all64; proof pending external, N24 flags unchanged. No new seeds/refits. |
+| N23 | Equal-time sampler calibration with corrected-proposal diagnostics | **validated as diagnostic (Claude 27Nov, with changes)** | Calibration selected C M=128. Independent equal-sampler-time gate=False; C/B ratio 0.65703356 [0.35266514, 0.96140199], n=8 paired source games, t95%df7. Primary distinct-output-world C-B -3.40625 [-4.1823283, -2.6301717], n=8 paired source games, t95%df7. Interpret as equal-time only if that independent gate passes; otherwise unequal-time diagnostic. No game-score gain tested. Separate full density/SIR/cluster and source firstness replays pass; all local. |
+| N26 | Paired policy games after reviewed same-target calibration | **validated as scope failure (Claude 27Nov)** | Independent-pilot controller: calibration failed 1.1363[0.9394,1.3331],n8; validation passed1.0681[0.9645,1.1716],n16,95%t CIs. BOTH required, so zero resource/policy games; scope failure, not score-null. Separate232decisions/54784worlds/24source-game/116snapshot checks pass; all local. |
+| N27 | Broader powered ideal-product-oracle diagnostic population | **validated (Claude 27Nov, with changes)** | All 256 fresh selected keys completed: 103 decision-relevant, 153 indifferent, 100 certified safe, 3 certified ideal-inferior preferences and 0 uncertified. Numerical wrong choices: 3. All separate checks pass; exact fixed toy subsets, no population/hand inference; new results pending external. |
+| N28 | New compute-budget/controller protocol before policy games | **validated, CPU-only (Claude 27Nov, with changes)** | calibration CPU C/B 1.0325167 [0.92374547, 1.1412878], n=8, paired source-game t95%, gate=True, wall C/B 1.0634917 [0.83792684, 1.2890565], n=8, paired source-game t95%; validation CPU C/B 1.0330655 [0.9466582, 1.1194728], n=16, paired source-game t95%, gate=True, wall C/B 1.0726605 [0.93523383, 1.2100872], n=16, paired source-game t95%. CPU not wall; no games. All separate raw/firstness/CIs pass; localpendingexternal. |
+| N29 | Resolve/certify powered decision cases before neural training | **validated, headline qualified (Claude 27Nov)** | 2/3 known witnesses have a finite unary-product repair in the fixed grid; 3/3 have an exact-marginal-preserving joint-mixture repair. All candidates independently checked; known oracle cases, no learning/validation claim. Localpendingexternal. |
+| N30 | Explicit new policy-game budget protocol | proposal only | Fresh seeds/gates before games; CPU matching is not wall matching. No launch/reservation. |
+| N31 | Matched learner objective/family controls | proposal only | New data/holdout/replication protocol; known witnesses never validation. No launch/reservation. |

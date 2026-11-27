@@ -1,0 +1,1425 @@
+[
+  {
+    "key_id": 0,
+    "reach": 28,
+    "actions": [
+      8,
+      9,
+      10
+    ],
+    "true_values_exact": [
+      "10",
+      "10",
+      "10"
+    ],
+    "cases": [],
+    "no_true_inferior_action": true,
+    "strict_wrong_winner_possible": false,
+    "top_tie_possible": false
+  },
+  {
+    "key_id": 653,
+    "reach": 274,
+    "actions": [
+      0,
+      2,
+      11
+    ],
+    "true_values_exact": [
+      "1068/137",
+      "1068/137",
+      "924/137"
+    ],
+    "cases": [
+      {
+        "action_index": 2,
+        "true_regret_exact": "144/137",
+        "certificate": {
+          "floating_success": true,
+          "floating_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+          "certified": true,
+          "reason": "exact optimum",
+          "reconstruction": "bounded-denominator proposal",
+          "primal": {
+            "152": "889/10960",
+            "352": "161/1096",
+            "374": "1061/10960",
+            "1084": "153/2740",
+            "1105": "1217/10960",
+            "1145": "199/5480",
+            "1198": "15/137",
+            "1259": "41/2740",
+            "1289": "109/5480",
+            "1316": "791/10960",
+            "1327": "17/548",
+            "1337": "243/10960",
+            "1399": "389/10960",
+            "1665": "155/2192",
+            "1679": "1053/10960",
+            "1680": "12"
+          },
+          "dual": [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "-1"
+          ],
+          "objective_exact": "-12",
+          "floating_objective": -12.0
+        },
+        "maximum_unique_winner_margin_exact": "0",
+        "classification": "top tie"
+      }
+    ],
+    "no_true_inferior_action": false,
+    "strict_wrong_winner_possible": false,
+    "top_tie_possible": true
+  },
+  {
+    "key_id": 1294,
+    "reach": 37,
+    "actions": [
+      1,
+      4,
+      8
+    ],
+    "true_values_exact": [
+      "10",
+      "350/37",
+      "350/37"
+    ],
+    "cases": [
+      {
+        "action_index": 1,
+        "true_regret_exact": "20/37",
+        "certificate": {
+          "floating_success": true,
+          "floating_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+          "certified": true,
+          "reason": "exact optimum",
+          "reconstruction": "bounded-denominator proposal",
+          "primal": {
+            "9": "12/185",
+            "193": "3/185",
+            "438": "2/37",
+            "439": "11/185",
+            "497": "19/185",
+            "567": "2/185",
+            "576": "14/185",
+            "587": "4/185",
+            "651": "12/185",
+            "678": "16/185",
+            "876": "5/37",
+            "1078": "9/185",
+            "1186": "4/185",
+            "1199": "9/185",
+            "1216": "7/37",
+            "1680": "10"
+          },
+          "dual": [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "-10",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "-1",
+            "0"
+          ],
+          "objective_exact": "-10",
+          "floating_objective": -10.0
+        },
+        "maximum_unique_winner_margin_exact": "0",
+        "classification": "top tie"
+      },
+      {
+        "action_index": 2,
+        "true_regret_exact": "20/37",
+        "certificate": {
+          "floating_success": true,
+          "floating_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+          "certified": true,
+          "reason": "exact optimum",
+          "reconstruction": "bounded-denominator proposal",
+          "primal": {
+            "9": "35/333",
+            "193": "17/333",
+            "230": "7/333",
+            "439": "32/333",
+            "497": "8/333",
+            "576": "2/333",
+            "587": "1/37",
+            "678": "10/111",
+            "857": "4/333",
+            "876": "5/37",
+            "896": "28/333",
+            "1078": "43/333",
+            "1186": "1/37",
+            "1199": "1/333",
+            "1216": "7/37",
+            "1680": "10"
+          },
+          "dual": [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "-10",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "-1",
+            "0"
+          ],
+          "objective_exact": "-10",
+          "floating_objective": -10.0
+        },
+        "maximum_unique_winner_margin_exact": "0",
+        "classification": "top tie"
+      }
+    ],
+    "no_true_inferior_action": false,
+    "strict_wrong_winner_possible": false,
+    "top_tie_possible": true
+  },
+  {
+    "key_id": 1929,
+    "reach": 37,
+    "actions": [
+      1,
+      5,
+      9
+    ],
+    "true_values_exact": [
+      "10",
+      "10",
+      "10"
+    ],
+    "cases": [],
+    "no_true_inferior_action": true,
+    "strict_wrong_winner_possible": false,
+    "top_tie_possible": false
+  },
+  {
+    "key_id": 2561,
+    "reach": 17,
+    "actions": [
+      6,
+      8,
+      11
+    ],
+    "true_values_exact": [
+      "130/17",
+      "10",
+      "110/17"
+    ],
+    "cases": [
+      {
+        "action_index": 0,
+        "true_regret_exact": "40/17",
+        "certificate": {
+          "floating_success": true,
+          "floating_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+          "certified": true,
+          "reason": "exact optimum",
+          "reconstruction": "bounded-denominator proposal",
+          "primal": {
+            "30": "5/34",
+            "96": "1/17",
+            "97": "1/17",
+            "479": "7/34",
+            "859": "3/17",
+            "959": "1/34",
+            "1359": "3/34",
+            "1361": "3/34",
+            "1439": "3/34",
+            "1589": "1/34",
+            "1675": "1/34",
+            "1680": "10"
+          },
+          "dual": [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "-10",
+            "-10",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "-10",
+            "0",
+            "0",
+            "-10",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "-1",
+            "0"
+          ],
+          "objective_exact": "-10",
+          "floating_objective": -10.0
+        },
+        "maximum_unique_winner_margin_exact": "0",
+        "classification": "top tie"
+      },
+      {
+        "action_index": 2,
+        "true_regret_exact": "60/17",
+        "certificate": {
+          "floating_success": true,
+          "floating_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+          "certified": true,
+          "reason": "exact optimum",
+          "reconstruction": "bounded-denominator proposal",
+          "primal": {
+            "30": "3/17",
+            "479": "5/17",
+            "859": "1/17",
+            "959": "4/17",
+            "1301": "2/17",
+            "1339": "1/17",
+            "1359": "1/17",
+            "1680": "10"
+          },
+          "dual": [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "-10",
+            "0",
+            "0",
+            "-10",
+            "0",
+            "0",
+            "0",
+            "-10",
+            "0",
+            "0",
+            "-10",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "-1"
+          ],
+          "objective_exact": "-10",
+          "floating_objective": -10.0
+        },
+        "maximum_unique_winner_margin_exact": "0",
+        "classification": "top tie"
+      }
+    ],
+    "no_true_inferior_action": false,
+    "strict_wrong_winner_possible": false,
+    "top_tie_possible": true
+  },
+  {
+    "key_id": 3190,
+    "reach": 26,
+    "actions": [
+      0,
+      4,
+      6
+    ],
+    "true_values_exact": [
+      "10",
+      "10",
+      "10"
+    ],
+    "cases": [],
+    "no_true_inferior_action": true,
+    "strict_wrong_winner_possible": false,
+    "top_tie_possible": false
+  },
+  {
+    "key_id": 3825,
+    "reach": 67,
+    "actions": [
+      2,
+      7,
+      10
+    ],
+    "true_values_exact": [
+      "264/67",
+      "605/67",
+      "132/67"
+    ],
+    "cases": [
+      {
+        "action_index": 0,
+        "true_regret_exact": "341/67",
+        "certificate": {
+          "floating_success": true,
+          "floating_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+          "certified": true,
+          "reason": "exact optimum",
+          "reconstruction": "bounded-denominator proposal",
+          "primal": {
+            "3": "13/67",
+            "6": "5/67",
+            "12": "1/67",
+            "168": "7/67",
+            "192": "1/67",
+            "515": "3/67",
+            "551": "4/67",
+            "566": "4/67",
+            "603": "1/67",
+            "609": "7/67",
+            "935": "3/67",
+            "1070": "6/67",
+            "1140": "3/67",
+            "1204": "1/67",
+            "1241": "6/67",
+            "1262": "2/67",
+            "1680": "748/67"
+          },
+          "dual": [
+            "0",
+            "11",
+            "0",
+            "0",
+            "11",
+            "0",
+            "0",
+            "11",
+            "0",
+            "-11",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "-11",
+            "0",
+            "0",
+            "-11",
+            "0",
+            "-11",
+            "-22",
+            "-22",
+            "-1",
+            "0"
+          ],
+          "objective_exact": "-748/67",
+          "floating_objective": -11.164179104477613
+        },
+        "maximum_unique_winner_margin_exact": "11/67",
+        "classification": "strict inferior winner"
+      },
+      {
+        "action_index": 2,
+        "true_regret_exact": "473/67",
+        "certificate": {
+          "floating_success": true,
+          "floating_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+          "certified": true,
+          "reason": "exact optimum",
+          "reconstruction": "bounded-denominator proposal",
+          "primal": {
+            "3": "14/67",
+            "6": "7/67",
+            "12": "6/67",
+            "121": "4/67",
+            "503": "3/67",
+            "951": "2/67",
+            "971": "1/67",
+            "983": "5/67",
+            "1003": "5/67",
+            "1083": "5/67",
+            "1249": "1/67",
+            "1255": "6/67",
+            "1267": "1/67",
+            "1268": "7/67",
+            "1680": "1089/67",
+            "1681": "352/67"
+          },
+          "dual": [
+            "0",
+            "0",
+            "0",
+            "0",
+            "11/2",
+            "0",
+            "0",
+            "11/2",
+            "0",
+            "-11/2",
+            "-11/4",
+            "0",
+            "0",
+            "-11/4",
+            "0",
+            "0",
+            "-11/4",
+            "0",
+            "0",
+            "0",
+            "-11",
+            "0",
+            "0",
+            "-11",
+            "0",
+            "-11/2",
+            "-11",
+            "-22",
+            "0",
+            "-1"
+          ],
+          "objective_exact": "-1089/67",
+          "floating_objective": -16.253731343283583
+        },
+        "maximum_unique_winner_margin_exact": "352/67",
+        "classification": "strict inferior winner"
+      }
+    ],
+    "no_true_inferior_action": false,
+    "strict_wrong_winner_possible": true,
+    "top_tie_possible": false
+  },
+  {
+    "key_id": 4479,
+    "reach": 14,
+    "actions": [
+      5,
+      6,
+      7
+    ],
+    "true_values_exact": [
+      "10",
+      "10",
+      "10"
+    ],
+    "cases": [],
+    "no_true_inferior_action": true,
+    "strict_wrong_winner_possible": false,
+    "top_tie_possible": false
+  },
+  {
+    "key_id": 494212,
+    "reach": 2,
+    "actions": [
+      8,
+      9,
+      10
+    ],
+    "true_values_exact": [
+      "10",
+      "10",
+      "10"
+    ],
+    "cases": [],
+    "no_true_inferior_action": true,
+    "strict_wrong_winner_possible": false,
+    "top_tie_possible": false
+  },
+  {
+    "key_id": 496079,
+    "reach": 48,
+    "actions": [
+      0,
+      1
+    ],
+    "true_values_exact": [
+      "253/24",
+      "253/24"
+    ],
+    "cases": [],
+    "no_true_inferior_action": true,
+    "strict_wrong_winner_possible": false,
+    "top_tie_possible": false
+  },
+  {
+    "key_id": 498039,
+    "reach": 117,
+    "actions": [
+      1,
+      3
+    ],
+    "true_values_exact": [
+      "32/13",
+      "148/13"
+    ],
+    "cases": [
+      {
+        "action_index": 0,
+        "true_regret_exact": "116/13",
+        "certificate": {
+          "floating_success": true,
+          "floating_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+          "certified": true,
+          "reason": "exact optimum",
+          "reconstruction": "bounded-denominator proposal",
+          "primal": {
+            "111": "2/39",
+            "148": "1/117",
+            "171": "1/13",
+            "176": "2/39",
+            "199": "25/117",
+            "200": "14/117",
+            "201": "1/117",
+            "208": "10/117",
+            "224": "19/117",
+            "225": "1/39",
+            "264": "5/117",
+            "290": "1/39",
+            "482": "5/39",
+            "560": "356/39"
+          },
+          "dual": [
+            "-12",
+            "0",
+            "0",
+            "-24",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "12",
+            "12",
+            "0",
+            "12",
+            "12",
+            "0",
+            "-12",
+            "-24",
+            "-1"
+          ],
+          "objective_exact": "-356/39",
+          "floating_objective": -9.128205128205128
+        },
+        "maximum_unique_winner_margin_exact": "-112/39",
+        "classification": "excluded from top"
+      }
+    ],
+    "no_true_inferior_action": false,
+    "strict_wrong_winner_possible": false,
+    "top_tie_possible": false
+  },
+  {
+    "key_id": 501753,
+    "reach": 17,
+    "actions": [
+      8,
+      11
+    ],
+    "true_values_exact": [
+      "10",
+      "110/17"
+    ],
+    "cases": [
+      {
+        "action_index": 1,
+        "true_regret_exact": "60/17",
+        "certificate": {
+          "floating_success": true,
+          "floating_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+          "certified": true,
+          "reason": "exact optimum",
+          "reconstruction": "bounded-denominator proposal",
+          "primal": {
+            "369": "2/17",
+            "465": "3/17",
+            "479": "3/17",
+            "498": "3/17",
+            "509": "2/17",
+            "518": "2/17",
+            "535": "2/17",
+            "560": "110/17"
+          },
+          "dual": [
+            "0",
+            "0",
+            "10",
+            "10",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "-10",
+            "0",
+            "0",
+            "-10",
+            "0",
+            "0",
+            "-10",
+            "0",
+            "-10",
+            "-10",
+            "-1"
+          ],
+          "objective_exact": "-110/17",
+          "floating_objective": -6.470588235294117
+        },
+        "maximum_unique_winner_margin_exact": "-60/17",
+        "classification": "excluded from top"
+      }
+    ],
+    "no_true_inferior_action": false,
+    "strict_wrong_winner_possible": false,
+    "top_tie_possible": false
+  },
+  {
+    "key_id": 505456,
+    "reach": 12,
+    "actions": [
+      8,
+      11
+    ],
+    "true_values_exact": [
+      "10",
+      "15/2"
+    ],
+    "cases": [
+      {
+        "action_index": 1,
+        "true_regret_exact": "5/2",
+        "certificate": {
+          "floating_success": true,
+          "floating_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+          "certified": true,
+          "reason": "exact optimum",
+          "reconstruction": "bounded-denominator proposal",
+          "primal": {
+            "149": "1/4",
+            "279": "1/12",
+            "289": "1/6",
+            "369": "1/4",
+            "508": "1/12",
+            "509": "1/12",
+            "515": "1/12",
+            "560": "15/2"
+          },
+          "dual": [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "10",
+            "0",
+            "-20",
+            "-10",
+            "-20",
+            "0",
+            "10",
+            "0",
+            "0",
+            "0",
+            "-10",
+            "-1"
+          ],
+          "objective_exact": "-15/2",
+          "floating_objective": -7.5
+        },
+        "maximum_unique_winner_margin_exact": "-5/2",
+        "classification": "excluded from top"
+      }
+    ],
+    "no_true_inferior_action": false,
+    "strict_wrong_winner_possible": false,
+    "top_tie_possible": false
+  },
+  {
+    "key_id": 508958,
+    "reach": 6,
+    "actions": [
+      5,
+      6,
+      11
+    ],
+    "true_values_exact": [
+      "0",
+      "0",
+      "0"
+    ],
+    "cases": [],
+    "no_true_inferior_action": true,
+    "strict_wrong_winner_possible": false,
+    "top_tie_possible": false
+  },
+  {
+    "key_id": 512024,
+    "reach": 3,
+    "actions": [
+      4,
+      7
+    ],
+    "true_values_exact": [
+      "11",
+      "11"
+    ],
+    "cases": [],
+    "no_true_inferior_action": true,
+    "strict_wrong_winner_possible": false,
+    "top_tie_possible": false
+  },
+  {
+    "key_id": 513838,
+    "reach": 12,
+    "actions": [
+      5,
+      6,
+      7
+    ],
+    "true_values_exact": [
+      "10",
+      "10",
+      "10"
+    ],
+    "cases": [],
+    "no_true_inferior_action": true,
+    "strict_wrong_winner_possible": false,
+    "top_tie_possible": false
+  },
+  {
+    "key_id": 1005992,
+    "reach": 2,
+    "actions": [
+      8,
+      9,
+      10
+    ],
+    "true_values_exact": [
+      "10",
+      "10",
+      "10"
+    ],
+    "cases": [],
+    "no_true_inferior_action": true,
+    "strict_wrong_winner_possible": false,
+    "top_tie_possible": false
+  },
+  {
+    "key_id": 1011032,
+    "reach": 3,
+    "actions": [
+      0,
+      1,
+      11
+    ],
+    "true_values_exact": [
+      "0",
+      "0",
+      "0"
+    ],
+    "cases": [],
+    "no_true_inferior_action": true,
+    "strict_wrong_winner_possible": false,
+    "top_tie_possible": false
+  },
+  {
+    "key_id": 1015976,
+    "reach": 150,
+    "actions": [
+      0,
+      3
+    ],
+    "true_values_exact": [
+      "0",
+      "13"
+    ],
+    "cases": [
+      {
+        "action_index": 0,
+        "true_regret_exact": "13",
+        "certificate": {
+          "floating_success": true,
+          "floating_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+          "certified": true,
+          "reason": "exact optimum",
+          "reconstruction": "bounded-denominator proposal",
+          "primal": {
+            "6": "13/250",
+            "45": "17/250",
+            "55": "12/125",
+            "70": "1/125",
+            "71": "17/125",
+            "91": "1/250",
+            "99": "9/250",
+            "108": "1/125",
+            "124": "13/50",
+            "152": "1/50",
+            "159": "3/125",
+            "174": "1/5",
+            "206": "11/125"
+          },
+          "dual": [
+            "0",
+            "0",
+            "13",
+            "0",
+            "0",
+            "13",
+            "0",
+            "-13",
+            "0",
+            "-13",
+            "0",
+            "13",
+            "0",
+            "0",
+            "13",
+            "0",
+            "0",
+            "13",
+            "0",
+            "0",
+            "13",
+            "0",
+            "-1"
+          ],
+          "objective_exact": "0",
+          "floating_objective": 0.0
+        },
+        "maximum_unique_winner_margin_exact": "-13",
+        "classification": "excluded from top"
+      }
+    ],
+    "no_true_inferior_action": false,
+    "strict_wrong_winner_possible": false,
+    "top_tie_possible": false
+  },
+  {
+    "key_id": 1025516,
+    "reach": 6,
+    "actions": [
+      8,
+      10
+    ],
+    "true_values_exact": [
+      "10",
+      "10"
+    ],
+    "cases": [],
+    "no_true_inferior_action": true,
+    "strict_wrong_winner_possible": false,
+    "top_tie_possible": false
+  },
+  {
+    "key_id": 1035165,
+    "reach": 4,
+    "actions": [
+      6,
+      8,
+      10
+    ],
+    "true_values_exact": [
+      "10",
+      "10",
+      "10"
+    ],
+    "cases": [],
+    "no_true_inferior_action": true,
+    "strict_wrong_winner_possible": false,
+    "top_tie_possible": false
+  },
+  {
+    "key_id": 1044562,
+    "reach": 4,
+    "actions": [
+      5,
+      6
+    ],
+    "true_values_exact": [
+      "10",
+      "10"
+    ],
+    "cases": [],
+    "no_true_inferior_action": true,
+    "strict_wrong_winner_possible": false,
+    "top_tie_possible": false
+  },
+  {
+    "key_id": 1052770,
+    "reach": 6,
+    "actions": [
+      1,
+      4,
+      7
+    ],
+    "true_values_exact": [
+      "10",
+      "0",
+      "10"
+    ],
+    "cases": [
+      {
+        "action_index": 1,
+        "true_regret_exact": "10",
+        "certificate": {
+          "floating_success": true,
+          "floating_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+          "certified": true,
+          "reason": "exact optimum",
+          "reconstruction": "bounded-denominator proposal",
+          "primal": {
+            "18": "1/6",
+            "19": "1/3",
+            "21": "1/6",
+            "23": "1/3"
+          },
+          "dual": [
+            "0",
+            "-10",
+            "-10",
+            "0",
+            "0",
+            "-10",
+            "-10",
+            "0",
+            "-10",
+            "0",
+            "0",
+            "-10",
+            "0",
+            "0",
+            "0",
+            "0",
+            "10",
+            "10",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "-1"
+          ],
+          "objective_exact": "0",
+          "floating_objective": 0.0
+        },
+        "maximum_unique_winner_margin_exact": "-10",
+        "classification": "excluded from top"
+      }
+    ],
+    "no_true_inferior_action": false,
+    "strict_wrong_winner_possible": false,
+    "top_tie_possible": false
+  },
+  {
+    "key_id": 1057568,
+    "reach": 3,
+    "actions": [
+      5,
+      6,
+      7
+    ],
+    "true_values_exact": [
+      "10",
+      "10",
+      "10"
+    ],
+    "cases": [],
+    "no_true_inferior_action": true,
+    "strict_wrong_winner_possible": false,
+    "top_tie_possible": false
+  },
+  {
+    "key_id": 1553102,
+    "reach": 2,
+    "actions": [
+      8,
+      9,
+      10
+    ],
+    "true_values_exact": [
+      "10",
+      "10",
+      "10"
+    ],
+    "cases": [],
+    "no_true_inferior_action": true,
+    "strict_wrong_winner_possible": false,
+    "top_tie_possible": false
+  },
+  {
+    "key_id": 1563637,
+    "reach": 2,
+    "actions": [
+      9,
+      10
+    ],
+    "true_values_exact": [
+      "0",
+      "0"
+    ],
+    "cases": [],
+    "no_true_inferior_action": true,
+    "strict_wrong_winner_possible": false,
+    "top_tie_possible": false
+  },
+  {
+    "key_id": 1572038,
+    "reach": 11,
+    "actions": [
+      1,
+      3,
+      8
+    ],
+    "true_values_exact": [
+      "0",
+      "11",
+      "0"
+    ],
+    "cases": [
+      {
+        "action_index": 0,
+        "true_regret_exact": "11",
+        "certificate": {
+          "floating_success": true,
+          "floating_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+          "certified": true,
+          "reason": "exact optimum",
+          "reconstruction": "bounded-denominator proposal",
+          "primal": {
+            "54": "1/11",
+            "66": "2/11",
+            "71": "2/11",
+            "79": "1/11",
+            "83": "2/11",
+            "84": "2/11",
+            "89": "1/11",
+            "90": "5",
+            "92": "6"
+          },
+          "dual": [
+            "11",
+            "0",
+            "11",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "-11",
+            "0",
+            "0",
+            "-11",
+            "0",
+            "0",
+            "-11",
+            "0",
+            "0",
+            "-11",
+            "-1",
+            "0"
+          ],
+          "objective_exact": "-5",
+          "floating_objective": -5.0
+        },
+        "maximum_unique_winner_margin_exact": "-6",
+        "classification": "excluded from top"
+      },
+      {
+        "action_index": 2,
+        "true_regret_exact": "11",
+        "certificate": {
+          "floating_success": true,
+          "floating_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+          "certified": true,
+          "reason": "exact optimum",
+          "reconstruction": "bounded-denominator proposal",
+          "primal": {
+            "54": "1/11",
+            "66": "2/11",
+            "71": "2/11",
+            "79": "1/11",
+            "83": "2/11",
+            "84": "2/11",
+            "89": "1/11",
+            "90": "5",
+            "91": "6"
+          },
+          "dual": [
+            "11",
+            "0",
+            "11",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "-11",
+            "0",
+            "0",
+            "-11",
+            "0",
+            "0",
+            "-11",
+            "0",
+            "0",
+            "-11",
+            "0",
+            "-1"
+          ],
+          "objective_exact": "-5",
+          "floating_objective": -5.0
+        },
+        "maximum_unique_winner_margin_exact": "-6",
+        "classification": "excluded from top"
+      }
+    ],
+    "no_true_inferior_action": false,
+    "strict_wrong_winner_possible": false,
+    "top_tie_possible": false
+  },
+  {
+    "key_id": 1587755,
+    "reach": 2,
+    "actions": [
+      2,
+      3,
+      4
+    ],
+    "true_values_exact": [
+      "12",
+      "12",
+      "12"
+    ],
+    "cases": [],
+    "no_true_inferior_action": true,
+    "strict_wrong_winner_possible": false,
+    "top_tie_possible": false
+  },
+  {
+    "key_id": 1604534,
+    "reach": 6,
+    "actions": [
+      3,
+      4,
+      5
+    ],
+    "true_values_exact": [
+      "0",
+      "0",
+      "0"
+    ],
+    "cases": [],
+    "no_true_inferior_action": true,
+    "strict_wrong_winner_possible": false,
+    "top_tie_possible": false
+  },
+  {
+    "key_id": 1621288,
+    "reach": 6,
+    "actions": [
+      5,
+      6,
+      8
+    ],
+    "true_values_exact": [
+      "10",
+      "10",
+      "25/3"
+    ],
+    "cases": [
+      {
+        "action_index": 2,
+        "true_regret_exact": "5/3",
+        "certificate": {
+          "floating_success": true,
+          "floating_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+          "certified": true,
+          "reason": "exact optimum",
+          "reconstruction": "bounded-denominator proposal",
+          "primal": {
+            "40": "1/3",
+            "42": "1/6",
+            "46": "1/6",
+            "74": "1/3",
+            "90": "10"
+          },
+          "dual": [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "-1"
+          ],
+          "objective_exact": "-10",
+          "floating_objective": -10.0
+        },
+        "maximum_unique_winner_margin_exact": "0",
+        "classification": "top tie"
+      }
+    ],
+    "no_true_inferior_action": false,
+    "strict_wrong_winner_possible": false,
+    "top_tie_possible": true
+  },
+  {
+    "key_id": 1635931,
+    "reach": 3,
+    "actions": [
+      4,
+      7,
+      10
+    ],
+    "true_values_exact": [
+      "10",
+      "10",
+      "10"
+    ],
+    "cases": [],
+    "no_true_inferior_action": true,
+    "strict_wrong_winner_possible": false,
+    "top_tie_possible": false
+  },
+  {
+    "key_id": 1644515,
+    "reach": 2,
+    "actions": [
+      5,
+      6,
+      7
+    ],
+    "true_values_exact": [
+      "10",
+      "10",
+      "10"
+    ],
+    "cases": [],
+    "no_true_inferior_action": true,
+    "strict_wrong_winner_possible": false,
+    "top_tie_possible": false
+  }
+]

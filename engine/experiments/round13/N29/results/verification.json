@@ -1,0 +1,11 @@
+{
+  "known_cases": [
+    "screen_S3R4n3_t-1_0002296.json",
+    "screen_S3R4n3_t-1_0002699.json",
+    "confirmation_S3R4n3_t-1_0000233.json"
+  ],
+  "unary_candidates": 16,
+  "joint_candidates": 21,
+  "all_direction_interval_ranking_marginal_KL_checks_pass": true,
+  "scope": "Separate algebra/65digit path; shared Decimal primitive, old payoff correctness inherited pending audit; not new replication."
+}

@@ -1,0 +1,138 @@
+{
+  "method": "B",
+  "actual_method": "B",
+  "target": "bidL on structuralF",
+  "clock": "process_time",
+  "address_prefix": [
+    2530000000,
+    20056,
+    7,
+    9
+  ],
+  "pilot_batches": 29,
+  "effective_M": 464,
+  "pilot_seconds": 0.125,
+  "main_seconds": 0.0,
+  "sampler_seconds": 0.125,
+  "sampler_cpu_seconds": 0.125,
+  "sampler_wall_seconds": 0.5315158000012161,
+  "pilot_wall_seconds": 0.3495556999987457,
+  "main_wall_seconds": 0.18180999999458436,
+  "pilot_cap_hit": false,
+  "resets": 0,
+  "fallbacks": 0,
+  "ess": 29.734378353057693,
+  "max_weight": 0.03465489242646931,
+  "unique_proposals": 464,
+  "unique_output_worlds": 16,
+  "unique_output_indices": 16,
+  "resampling_u": 0.5993966442240366,
+  "K": 16,
+  "stage": "calibration",
+  "g": 7,
+  "round_index": 9,
+  "hero": 3,
+  "info": {
+    "seat": 3,
+    "n_players": 4,
+    "dealer": 1,
+    "n_cards": 4,
+    "trump": -1,
+    "hand": 584115552256,
+    "bids": [
+      [
+        2,
+        0
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        3
+      ]
+    ],
+    "tricks_won": [
+      0,
+      2,
+      0,
+      0
+    ],
+    "current_trick": [
+      [
+        1,
+        9
+      ],
+      [
+        2,
+        45
+      ]
+    ],
+    "history": [
+      [
+        2,
+        17
+      ],
+      [
+        3,
+        24
+      ],
+      [
+        0,
+        15
+      ],
+      [
+        1,
+        25
+      ],
+      [
+        1,
+        12
+      ],
+      [
+        2,
+        36
+      ],
+      [
+        3,
+        3
+      ],
+      [
+        0,
+        5
+      ],
+      [
+        1,
+        9
+      ],
+      [
+        2,
+        45
+      ]
+    ],
+    "trick_winners": [
+      1,
+      1
+    ],
+    "voids": [
+      0,
+      0,
+      1,
+      0
+    ],
+    "phase": 1,
+    "cards_left_counts": [
+      2,
+      1,
+      1,
+      2
+    ]
+  },
+  "legal": 584115552256,
+  "raw_sha256": "728ba3a3f2456b4109970bfbd3ddb72aebc61d262b321d5c3df6f8cc18c06681"
+}

@@ -1,0 +1,85 @@
+{
+  "method": "B",
+  "actual_method": "B",
+  "target": "bidL on structuralF",
+  "clock": "process_time",
+  "address_prefix": [
+    2530000000,
+    20056,
+    7,
+    14
+  ],
+  "pilot_batches": 334,
+  "effective_M": 5344,
+  "pilot_seconds": 0.109375,
+  "main_seconds": 0.1875,
+  "sampler_seconds": 0.296875,
+  "sampler_cpu_seconds": 0.296875,
+  "sampler_wall_seconds": 7.2986154000027454,
+  "pilot_wall_seconds": 4.071076500003983,
+  "main_wall_seconds": 3.2270160999978543,
+  "pilot_cap_hit": false,
+  "resets": 0,
+  "fallbacks": 0,
+  "ess": 4998.176594468289,
+  "max_weight": 0.00020015635069581207,
+  "unique_proposals": 5344,
+  "unique_output_worlds": 16,
+  "unique_output_indices": 16,
+  "resampling_u": 0.01610790397165407,
+  "K": 16,
+  "stage": "calibration",
+  "g": 7,
+  "round_index": 14,
+  "hero": 3,
+  "info": {
+    "seat": 3,
+    "n_players": 4,
+    "dealer": 2,
+    "n_cards": 3,
+    "trump": -1,
+    "hand": 70368748372224,
+    "bids": [
+      [
+        3,
+        3
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        2,
+        1
+      ]
+    ],
+    "tricks_won": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "current_trick": [],
+    "history": [],
+    "trick_winners": [],
+    "voids": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "phase": 1,
+    "cards_left_counts": [
+      3,
+      3,
+      3,
+      3
+    ]
+  },
+  "legal": 70368748372224,
+  "raw_sha256": "c97a7eb367ca8754c1d14cec28e269dc2e0c7533d14ac01c6017024167b08606"
+}

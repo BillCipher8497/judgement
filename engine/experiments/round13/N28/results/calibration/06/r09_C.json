@@ -1,0 +1,130 @@
+{
+  "method": "C",
+  "actual_method": "C",
+  "target": "bidL on structuralF",
+  "clock": "process_time",
+  "address_prefix": [
+    2530000000,
+    20056,
+    6,
+    9
+  ],
+  "pilot_batches": 11,
+  "effective_M": 176,
+  "pilot_seconds": 0.109375,
+  "main_seconds": 0.078125,
+  "sampler_seconds": 0.1875,
+  "sampler_cpu_seconds": 0.1875,
+  "sampler_wall_seconds": 3.2940397999991546,
+  "pilot_wall_seconds": 1.960713799999212,
+  "main_wall_seconds": 1.3332214999973075,
+  "pilot_cap_hit": false,
+  "resets": 0,
+  "fallbacks": 0,
+  "ess": 11.124247460742499,
+  "max_weight": 0.24941296971168636,
+  "unique_proposals": 176,
+  "unique_output_worlds": 13,
+  "unique_output_indices": 13,
+  "resampling_u": 0.8677909985159742,
+  "K": 16,
+  "stage": "calibration",
+  "g": 6,
+  "round_index": 9,
+  "hero": 2,
+  "info": {
+    "seat": 2,
+    "n_players": 4,
+    "dealer": 1,
+    "n_cards": 4,
+    "trump": -1,
+    "hand": 140737488355330,
+    "bids": [
+      [
+        2,
+        1
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        4
+      ]
+    ],
+    "tricks_won": [
+      0,
+      2,
+      0,
+      0
+    ],
+    "current_trick": [
+      [
+        1,
+        22
+      ]
+    ],
+    "history": [
+      [
+        2,
+        36
+      ],
+      [
+        3,
+        29
+      ],
+      [
+        0,
+        31
+      ],
+      [
+        1,
+        37
+      ],
+      [
+        1,
+        21
+      ],
+      [
+        2,
+        15
+      ],
+      [
+        3,
+        20
+      ],
+      [
+        0,
+        17
+      ],
+      [
+        1,
+        22
+      ]
+    ],
+    "trick_winners": [
+      1,
+      1
+    ],
+    "voids": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "phase": 1,
+    "cards_left_counts": [
+      2,
+      1,
+      2,
+      2
+    ]
+  },
+  "legal": 140737488355330,
+  "raw_sha256": "bb25a8cb6b783c1814b419ca20c5a707036fb25b8c8eb05bcb868642225e3e29"
+}

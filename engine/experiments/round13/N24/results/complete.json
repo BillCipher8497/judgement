@@ -1,0 +1,54 @@
+{
+  "utc": "2026-11-23T17:56:16.274064+00:00",
+  "summaries": {
+    "S3R4n3_t0": {
+      "n_contexts": 32,
+      "n_choices_changed": 0,
+      "fits": {
+        "default": {
+          "n_decision_relevant": 11,
+          "n_positive_regret": 0,
+          "n_optimizer_status_failures": 8,
+          "n_marginal_threshold_failures": 12,
+          "n_ambiguous_relevant_actions": 3,
+          "max_marginal_residual_numeric": 4.43243072245636e-08,
+          "sampling_CI": null
+        },
+        "tight": {
+          "n_decision_relevant": 11,
+          "n_positive_regret": 0,
+          "n_optimizer_status_failures": 8,
+          "n_marginal_threshold_failures": 12,
+          "n_ambiguous_relevant_actions": 3,
+          "max_marginal_residual_numeric": 4.43243072245636e-08,
+          "sampling_CI": null
+        }
+      }
+    },
+    "S3R4n3_t-1": {
+      "n_contexts": 32,
+      "n_choices_changed": 0,
+      "fits": {
+        "default": {
+          "n_decision_relevant": 8,
+          "n_positive_regret": 0,
+          "n_optimizer_status_failures": 8,
+          "n_marginal_threshold_failures": 12,
+          "n_ambiguous_relevant_actions": 3,
+          "max_marginal_residual_numeric": 4.679030296550479e-08,
+          "sampling_CI": null
+        },
+        "tight": {
+          "n_decision_relevant": 8,
+          "n_positive_regret": 0,
+          "n_optimizer_status_failures": 8,
+          "n_marginal_threshold_failures": 12,
+          "n_ambiguous_relevant_actions": 3,
+          "max_marginal_residual_numeric": 4.679030296550479e-08,
+          "sampling_CI": null
+        }
+      }
+    }
+  },
+  "scope": "Deterministic privileged numerical product-oracle fits; no exact optimum/learning/game gain claim."
+}

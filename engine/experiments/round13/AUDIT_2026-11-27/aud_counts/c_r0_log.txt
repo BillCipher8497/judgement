@@ -1,0 +1,12 @@
+contexts per stage {'pilot': 96, 'train': 24576, 'selection': 3072, 'safeguard': 3072, 'held': 3072, 'fixtures': 768} total 34656
+pairwise hand overlap {'train-selection': 0, 'train-safeguard': 0, 'train-held': 0, 'selection-safeguard': 0, 'selection-held': 0, 'safeguard-held': 0}
+fits 20 candidates 480 selection mismatches 0 no-activation fallbacks 0
+hard: fixtures changed 432/768 hands 431 seats [0, 1, 2, 3] act_ok True; safeguard -0.38509115 [-0.49700516,-0.27317713] n=3072; pass False (saved False)
+set: fixtures changed 18/768 hands 18 seats [0, 1, 2, 3] act_ok True; safeguard -0.01074219 [-0.03531175,0.01382738] n=3072; pass True (saved True)
+mse: fixtures changed 4/768 hands 4 seats [1, 2, 3] act_ok False; safeguard -0.01692708 [-0.03383131,-0.00002285] n=3072; pass False (saved False)
+direct: fixtures changed 4/768 hands 4 seats [0, 1, 3] act_ok False; safeguard -0.00032552 [-0.01469136,0.01404031] n=3072; pass False (saved False)
+primary pair pass False saved False game_arms saved [] games dir exists False
+held hard: -0.34375000 [-0.45582189,-0.23167811] n=3072 strata=96  saved -0.34375000 [-0.4558218891164357, -0.23167811088356433]
+held set: -0.01725260 [-0.03741813,0.00291293] n=3072 strata=96  saved -0.01725260 [-0.037418133374845994, 0.0029129250415126547]
+held mse: -0.00423177 [-0.01252589,0.00406235] n=3072 strata=96  saved -0.00423177 [-0.01252588925749372, 0.004062347590827052]
+held direct: 0.00488281 [-0.00468732,0.01445295] n=3072 strata=96  saved 0.00488281 [-0.004687324143261982, 0.014452949143261982]

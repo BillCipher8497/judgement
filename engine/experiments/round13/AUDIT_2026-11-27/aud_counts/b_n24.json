@@ -1,0 +1,3137 @@
+{
+ "rows": [
+  {
+   "tag": "S3R4n3_t0",
+   "key": 0,
+   "relevant": false,
+   "W": 1680,
+   "n_actions": 3,
+   "same_theta": true,
+   "default_success": false,
+   "default_msg": "ABNORMAL: ",
+   "default_nit": 56,
+   "default_res": 2.2358731477378768e-08,
+   "default_flag_res": true,
+   "default_margin": 0.0,
+   "default_amb": true,
+   "default_choice": 0,
+   "default_regret": "0",
+   "default_near": [
+    0,
+    1,
+    2
+   ],
+   "default_near_regrets": [
+    "0",
+    "0",
+    "0"
+   ],
+   "default_second_true_gap": null,
+   "default_match": true,
+   "default_mtime": 1795456566.3145356,
+   "tight_success": false,
+   "tight_msg": "ABNORMAL: ",
+   "tight_nit": 56,
+   "tight_res": 2.2358731477378768e-08,
+   "tight_flag_res": true,
+   "tight_margin": 0.0,
+   "tight_amb": true,
+   "tight_choice": 0,
+   "tight_regret": "0",
+   "tight_near": [
+    0,
+    1,
+    2
+   ],
+   "tight_near_regrets": [
+    "0",
+    "0",
+    "0"
+   ],
+   "tight_second_true_gap": null,
+   "tight_match": true,
+   "tight_mtime": 1795456566.3436556
+  },
+  {
+   "tag": "S3R4n3_t0",
+   "key": 653,
+   "relevant": true,
+   "W": 1680,
+   "n_actions": 3,
+   "same_theta": true,
+   "default_success": true,
+   "default_msg": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+   "default_nit": 54,
+   "default_res": 3.7048298318076434e-09,
+   "default_flag_res": false,
+   "default_margin": 4.440892098500626e-15,
+   "default_amb": true,
+   "default_choice": 0,
+   "default_regret": "0",
+   "default_near": [
+    0,
+    1
+   ],
+   "default_near_regrets": [
+    "0",
+    "0"
+   ],
+   "default_second_true_gap": null,
+   "default_match": true,
+   "default_mtime": 1795456566.3916657,
+   "tight_success": true,
+   "tight_msg": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+   "tight_nit": 54,
+   "tight_res": 3.7048298318076434e-09,
+   "tight_flag_res": false,
+   "tight_margin": 4.440892098500626e-15,
+   "tight_amb": true,
+   "tight_choice": 0,
+   "tight_regret": "0",
+   "tight_near": [
+    0,
+    1
+   ],
+   "tight_near_regrets": [
+    "0",
+    "0"
+   ],
+   "tight_second_true_gap": null,
+   "tight_match": true,
+   "tight_mtime": 1795456566.4182093
+  },
+  {
+   "tag": "S3R4n3_t0",
+   "key": 1294,
+   "relevant": true,
+   "W": 1680,
+   "n_actions": 3,
+   "same_theta": true,
+   "default_success": true,
+   "default_msg": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+   "default_nit": 59,
+   "default_res": 4.577676127048846e-09,
+   "default_flag_res": false,
+   "default_margin": 1.259681184357616,
+   "default_amb": false,
+   "default_choice": 0,
+   "default_regret": "0",
+   "default_near": [
+    0
+   ],
+   "default_near_regrets": [
+    "0"
+   ],
+   "default_second_true_gap": null,
+   "default_match": true,
+   "default_mtime": 1795456566.4767952,
+   "tight_success": true,
+   "tight_msg": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+   "tight_nit": 59,
+   "tight_res": 4.577676127048846e-09,
+   "tight_flag_res": false,
+   "tight_margin": 1.259681184357616,
+   "tight_amb": false,
+   "tight_choice": 0,
+   "tight_regret": "0",
+   "tight_near": [
+    0
+   ],
+   "tight_near_regrets": [
+    "0"
+   ],
+   "tight_second_true_gap": null,
+   "tight_match": true,
+   "tight_mtime": 1795456566.5014527
+  },
+  {
+   "tag": "S3R4n3_t0",
+   "key": 1929,
+   "relevant": false,
+   "W": 1680,
+   "n_actions": 3,
+   "same_theta": true,
+   "default_success": true,
+   "default_msg": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+   "default_nit": 60,
+   "default_res": 5.4069478894192e-09,
+   "default_flag_res": false,
+   "default_margin": 0.756074600199879,
+   "default_amb": false,
+   "default_choice": 0,
+   "default_regret": "0",
+   "default_near": [
+    0
+   ],
+   "default_near_regrets": [
+    "0"
+   ],
+   "default_second_true_gap": null,
+   "default_match": true,
+   "default_mtime": 1795456566.5565588,
+   "tight_success": true,
+   "tight_msg": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+   "tight_nit": 60,
+   "tight_res": 5.4069478894192e-09,
+   "tight_flag_res": false,
+   "tight_margin": 0.756074600199879,
+   "tight_amb": false,
+   "tight_choice": 0,
+   "tight_regret": "0",
+   "tight_near": [
+    0
+   ],
+   "tight_near_regrets": [
+    "0"
+   ],
+   "tight_second_true_gap": null,
+   "tight_match": true,
+   "tight_mtime": 1795456566.5775306
+  },
+  {
+   "tag": "S3R4n3_t0",
+   "key": 2561,
+   "relevant": true,
+   "W": 1680,
+   "n_actions": 3,
+   "same_theta": true,
+   "default_success": true,
+   "default_msg": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+   "default_nit": 53,
+   "default_res": 4.43243072245636e-08,
+   "default_flag_res": true,
+   "default_margin": 2.2886645817034923,
+   "default_amb": false,
+   "default_choice": 1,
+   "default_regret": "0",
+   "default_near": [
+    1
+   ],
+   "default_near_regrets": [
+    "0"
+   ],
+   "default_second_true_gap": null,
+   "default_match": true,
+   "default_mtime": 1795456566.6310904,
+   "tight_success": true,
+   "tight_msg": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+   "tight_nit": 53,
+   "tight_res": 4.43243072245636e-08,
+   "tight_flag_res": true,
+   "tight_margin": 2.2886645817034923,
+   "tight_amb": false,
+   "tight_choice": 1,
+   "tight_regret": "0",
+   "tight_near": [
+    1
+   ],
+   "tight_near_regrets": [
+    "0"
+   ],
+   "tight_second_true_gap": null,
+   "tight_match": true,
+   "tight_mtime": 1795456566.6546264
+  },
+  {
+   "tag": "S3R4n3_t0",
+   "key": 3190,
+   "relevant": false,
+   "W": 1680,
+   "n_actions": 3,
+   "same_theta": true,
+   "default_success": true,
+   "default_msg": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+   "default_nit": 55,
+   "default_res": 2.1257363203019963e-08,
+   "default_flag_res": true,
+   "default_margin": 1.0658141036401503e-14,
+   "default_amb": true,
+   "default_choice": 1,
+   "default_regret": "0",
+   "default_near": [
+    1,
+    2
+   ],
+   "default_near_regrets": [
+    "0",
+    "0"
+   ],
+   "default_second_true_gap": null,
+   "default_match": true,
+   "default_mtime": 1795456566.704432,
+   "tight_success": true,
+   "tight_msg": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+   "tight_nit": 55,
+   "tight_res": 2.1257363203019963e-08,
+   "tight_flag_res": true,
+   "tight_margin": 1.0658141036401503e-14,
+   "tight_amb": true,
+   "tight_choice": 1,
+   "tight_regret": "0",
+   "tight_near": [
+    1,
+    2
+   ],
+   "tight_near_regrets": [
+    "0",
+    "0"
+   ],
+   "tight_second_true_gap": null,
+   "tight_match": true,
+   "tight_mtime": 1795456566.7230196
+  },
+  {
+   "tag": "S3R4n3_t0",
+   "key": 3825,
+   "relevant": true,
+   "W": 1680,
+   "n_actions": 3,
+   "same_theta": true,
+   "default_success": true,
+   "default_msg": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+   "default_nit": 55,
+   "default_res": 2.6648378503857373e-09,
+   "default_flag_res": false,
+   "default_margin": 5.511916399766518,
+   "default_amb": false,
+   "default_choice": 1,
+   "default_regret": "0",
+   "default_near": [
+    1
+   ],
+   "default_near_regrets": [
+    "0"
+   ],
+   "default_second_true_gap": null,
+   "default_match": true,
+   "default_mtime": 1795456566.7728434,
+   "tight_success": true,
+   "tight_msg": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+   "tight_nit": 55,
+   "tight_res": 2.6648378503857373e-09,
+   "tight_flag_res": false,
+   "tight_margin": 5.511916399766518,
+   "tight_amb": false,
+   "tight_choice": 1,
+   "tight_regret": "0",
+   "tight_near": [
+    1
+   ],
+   "tight_near_regrets": [
+    "0"
+   ],
+   "tight_second_true_gap": null,
+   "tight_match": true,
+   "tight_mtime": 1795456566.794865
+  },
+  {
+   "tag": "S3R4n3_t0",
+   "key": 4479,
+   "relevant": false,
+   "W": 1680,
+   "n_actions": 3,
+   "same_theta": true,
+   "default_success": true,
+   "default_msg": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+   "default_nit": 57,
+   "default_res": 3.1004350753427445e-08,
+   "default_flag_res": true,
+   "default_margin": 0.0,
+   "default_amb": true,
+   "default_choice": 0,
+   "default_regret": "0",
+   "default_near": [
+    0,
+    1,
+    2
+   ],
+   "default_near_regrets": [
+    "0",
+    "0",
+    "0"
+   ],
+   "default_second_true_gap": null,
+   "default_match": true,
+   "default_mtime": 1795456566.8866503,
+   "tight_success": true,
+   "tight_msg": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+   "tight_nit": 57,
+   "tight_res": 3.1004350753427445e-08,
+   "tight_flag_res": true,
+   "tight_margin": 0.0,
+   "tight_amb": true,
+   "tight_choice": 0,
+   "tight_regret": "0",
+   "tight_near": [
+    0,
+    1,
+    2
+   ],
+   "tight_near_regrets": [
+    "0",
+    "0",
+    "0"
+   ],
+   "tight_second_true_gap": null,
+   "tight_match": true,
+   "tight_mtime": 1795456566.9561372
+  },
+  {
+   "tag": "S3R4n3_t0",
+   "key": 494212,
+   "relevant": false,
+   "W": 560,
+   "n_actions": 3,
+   "same_theta": true,
+   "default_success": true,
+   "default_msg": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+   "default_nit": 42,
+   "default_res": 6.706857291760571e-13,
+   "default_flag_res": false,
+   "default_margin": 0.0,
+   "default_amb": true,
+   "default_choice": 0,
+   "default_regret": "0",
+   "default_near": [
+    0,
+    1,
+    2
+   ],
+   "default_near_regrets": [
+    "0",
+    "0",
+    "0"
+   ],
+   "default_second_true_gap": null,
+   "default_match": true,
+   "default_mtime": 1795456567.041648,
+   "tight_success": true,
+   "tight_msg": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+   "tight_nit": 42,
+   "tight_res": 6.706857291760571e-13,
+   "tight_flag_res": false,
+   "tight_margin": 0.0,
+   "tight_amb": true,
+   "tight_choice": 0,
+   "tight_regret": "0",
+   "tight_near": [
+    0,
+    1,
+    2
+   ],
+   "tight_near_regrets": [
+    "0",
+    "0",
+    "0"
+   ],
+   "tight_second_true_gap": null,
+   "tight_match": true,
+   "tight_mtime": 1795456567.0850618
+  },
+  {
+   "tag": "S3R4n3_t0",
+   "key": 496079,
+   "relevant": false,
+   "W": 560,
+   "n_actions": 2,
+   "same_theta": true,
+   "default_success": true,
+   "default_msg": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+   "default_nit": 58,
+   "default_res": 3.483069488385837e-08,
+   "default_flag_res": true,
+   "default_margin": 0.0,
+   "default_amb": true,
+   "default_choice": 0,
+   "default_regret": "0",
+   "default_near": [
+    0,
+    1
+   ],
+   "default_near_regrets": [
+    "0",
+    "0"
+   ],
+   "default_second_true_gap": null,
+   "default_match": true,
+   "default_mtime": 1795456567.1994958,
+   "tight_success": true,
+   "tight_msg": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+   "tight_nit": 58,
+   "tight_res": 3.483069488385837e-08,
+   "tight_flag_res": true,
+   "tight_margin": 0.0,
+   "tight_amb": true,
+   "tight_choice": 0,
+   "tight_regret": "0",
+   "tight_near": [
+    0,
+    1
+   ],
+   "tight_near_regrets": [
+    "0",
+    "0"
+   ],
+   "tight_second_true_gap": null,
+   "tight_match": true,
+   "tight_mtime": 1795456567.263758
+  },
+  {
+   "tag": "S3R4n3_t0",
+   "key": 498039,
+   "relevant": true,
+   "W": 560,
+   "n_actions": 2,
+   "same_theta": true,
+   "default_success": true,
+   "default_msg": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+   "default_nit": 57,
+   "default_res": 7.3576047476819895e-09,
+   "default_flag_res": false,
+   "default_margin": 9.805853810164107,
+   "default_amb": false,
+   "default_choice": 1,
+   "default_regret": "0",
+   "default_near": [
+    1
+   ],
+   "default_near_regrets": [
+    "0"
+   ],
+   "default_second_true_gap": null,
+   "default_match": true,
+   "default_mtime": 1795456567.372418,
+   "tight_success": true,
+   "tight_msg": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+   "tight_nit": 57,
+   "tight_res": 7.3576047476819895e-09,
+   "tight_flag_res": false,
+   "tight_margin": 9.805853810164107,
+   "tight_amb": false,
+   "tight_choice": 1,
+   "tight_regret": "0",
+   "tight_near": [
+    1
+   ],
+   "tight_near_regrets": [
+    "0"
+   ],
+   "tight_second_true_gap": null,
+   "tight_match": true,
+   "tight_mtime": 1795456567.4059615
+  },
+  {
+   "tag": "S3R4n3_t0",
+   "key": 501753,
+   "relevant": true,
+   "W": 560,
+   "n_actions": 2,
+   "same_theta": true,
+   "default_success": true,
+   "default_msg": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+   "default_nit": 55,
+   "default_res": 1.9130954598267635e-09,
+   "default_flag_res": false,
+   "default_margin": 3.883057288361819,
+   "default_amb": false,
+   "default_choice": 0,
+   "default_regret": "0",
+   "default_near": [
+    0
+   ],
+   "default_near_regrets": [
+    "0"
+   ],
+   "default_second_true_gap": null,
+   "default_match": true,
+   "default_mtime": 1795456567.530365,
+   "tight_success": true,
+   "tight_msg": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+   "tight_nit": 55,
+   "tight_res": 1.9130954598267635e-09,
+   "tight_flag_res": false,
+   "tight_margin": 3.883057288361819,
+   "tight_amb": false,
+   "tight_choice": 0,
+   "tight_regret": "0",
+   "tight_near": [
+    0
+   ],
+   "tight_near_regrets": [
+    "0"
+   ],
+   "tight_second_true_gap": null,
+   "tight_match": true,
+   "tight_mtime": 1795456567.5828595
+  },
+  {
+   "tag": "S3R4n3_t0",
+   "key": 505456,
+   "relevant": true,
+   "W": 560,
+   "n_actions": 2,
+   "same_theta": true,
+   "default_success": true,
+   "default_msg": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+   "default_nit": 54,
+   "default_res": 5.790706247843502e-09,
+   "default_flag_res": false,
+   "default_margin": 3.2569390924504695,
+   "default_amb": false,
+   "default_choice": 0,
+   "default_regret": "0",
+   "default_near": [
+    0
+   ],
+   "default_near_regrets": [
+    "0"
+   ],
+   "default_second_true_gap": null,
+   "default_match": true,
+   "default_mtime": 1795456567.8476946,
+   "tight_success": true,
+   "tight_msg": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+   "tight_nit": 54,
+   "tight_res": 5.790706247843502e-09,
+   "tight_flag_res": false,
+   "tight_margin": 3.2569390924504695,
+   "tight_amb": false,
+   "tight_choice": 0,
+   "tight_regret": "0",
+   "tight_near": [
+    0
+   ],
+   "tight_near_regrets": [
+    "0"
+   ],
+   "tight_second_true_gap": null,
+   "tight_match": true,
+   "tight_mtime": 1795456567.8907175
+  },
+  {
+   "tag": "S3R4n3_t0",
+   "key": 508958,
+   "relevant": false,
+   "W": 560,
+   "n_actions": 3,
+   "same_theta": true,
+   "default_success": true,
+   "default_msg": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+   "default_nit": 43,
+   "default_res": 1.9012608154511668e-10,
+   "default_flag_res": false,
+   "default_margin": 0.0,
+   "default_amb": true,
+   "default_choice": 0,
+   "default_regret": "0",
+   "default_near": [
+    0,
+    1,
+    2
+   ],
+   "default_near_regrets": [
+    "0",
+    "0",
+    "0"
+   ],
+   "default_second_true_gap": null,
+   "default_match": true,
+   "default_mtime": 1795456567.9806585,
+   "tight_success": true,
+   "tight_msg": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+   "tight_nit": 43,
+   "tight_res": 1.9012608154511668e-10,
+   "tight_flag_res": false,
+   "tight_margin": 0.0,
+   "tight_amb": true,
+   "tight_choice": 0,
+   "tight_regret": "0",
+   "tight_near": [
+    0,
+    1,
+    2
+   ],
+   "tight_near_regrets": [
+    "0",
+    "0",
+    "0"
+   ],
+   "tight_second_true_gap": null,
+   "tight_match": true,
+   "tight_mtime": 1795456568.0292187
+  },
+  {
+   "tag": "S3R4n3_t0",
+   "key": 512024,
+   "relevant": false,
+   "W": 560,
+   "n_actions": 2,
+   "same_theta": true,
+   "default_success": true,
+   "default_msg": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+   "default_nit": 50,
+   "default_res": 1.1870189164930878e-08,
+   "default_flag_res": true,
+   "default_margin": 3.481659405224491e-13,
+   "default_amb": true,
+   "default_choice": 0,
+   "default_regret": "0",
+   "default_near": [
+    0,
+    1
+   ],
+   "default_near_regrets": [
+    "0",
+    "0"
+   ],
+   "default_second_true_gap": null,
+   "default_match": true,
+   "default_mtime": 1795456568.1092849,
+   "tight_success": true,
+   "tight_msg": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+   "tight_nit": 50,
+   "tight_res": 1.1870189164930878e-08,
+   "tight_flag_res": true,
+   "tight_margin": 3.481659405224491e-13,
+   "tight_amb": true,
+   "tight_choice": 0,
+   "tight_regret": "0",
+   "tight_near": [
+    0,
+    1
+   ],
+   "tight_near_regrets": [
+    "0",
+    "0"
+   ],
+   "tight_second_true_gap": null,
+   "tight_match": true,
+   "tight_mtime": 1795456568.1609497
+  },
+  {
+   "tag": "S3R4n3_t0",
+   "key": 513838,
+   "relevant": false,
+   "W": 560,
+   "n_actions": 3,
+   "same_theta": true,
+   "default_success": true,
+   "default_msg": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+   "default_nit": 57,
+   "default_res": 4.179129725612185e-08,
+   "default_flag_res": true,
+   "default_margin": 0.0,
+   "default_amb": true,
+   "default_choice": 0,
+   "default_regret": "0",
+   "default_near": [
+    0,
+    1,
+    2
+   ],
+   "default_near_regrets": [
+    "0",
+    "0",
+    "0"
+   ],
+   "default_second_true_gap": null,
+   "default_match": true,
+   "default_mtime": 1795456568.2453072,
+   "tight_success": true,
+   "tight_msg": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+   "tight_nit": 57,
+   "tight_res": 4.179129725612185e-08,
+   "tight_flag_res": true,
+   "tight_margin": 0.0,
+   "tight_amb": true,
+   "tight_choice": 0,
+   "tight_regret": "0",
+   "tight_near": [
+    0,
+    1,
+    2
+   ],
+   "tight_near_regrets": [
+    "0",
+    "0",
+    "0"
+   ],
+   "tight_second_true_gap": null,
+   "tight_match": true,
+   "tight_mtime": 1795456568.2893124
+  },
+  {
+   "tag": "S3R4n3_t0",
+   "key": 1005992,
+   "relevant": false,
+   "W": 210,
+   "n_actions": 3,
+   "same_theta": true,
+   "default_success": false,
+   "default_msg": "ABNORMAL: ",
+   "default_nit": 32,
+   "default_res": 2.101052720693275e-09,
+   "default_flag_res": false,
+   "default_margin": 0.0,
+   "default_amb": true,
+   "default_choice": 0,
+   "default_regret": "0",
+   "default_near": [
+    0,
+    1,
+    2
+   ],
+   "default_near_regrets": [
+    "0",
+    "0",
+    "0"
+   ],
+   "default_second_true_gap": null,
+   "default_match": true,
+   "default_mtime": 1795456568.359951,
+   "tight_success": false,
+   "tight_msg": "ABNORMAL: ",
+   "tight_nit": 32,
+   "tight_res": 2.101052720693275e-09,
+   "tight_flag_res": false,
+   "tight_margin": 0.0,
+   "tight_amb": true,
+   "tight_choice": 0,
+   "tight_regret": "0",
+   "tight_near": [
+    0,
+    1,
+    2
+   ],
+   "tight_near_regrets": [
+    "0",
+    "0",
+    "0"
+   ],
+   "tight_second_true_gap": null,
+   "tight_match": true,
+   "tight_mtime": 1795456568.412338
+  },
+  {
+   "tag": "S3R4n3_t0",
+   "key": 1011032,
+   "relevant": false,
+   "W": 210,
+   "n_actions": 3,
+   "same_theta": true,
+   "default_success": false,
+   "default_msg": "ABNORMAL: ",
+   "default_nit": 36,
+   "default_res": 1.391627924007821e-10,
+   "default_flag_res": false,
+   "default_margin": 0.0,
+   "default_amb": true,
+   "default_choice": 0,
+   "default_regret": "0",
+   "default_near": [
+    0,
+    1,
+    2
+   ],
+   "default_near_regrets": [
+    "0",
+    "0",
+    "0"
+   ],
+   "default_second_true_gap": null,
+   "default_match": true,
+   "default_mtime": 1795456568.4950716,
+   "tight_success": false,
+   "tight_msg": "ABNORMAL: ",
+   "tight_nit": 36,
+   "tight_res": 1.391627924007821e-10,
+   "tight_flag_res": false,
+   "tight_margin": 0.0,
+   "tight_amb": true,
+   "tight_choice": 0,
+   "tight_regret": "0",
+   "tight_near": [
+    0,
+    1,
+    2
+   ],
+   "tight_near_regrets": [
+    "0",
+    "0",
+    "0"
+   ],
+   "tight_second_true_gap": null,
+   "tight_match": true,
+   "tight_mtime": 1795456568.546539
+  },
+  {
+   "tag": "S3R4n3_t0",
+   "key": 1015976,
+   "relevant": true,
+   "W": 210,
+   "n_actions": 2,
+   "same_theta": true,
+   "default_success": true,
+   "default_msg": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+   "default_nit": 6,
+   "default_res": 3.764877298806368e-12,
+   "default_flag_res": false,
+   "default_margin": 12.999999999999998,
+   "default_amb": false,
+   "default_choice": 1,
+   "default_regret": "0",
+   "default_near": [
+    1
+   ],
+   "default_near_regrets": [
+    "0"
+   ],
+   "default_second_true_gap": null,
+   "default_match": true,
+   "default_mtime": 1795456568.6093156,
+   "tight_success": true,
+   "tight_msg": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+   "tight_nit": 6,
+   "tight_res": 3.764877298806368e-12,
+   "tight_flag_res": false,
+   "tight_margin": 12.999999999999998,
+   "tight_amb": false,
+   "tight_choice": 1,
+   "tight_regret": "0",
+   "tight_near": [
+    1
+   ],
+   "tight_near_regrets": [
+    "0"
+   ],
+   "tight_second_true_gap": null,
+   "tight_match": true,
+   "tight_mtime": 1795456568.6223302
+  },
+  {
+   "tag": "S3R4n3_t0",
+   "key": 1025516,
+   "relevant": false,
+   "W": 150,
+   "n_actions": 2,
+   "same_theta": true,
+   "default_success": false,
+   "default_msg": "ABNORMAL: ",
+   "default_nit": 53,
+   "default_res": 2.626681172568368e-08,
+   "default_flag_res": true,
+   "default_margin": 0.0,
+   "default_amb": true,
+   "default_choice": 0,
+   "default_regret": "0",
+   "default_near": [
+    0,
+    1
+   ],
+   "default_near_regrets": [
+    "0",
+    "0"
+   ],
+   "default_second_true_gap": null,
+   "default_match": true,
+   "default_mtime": 1795456568.715705,
+   "tight_success": false,
+   "tight_msg": "ABNORMAL: ",
+   "tight_nit": 53,
+   "tight_res": 2.626681172568368e-08,
+   "tight_flag_res": true,
+   "tight_margin": 0.0,
+   "tight_amb": true,
+   "tight_choice": 0,
+   "tight_regret": "0",
+   "tight_near": [
+    0,
+    1
+   ],
+   "tight_near_regrets": [
+    "0",
+    "0"
+   ],
+   "tight_second_true_gap": null,
+   "tight_match": true,
+   "tight_mtime": 1795456568.757821
+  },
+  {
+   "tag": "S3R4n3_t0",
+   "key": 1035165,
+   "relevant": false,
+   "W": 60,
+   "n_actions": 3,
+   "same_theta": true,
+   "default_success": true,
+   "default_msg": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+   "default_nit": 55,
+   "default_res": 1.36896188829283e-08,
+   "default_flag_res": true,
+   "default_margin": 0.0,
+   "default_amb": true,
+   "default_choice": 0,
+   "default_regret": "0",
+   "default_near": [
+    0,
+    1,
+    2
+   ],
+   "default_near_regrets": [
+    "0",
+    "0",
+    "0"
+   ],
+   "default_second_true_gap": null,
+   "default_match": true,
+   "default_mtime": 1795456568.813846,
+   "tight_success": true,
+   "tight_msg": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+   "tight_nit": 55,
+   "tight_res": 1.36896188829283e-08,
+   "tight_flag_res": true,
+   "tight_margin": 0.0,
+   "tight_amb": true,
+   "tight_choice": 0,
+   "tight_regret": "0",
+   "tight_near": [
+    0,
+    1,
+    2
+   ],
+   "tight_near_regrets": [
+    "0",
+    "0",
+    "0"
+   ],
+   "tight_second_true_gap": null,
+   "tight_match": true,
+   "tight_mtime": 1795456568.853392
+  },
+  {
+   "tag": "S3R4n3_t0",
+   "key": 1044562,
+   "relevant": false,
+   "W": 150,
+   "n_actions": 2,
+   "same_theta": true,
+   "default_success": false,
+   "default_msg": "ABNORMAL: ",
+   "default_nit": 51,
+   "default_res": 3.8531093315974374e-08,
+   "default_flag_res": true,
+   "default_margin": 0.0,
+   "default_amb": true,
+   "default_choice": 0,
+   "default_regret": "0",
+   "default_near": [
+    0,
+    1
+   ],
+   "default_near_regrets": [
+    "0",
+    "0"
+   ],
+   "default_second_true_gap": null,
+   "default_match": true,
+   "default_mtime": 1795456568.9527366,
+   "tight_success": false,
+   "tight_msg": "ABNORMAL: ",
+   "tight_nit": 51,
+   "tight_res": 3.8531093315974374e-08,
+   "tight_flag_res": true,
+   "tight_margin": 0.0,
+   "tight_amb": true,
+   "tight_choice": 0,
+   "tight_regret": "0",
+   "tight_near": [
+    0,
+    1
+   ],
+   "tight_near_regrets": [
+    "0",
+    "0"
+   ],
+   "tight_second_true_gap": null,
+   "tight_match": true,
+   "tight_mtime": 1795456569.1822586
+  },
+  {
+   "tag": "S3R4n3_t0",
+   "key": 1052770,
+   "relevant": true,
+   "W": 60,
+   "n_actions": 3,
+   "same_theta": true,
+   "default_success": false,
+   "default_msg": "ABNORMAL: ",
+   "default_nit": 46,
+   "default_res": 6.067374380691604e-11,
+   "default_flag_res": false,
+   "default_margin": 3.6640912526308966e-11,
+   "default_amb": true,
+   "default_choice": 0,
+   "default_regret": "0",
+   "default_near": [
+    0,
+    2
+   ],
+   "default_near_regrets": [
+    "0",
+    "0"
+   ],
+   "default_second_true_gap": null,
+   "default_match": true,
+   "default_mtime": 1795456569.291818,
+   "tight_success": false,
+   "tight_msg": "ABNORMAL: ",
+   "tight_nit": 46,
+   "tight_res": 6.067374380691604e-11,
+   "tight_flag_res": false,
+   "tight_margin": 3.6640912526308966e-11,
+   "tight_amb": true,
+   "tight_choice": 0,
+   "tight_regret": "0",
+   "tight_near": [
+    0,
+    2
+   ],
+   "tight_near_regrets": [
+    "0",
+    "0"
+   ],
+   "tight_second_true_gap": null,
+   "tight_match": true,
+   "tight_mtime": 1795456569.333947
+  },
+  {
+   "tag": "S3R4n3_t0",
+   "key": 1057568,
+   "relevant": false,
+   "W": 210,
+   "n_actions": 3,
+   "same_theta": true,
+   "default_success": true,
+   "default_msg": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+   "default_nit": 45,
+   "default_res": 5.435960570565612e-10,
+   "default_flag_res": false,
+   "default_margin": 0.0,
+   "default_amb": true,
+   "default_choice": 0,
+   "default_regret": "0",
+   "default_near": [
+    0,
+    1,
+    2
+   ],
+   "default_near_regrets": [
+    "0",
+    "0",
+    "0"
+   ],
+   "default_second_true_gap": null,
+   "default_match": true,
+   "default_mtime": 1795456569.3933983,
+   "tight_success": true,
+   "tight_msg": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+   "tight_nit": 45,
+   "tight_res": 5.435960570565612e-10,
+   "tight_flag_res": false,
+   "tight_margin": 0.0,
+   "tight_amb": true,
+   "tight_choice": 0,
+   "tight_regret": "0",
+   "tight_near": [
+    0,
+    1,
+    2
+   ],
+   "tight_near_regrets": [
+    "0",
+    "0",
+    "0"
+   ],
+   "tight_second_true_gap": null,
+   "tight_match": true,
+   "tight_mtime": 1795456569.4279435
+  },
+  {
+   "tag": "S3R4n3_t0",
+   "key": 1553102,
+   "relevant": false,
+   "W": 36,
+   "n_actions": 3,
+   "same_theta": true,
+   "default_success": false,
+   "default_msg": "ABNORMAL: ",
+   "default_nit": 32,
+   "default_res": 3.46720874233597e-10,
+   "default_flag_res": false,
+   "default_margin": 0.0,
+   "default_amb": true,
+   "default_choice": 0,
+   "default_regret": "0",
+   "default_near": [
+    0,
+    1,
+    2
+   ],
+   "default_near_regrets": [
+    "0",
+    "0",
+    "0"
+   ],
+   "default_second_true_gap": null,
+   "default_match": true,
+   "default_mtime": 1795456569.4871306,
+   "tight_success": false,
+   "tight_msg": "ABNORMAL: ",
+   "tight_nit": 32,
+   "tight_res": 3.46720874233597e-10,
+   "tight_flag_res": false,
+   "tight_margin": 0.0,
+   "tight_amb": true,
+   "tight_choice": 0,
+   "tight_regret": "0",
+   "tight_near": [
+    0,
+    1,
+    2
+   ],
+   "tight_near_regrets": [
+    "0",
+    "0",
+    "0"
+   ],
+   "tight_second_true_gap": null,
+   "tight_match": true,
+   "tight_mtime": 1795456569.518709
+  },
+  {
+   "tag": "S3R4n3_t0",
+   "key": 1563637,
+   "relevant": false,
+   "W": 90,
+   "n_actions": 2,
+   "same_theta": true,
+   "default_success": true,
+   "default_msg": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+   "default_nit": 42,
+   "default_res": 7.815414981848789e-13,
+   "default_flag_res": false,
+   "default_margin": 0.0,
+   "default_amb": true,
+   "default_choice": 0,
+   "default_regret": "0",
+   "default_near": [
+    0,
+    1
+   ],
+   "default_near_regrets": [
+    "0",
+    "0"
+   ],
+   "default_second_true_gap": null,
+   "default_match": true,
+   "default_mtime": 1795456569.576649,
+   "tight_success": true,
+   "tight_msg": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+   "tight_nit": 42,
+   "tight_res": 7.815414981848789e-13,
+   "tight_flag_res": false,
+   "tight_margin": 0.0,
+   "tight_amb": true,
+   "tight_choice": 0,
+   "tight_regret": "0",
+   "tight_near": [
+    0,
+    1
+   ],
+   "tight_near_regrets": [
+    "0",
+    "0"
+   ],
+   "tight_second_true_gap": null,
+   "tight_match": true,
+   "tight_mtime": 1795456569.6019585
+  },
+  {
+   "tag": "S3R4n3_t0",
+   "key": 1572038,
+   "relevant": true,
+   "W": 90,
+   "n_actions": 3,
+   "same_theta": true,
+   "default_success": true,
+   "default_msg": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+   "default_nit": 57,
+   "default_res": 1.0001895200950628e-08,
+   "default_flag_res": true,
+   "default_margin": 9.205756012053564,
+   "default_amb": false,
+   "default_choice": 1,
+   "default_regret": "0",
+   "default_near": [
+    1
+   ],
+   "default_near_regrets": [
+    "0"
+   ],
+   "default_second_true_gap": null,
+   "default_match": true,
+   "default_mtime": 1795456569.6644907,
+   "tight_success": true,
+   "tight_msg": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+   "tight_nit": 57,
+   "tight_res": 1.0001895200950628e-08,
+   "tight_flag_res": true,
+   "tight_margin": 9.205756012053564,
+   "tight_amb": false,
+   "tight_choice": 1,
+   "tight_regret": "0",
+   "tight_near": [
+    1
+   ],
+   "tight_near_regrets": [
+    "0"
+   ],
+   "tight_second_true_gap": null,
+   "tight_match": true,
+   "tight_mtime": 1795456569.6954978
+  },
+  {
+   "tag": "S3R4n3_t0",
+   "key": 1587755,
+   "relevant": false,
+   "W": 36,
+   "n_actions": 3,
+   "same_theta": true,
+   "default_success": true,
+   "default_msg": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+   "default_nit": 42,
+   "default_res": 7.182032746300138e-13,
+   "default_flag_res": false,
+   "default_margin": 0.0,
+   "default_amb": true,
+   "default_choice": 0,
+   "default_regret": "0",
+   "default_near": [
+    0,
+    1,
+    2
+   ],
+   "default_near_regrets": [
+    "0",
+    "0",
+    "0"
+   ],
+   "default_second_true_gap": null,
+   "default_match": true,
+   "default_mtime": 1795456569.7662046,
+   "tight_success": true,
+   "tight_msg": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+   "tight_nit": 42,
+   "tight_res": 7.182032746300138e-13,
+   "tight_flag_res": false,
+   "tight_margin": 0.0,
+   "tight_amb": true,
+   "tight_choice": 0,
+   "tight_regret": "0",
+   "tight_near": [
+    0,
+    1,
+    2
+   ],
+   "tight_near_regrets": [
+    "0",
+    "0",
+    "0"
+   ],
+   "tight_second_true_gap": null,
+   "tight_match": true,
+   "tight_mtime": 1795456569.8018818
+  },
+  {
+   "tag": "S3R4n3_t0",
+   "key": 1604534,
+   "relevant": false,
+   "W": 90,
+   "n_actions": 3,
+   "same_theta": true,
+   "default_success": true,
+   "default_msg": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+   "default_nit": 54,
+   "default_res": 1.51004250215081e-08,
+   "default_flag_res": true,
+   "default_margin": 0.0,
+   "default_amb": true,
+   "default_choice": 0,
+   "default_regret": "0",
+   "default_near": [
+    0,
+    1,
+    2
+   ],
+   "default_near_regrets": [
+    "0",
+    "0",
+    "0"
+   ],
+   "default_second_true_gap": null,
+   "default_match": true,
+   "default_mtime": 1795456569.9000688,
+   "tight_success": true,
+   "tight_msg": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+   "tight_nit": 54,
+   "tight_res": 1.51004250215081e-08,
+   "tight_flag_res": true,
+   "tight_margin": 0.0,
+   "tight_amb": true,
+   "tight_choice": 0,
+   "tight_regret": "0",
+   "tight_near": [
+    0,
+    1,
+    2
+   ],
+   "tight_near_regrets": [
+    "0",
+    "0",
+    "0"
+   ],
+   "tight_second_true_gap": null,
+   "tight_match": true,
+   "tight_mtime": 1795456569.9562438
+  },
+  {
+   "tag": "S3R4n3_t0",
+   "key": 1621288,
+   "relevant": true,
+   "W": 90,
+   "n_actions": 3,
+   "same_theta": true,
+   "default_success": true,
+   "default_msg": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+   "default_nit": 55,
+   "default_res": 7.127309908927515e-09,
+   "default_flag_res": false,
+   "default_margin": 0.0,
+   "default_amb": true,
+   "default_choice": 0,
+   "default_regret": "0",
+   "default_near": [
+    0,
+    1
+   ],
+   "default_near_regrets": [
+    "0",
+    "0"
+   ],
+   "default_second_true_gap": null,
+   "default_match": true,
+   "default_mtime": 1795456570.0456047,
+   "tight_success": true,
+   "tight_msg": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+   "tight_nit": 55,
+   "tight_res": 7.127309908927515e-09,
+   "tight_flag_res": false,
+   "tight_margin": 0.0,
+   "tight_amb": true,
+   "tight_choice": 0,
+   "tight_regret": "0",
+   "tight_near": [
+    0,
+    1
+   ],
+   "tight_near_regrets": [
+    "0",
+    "0"
+   ],
+   "tight_second_true_gap": null,
+   "tight_match": true,
+   "tight_mtime": 1795456570.0992765
+  },
+  {
+   "tag": "S3R4n3_t0",
+   "key": 1635931,
+   "relevant": false,
+   "W": 36,
+   "n_actions": 3,
+   "same_theta": true,
+   "default_success": false,
+   "default_msg": "ABNORMAL: ",
+   "default_nit": 44,
+   "default_res": 3.009714699686583e-11,
+   "default_flag_res": false,
+   "default_margin": 0.0,
+   "default_amb": true,
+   "default_choice": 0,
+   "default_regret": "0",
+   "default_near": [
+    0,
+    1,
+    2
+   ],
+   "default_near_regrets": [
+    "0",
+    "0",
+    "0"
+   ],
+   "default_second_true_gap": null,
+   "default_match": true,
+   "default_mtime": 1795456570.1819215,
+   "tight_success": false,
+   "tight_msg": "ABNORMAL: ",
+   "tight_nit": 44,
+   "tight_res": 3.009714699686583e-11,
+   "tight_flag_res": false,
+   "tight_margin": 0.0,
+   "tight_amb": true,
+   "tight_choice": 0,
+   "tight_regret": "0",
+   "tight_near": [
+    0,
+    1,
+    2
+   ],
+   "tight_near_regrets": [
+    "0",
+    "0",
+    "0"
+   ],
+   "tight_second_true_gap": null,
+   "tight_match": true,
+   "tight_mtime": 1795456570.2364504
+  },
+  {
+   "tag": "S3R4n3_t0",
+   "key": 1644515,
+   "relevant": false,
+   "W": 36,
+   "n_actions": 3,
+   "same_theta": true,
+   "default_success": true,
+   "default_msg": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+   "default_nit": 45,
+   "default_res": 6.163958232718869e-13,
+   "default_flag_res": false,
+   "default_margin": 0.0,
+   "default_amb": true,
+   "default_choice": 0,
+   "default_regret": "0",
+   "default_near": [
+    0,
+    1,
+    2
+   ],
+   "default_near_regrets": [
+    "0",
+    "0",
+    "0"
+   ],
+   "default_second_true_gap": null,
+   "default_match": true,
+   "default_mtime": 1795456570.3285449,
+   "tight_success": true,
+   "tight_msg": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+   "tight_nit": 45,
+   "tight_res": 6.163958232718869e-13,
+   "tight_flag_res": false,
+   "tight_margin": 0.0,
+   "tight_amb": true,
+   "tight_choice": 0,
+   "tight_regret": "0",
+   "tight_near": [
+    0,
+    1,
+    2
+   ],
+   "tight_near_regrets": [
+    "0",
+    "0",
+    "0"
+   ],
+   "tight_second_true_gap": null,
+   "tight_match": true,
+   "tight_mtime": 1795456570.3851874
+  },
+  {
+   "tag": "S3R4n3_t-1",
+   "key": 0,
+   "relevant": false,
+   "W": 1680,
+   "n_actions": 3,
+   "same_theta": true,
+   "default_success": true,
+   "default_msg": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+   "default_nit": 55,
+   "default_res": 8.174427412743768e-09,
+   "default_flag_res": false,
+   "default_margin": 0.0,
+   "default_amb": true,
+   "default_choice": 0,
+   "default_regret": "0",
+   "default_near": [
+    0,
+    1,
+    2
+   ],
+   "default_near_regrets": [
+    "0",
+    "0",
+    "0"
+   ],
+   "default_second_true_gap": null,
+   "default_match": true,
+   "default_mtime": 1795456570.8151076,
+   "tight_success": true,
+   "tight_msg": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+   "tight_nit": 55,
+   "tight_res": 8.174427412743768e-09,
+   "tight_flag_res": false,
+   "tight_margin": 0.0,
+   "tight_amb": true,
+   "tight_choice": 0,
+   "tight_regret": "0",
+   "tight_near": [
+    0,
+    1,
+    2
+   ],
+   "tight_near_regrets": [
+    "0",
+    "0",
+    "0"
+   ],
+   "tight_second_true_gap": null,
+   "tight_match": true,
+   "tight_mtime": 1795456570.8648486
+  },
+  {
+   "tag": "S3R4n3_t-1",
+   "key": 494,
+   "relevant": true,
+   "W": 1680,
+   "n_actions": 3,
+   "same_theta": true,
+   "default_success": true,
+   "default_msg": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+   "default_nit": 57,
+   "default_res": 1.4924993574361167e-08,
+   "default_flag_res": true,
+   "default_margin": 0.0,
+   "default_amb": true,
+   "default_choice": 1,
+   "default_regret": "0",
+   "default_near": [
+    1,
+    2
+   ],
+   "default_near_regrets": [
+    "0",
+    "0"
+   ],
+   "default_second_true_gap": null,
+   "default_match": true,
+   "default_mtime": 1795456570.9604232,
+   "tight_success": true,
+   "tight_msg": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+   "tight_nit": 57,
+   "tight_res": 1.4924993574361167e-08,
+   "tight_flag_res": true,
+   "tight_margin": 0.0,
+   "tight_amb": true,
+   "tight_choice": 1,
+   "tight_regret": "0",
+   "tight_near": [
+    1,
+    2
+   ],
+   "tight_near_regrets": [
+    "0",
+    "0"
+   ],
+   "tight_second_true_gap": null,
+   "tight_match": true,
+   "tight_mtime": 1795456571.0156035
+  },
+  {
+   "tag": "S3R4n3_t-1",
+   "key": 984,
+   "relevant": false,
+   "W": 1680,
+   "n_actions": 3,
+   "same_theta": true,
+   "default_success": true,
+   "default_msg": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+   "default_nit": 55,
+   "default_res": 1.8974498139368023e-08,
+   "default_flag_res": true,
+   "default_margin": 0.0,
+   "default_amb": true,
+   "default_choice": 0,
+   "default_regret": "0",
+   "default_near": [
+    0,
+    1,
+    2
+   ],
+   "default_near_regrets": [
+    "0",
+    "0",
+    "0"
+   ],
+   "default_second_true_gap": null,
+   "default_match": true,
+   "default_mtime": 1795456571.1155112,
+   "tight_success": true,
+   "tight_msg": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+   "tight_nit": 55,
+   "tight_res": 1.8974498139368023e-08,
+   "tight_flag_res": true,
+   "tight_margin": 0.0,
+   "tight_amb": true,
+   "tight_choice": 0,
+   "tight_regret": "0",
+   "tight_near": [
+    0,
+    1,
+    2
+   ],
+   "tight_near_regrets": [
+    "0",
+    "0",
+    "0"
+   ],
+   "tight_second_true_gap": null,
+   "tight_match": true,
+   "tight_mtime": 1795456571.1710865
+  },
+  {
+   "tag": "S3R4n3_t-1",
+   "key": 1477,
+   "relevant": true,
+   "W": 1680,
+   "n_actions": 3,
+   "same_theta": true,
+   "default_success": true,
+   "default_msg": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+   "default_nit": 5,
+   "default_res": 6.946576647237634e-11,
+   "default_flag_res": false,
+   "default_margin": 0.19567239357471067,
+   "default_amb": false,
+   "default_choice": 2,
+   "default_regret": "0",
+   "default_near": [
+    2
+   ],
+   "default_near_regrets": [
+    "0"
+   ],
+   "default_second_true_gap": null,
+   "default_match": true,
+   "default_mtime": 1795456571.2590249,
+   "tight_success": true,
+   "tight_msg": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+   "tight_nit": 5,
+   "tight_res": 6.946576647237634e-11,
+   "tight_flag_res": false,
+   "tight_margin": 0.19567239357471067,
+   "tight_amb": false,
+   "tight_choice": 2,
+   "tight_regret": "0",
+   "tight_near": [
+    2
+   ],
+   "tight_near_regrets": [
+    "0"
+   ],
+   "tight_second_true_gap": null,
+   "tight_match": true,
+   "tight_mtime": 1795456571.2950277
+  },
+  {
+   "tag": "S3R4n3_t-1",
+   "key": 1965,
+   "relevant": true,
+   "W": 1680,
+   "n_actions": 3,
+   "same_theta": true,
+   "default_success": true,
+   "default_msg": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+   "default_nit": 20,
+   "default_res": 8.380445226663369e-10,
+   "default_flag_res": false,
+   "default_margin": 0.0,
+   "default_amb": true,
+   "default_choice": 1,
+   "default_regret": "0",
+   "default_near": [
+    1,
+    2
+   ],
+   "default_near_regrets": [
+    "0",
+    "0"
+   ],
+   "default_second_true_gap": null,
+   "default_match": true,
+   "default_mtime": 1795456571.4112592,
+   "tight_success": true,
+   "tight_msg": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+   "tight_nit": 20,
+   "tight_res": 8.380445226663369e-10,
+   "tight_flag_res": false,
+   "tight_margin": 0.0,
+   "tight_amb": true,
+   "tight_choice": 1,
+   "tight_regret": "0",
+   "tight_near": [
+    1,
+    2
+   ],
+   "tight_near_regrets": [
+    "0",
+    "0"
+   ],
+   "tight_second_true_gap": null,
+   "tight_match": true,
+   "tight_mtime": 1795456571.4498732
+  },
+  {
+   "tag": "S3R4n3_t-1",
+   "key": 2458,
+   "relevant": true,
+   "W": 1680,
+   "n_actions": 3,
+   "same_theta": true,
+   "default_success": true,
+   "default_msg": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+   "default_nit": 55,
+   "default_res": 3.021972322381217e-08,
+   "default_flag_res": true,
+   "default_margin": 2.591118597121987,
+   "default_amb": false,
+   "default_choice": 0,
+   "default_regret": "0",
+   "default_near": [
+    0
+   ],
+   "default_near_regrets": [
+    "0"
+   ],
+   "default_second_true_gap": null,
+   "default_match": true,
+   "default_mtime": 1795456571.5871358,
+   "tight_success": true,
+   "tight_msg": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+   "tight_nit": 55,
+   "tight_res": 3.021972322381217e-08,
+   "tight_flag_res": true,
+   "tight_margin": 2.591118597121987,
+   "tight_amb": false,
+   "tight_choice": 0,
+   "tight_regret": "0",
+   "tight_near": [
+    0
+   ],
+   "tight_near_regrets": [
+    "0"
+   ],
+   "tight_second_true_gap": null,
+   "tight_match": true,
+   "tight_mtime": 1795456571.6383412
+  },
+  {
+   "tag": "S3R4n3_t-1",
+   "key": 2950,
+   "relevant": true,
+   "W": 1680,
+   "n_actions": 3,
+   "same_theta": true,
+   "default_success": false,
+   "default_msg": "ABNORMAL: ",
+   "default_nit": 58,
+   "default_res": 1.694416162933976e-09,
+   "default_flag_res": false,
+   "default_margin": 10.999999999999666,
+   "default_amb": false,
+   "default_choice": 1,
+   "default_regret": "0",
+   "default_near": [
+    1
+   ],
+   "default_near_regrets": [
+    "0"
+   ],
+   "default_second_true_gap": null,
+   "default_match": true,
+   "default_mtime": 1795456571.9806192,
+   "tight_success": false,
+   "tight_msg": "ABNORMAL: ",
+   "tight_nit": 58,
+   "tight_res": 1.694416162933976e-09,
+   "tight_flag_res": false,
+   "tight_margin": 10.999999999999666,
+   "tight_amb": false,
+   "tight_choice": 1,
+   "tight_regret": "0",
+   "tight_near": [
+    1
+   ],
+   "tight_near_regrets": [
+    "0"
+   ],
+   "tight_second_true_gap": null,
+   "tight_match": true,
+   "tight_mtime": 1795456572.0711854
+  },
+  {
+   "tag": "S3R4n3_t-1",
+   "key": 3439,
+   "relevant": false,
+   "W": 1680,
+   "n_actions": 3,
+   "same_theta": true,
+   "default_success": true,
+   "default_msg": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+   "default_nit": 57,
+   "default_res": 1.743083477556695e-08,
+   "default_flag_res": true,
+   "default_margin": 0.0,
+   "default_amb": true,
+   "default_choice": 0,
+   "default_regret": "0",
+   "default_near": [
+    0,
+    1,
+    2
+   ],
+   "default_near_regrets": [
+    "0",
+    "0",
+    "0"
+   ],
+   "default_second_true_gap": null,
+   "default_match": true,
+   "default_mtime": 1795456572.173775,
+   "tight_success": true,
+   "tight_msg": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+   "tight_nit": 57,
+   "tight_res": 1.743083477556695e-08,
+   "tight_flag_res": true,
+   "tight_margin": 0.0,
+   "tight_amb": true,
+   "tight_choice": 0,
+   "tight_regret": "0",
+   "tight_near": [
+    0,
+    1,
+    2
+   ],
+   "tight_near_regrets": [
+    "0",
+    "0",
+    "0"
+   ],
+   "tight_second_true_gap": null,
+   "tight_match": true,
+   "tight_mtime": 1795456572.2210298
+  },
+  {
+   "tag": "S3R4n3_t-1",
+   "key": 479908,
+   "relevant": false,
+   "W": 560,
+   "n_actions": 3,
+   "same_theta": true,
+   "default_success": false,
+   "default_msg": "ABNORMAL: ",
+   "default_nit": 32,
+   "default_res": 8.226833658753208e-10,
+   "default_flag_res": false,
+   "default_margin": 0.0,
+   "default_amb": true,
+   "default_choice": 0,
+   "default_regret": "0",
+   "default_near": [
+    0,
+    1,
+    2
+   ],
+   "default_near_regrets": [
+    "0",
+    "0",
+    "0"
+   ],
+   "default_second_true_gap": null,
+   "default_match": true,
+   "default_mtime": 1795456572.284586,
+   "tight_success": false,
+   "tight_msg": "ABNORMAL: ",
+   "tight_nit": 32,
+   "tight_res": 8.226833658753208e-10,
+   "tight_flag_res": false,
+   "tight_margin": 0.0,
+   "tight_amb": true,
+   "tight_choice": 0,
+   "tight_regret": "0",
+   "tight_near": [
+    0,
+    1,
+    2
+   ],
+   "tight_near_regrets": [
+    "0",
+    "0",
+    "0"
+   ],
+   "tight_second_true_gap": null,
+   "tight_match": true,
+   "tight_mtime": 1795456572.3185935
+  },
+  {
+   "tag": "S3R4n3_t-1",
+   "key": 481666,
+   "relevant": false,
+   "W": 560,
+   "n_actions": 3,
+   "same_theta": true,
+   "default_success": true,
+   "default_msg": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+   "default_nit": 55,
+   "default_res": 2.806395626997471e-08,
+   "default_flag_res": true,
+   "default_margin": 1.5203566702873985,
+   "default_amb": false,
+   "default_choice": 2,
+   "default_regret": "0",
+   "default_near": [
+    2
+   ],
+   "default_near_regrets": [
+    "0"
+   ],
+   "default_second_true_gap": null,
+   "default_match": true,
+   "default_mtime": 1795456572.3825922,
+   "tight_success": true,
+   "tight_msg": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+   "tight_nit": 55,
+   "tight_res": 2.806395626997471e-08,
+   "tight_flag_res": true,
+   "tight_margin": 1.5203566702873985,
+   "tight_amb": false,
+   "tight_choice": 2,
+   "tight_regret": "0",
+   "tight_near": [
+    2
+   ],
+   "tight_near_regrets": [
+    "0"
+   ],
+   "tight_second_true_gap": null,
+   "tight_match": true,
+   "tight_mtime": 1795456572.419469
+  },
+  {
+   "tag": "S3R4n3_t-1",
+   "key": 483334,
+   "relevant": false,
+   "W": 560,
+   "n_actions": 2,
+   "same_theta": true,
+   "default_success": true,
+   "default_msg": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+   "default_nit": 40,
+   "default_res": 2.13694324457947e-08,
+   "default_flag_res": true,
+   "default_margin": 0.0,
+   "default_amb": true,
+   "default_choice": 0,
+   "default_regret": "0",
+   "default_near": [
+    0,
+    1
+   ],
+   "default_near_regrets": [
+    "0",
+    "0"
+   ],
+   "default_second_true_gap": null,
+   "default_match": true,
+   "default_mtime": 1795456572.487989,
+   "tight_success": true,
+   "tight_msg": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+   "tight_nit": 40,
+   "tight_res": 2.13694324457947e-08,
+   "tight_flag_res": true,
+   "tight_margin": 0.0,
+   "tight_amb": true,
+   "tight_choice": 0,
+   "tight_regret": "0",
+   "tight_near": [
+    0,
+    1
+   ],
+   "tight_near_regrets": [
+    "0",
+    "0"
+   ],
+   "tight_second_true_gap": null,
+   "tight_match": true,
+   "tight_mtime": 1795456572.5275507
+  },
+  {
+   "tag": "S3R4n3_t-1",
+   "key": 486382,
+   "relevant": false,
+   "W": 560,
+   "n_actions": 2,
+   "same_theta": true,
+   "default_success": true,
+   "default_msg": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+   "default_nit": 61,
+   "default_res": 8.016987518288943e-09,
+   "default_flag_res": false,
+   "default_margin": 0.0,
+   "default_amb": true,
+   "default_choice": 0,
+   "default_regret": "0",
+   "default_near": [
+    0,
+    1
+   ],
+   "default_near_regrets": [
+    "0",
+    "0"
+   ],
+   "default_second_true_gap": null,
+   "default_match": true,
+   "default_mtime": 1795456572.6552887,
+   "tight_success": true,
+   "tight_msg": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+   "tight_nit": 61,
+   "tight_res": 8.016987518288943e-09,
+   "tight_flag_res": false,
+   "tight_margin": 0.0,
+   "tight_amb": true,
+   "tight_choice": 0,
+   "tight_regret": "0",
+   "tight_near": [
+    0,
+    1
+   ],
+   "tight_near_regrets": [
+    "0",
+    "0"
+   ],
+   "tight_second_true_gap": null,
+   "tight_match": true,
+   "tight_mtime": 1795456572.7216032
+  },
+  {
+   "tag": "S3R4n3_t-1",
+   "key": 489766,
+   "relevant": false,
+   "W": 560,
+   "n_actions": 3,
+   "same_theta": true,
+   "default_success": true,
+   "default_msg": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+   "default_nit": 45,
+   "default_res": 1.638689184346731e-13,
+   "default_flag_res": false,
+   "default_margin": 0.0,
+   "default_amb": true,
+   "default_choice": 0,
+   "default_regret": "0",
+   "default_near": [
+    0,
+    1,
+    2
+   ],
+   "default_near_regrets": [
+    "0",
+    "0",
+    "0"
+   ],
+   "default_second_true_gap": null,
+   "default_match": true,
+   "default_mtime": 1795456572.8017025,
+   "tight_success": true,
+   "tight_msg": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+   "tight_nit": 45,
+   "tight_res": 1.638689184346731e-13,
+   "tight_flag_res": false,
+   "tight_margin": 0.0,
+   "tight_amb": true,
+   "tight_choice": 0,
+   "tight_regret": "0",
+   "tight_near": [
+    0,
+    1,
+    2
+   ],
+   "tight_near_regrets": [
+    "0",
+    "0",
+    "0"
+   ],
+   "tight_second_true_gap": null,
+   "tight_match": true,
+   "tight_mtime": 1795456572.8382926
+  },
+  {
+   "tag": "S3R4n3_t-1",
+   "key": 492695,
+   "relevant": true,
+   "W": 560,
+   "n_actions": 2,
+   "same_theta": true,
+   "default_success": true,
+   "default_msg": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+   "default_nit": 58,
+   "default_res": 7.719916428339246e-09,
+   "default_flag_res": false,
+   "default_margin": 1.1622526026553945,
+   "default_amb": false,
+   "default_choice": 1,
+   "default_regret": "0",
+   "default_near": [
+    1
+   ],
+   "default_near_regrets": [
+    "0"
+   ],
+   "default_second_true_gap": null,
+   "default_match": true,
+   "default_mtime": 1795456572.9349847,
+   "tight_success": true,
+   "tight_msg": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+   "tight_nit": 58,
+   "tight_res": 7.719916428339246e-09,
+   "tight_flag_res": false,
+   "tight_margin": 1.1622526026553945,
+   "tight_amb": false,
+   "tight_choice": 1,
+   "tight_regret": "0",
+   "tight_near": [
+    1
+   ],
+   "tight_near_regrets": [
+    "0"
+   ],
+   "tight_second_true_gap": null,
+   "tight_match": true,
+   "tight_mtime": 1795456572.9901853
+  },
+  {
+   "tag": "S3R4n3_t-1",
+   "key": 494948,
+   "relevant": true,
+   "W": 560,
+   "n_actions": 3,
+   "same_theta": true,
+   "default_success": false,
+   "default_msg": "ABNORMAL: ",
+   "default_nit": 31,
+   "default_res": 3.625468331103221e-08,
+   "default_flag_res": true,
+   "default_margin": 0.0,
+   "default_amb": true,
+   "default_choice": 0,
+   "default_regret": "0",
+   "default_near": [
+    0,
+    1
+   ],
+   "default_near_regrets": [
+    "0",
+    "0"
+   ],
+   "default_second_true_gap": null,
+   "default_match": true,
+   "default_mtime": 1795456573.082643,
+   "tight_success": false,
+   "tight_msg": "ABNORMAL: ",
+   "tight_nit": 31,
+   "tight_res": 3.625468331103221e-08,
+   "tight_flag_res": true,
+   "tight_margin": 0.0,
+   "tight_amb": true,
+   "tight_choice": 0,
+   "tight_regret": "0",
+   "tight_near": [
+    0,
+    1
+   ],
+   "tight_near_regrets": [
+    "0",
+    "0"
+   ],
+   "tight_second_true_gap": null,
+   "tight_match": true,
+   "tight_mtime": 1795456573.14772
+  },
+  {
+   "tag": "S3R4n3_t-1",
+   "key": 496659,
+   "relevant": false,
+   "W": 560,
+   "n_actions": 3,
+   "same_theta": true,
+   "default_success": false,
+   "default_msg": "ABNORMAL: ",
+   "default_nit": 42,
+   "default_res": 1.2116418979246646e-12,
+   "default_flag_res": false,
+   "default_margin": 0.0,
+   "default_amb": true,
+   "default_choice": 0,
+   "default_regret": "0",
+   "default_near": [
+    0,
+    1,
+    2
+   ],
+   "default_near_regrets": [
+    "0",
+    "0",
+    "0"
+   ],
+   "default_second_true_gap": null,
+   "default_match": true,
+   "default_mtime": 1795456573.4135218,
+   "tight_success": false,
+   "tight_msg": "ABNORMAL: ",
+   "tight_nit": 42,
+   "tight_res": 1.2116418979246646e-12,
+   "tight_flag_res": false,
+   "tight_margin": 0.0,
+   "tight_amb": true,
+   "tight_choice": 0,
+   "tight_regret": "0",
+   "tight_near": [
+    0,
+    1,
+    2
+   ],
+   "tight_near_regrets": [
+    "0",
+    "0",
+    "0"
+   ],
+   "tight_second_true_gap": null,
+   "tight_match": true,
+   "tight_mtime": 1795456573.4615476
+  },
+  {
+   "tag": "S3R4n3_t-1",
+   "key": 990989,
+   "relevant": false,
+   "W": 210,
+   "n_actions": 3,
+   "same_theta": true,
+   "default_success": false,
+   "default_msg": "ABNORMAL: ",
+   "default_nit": 43,
+   "default_res": 3.327338404801594e-12,
+   "default_flag_res": false,
+   "default_margin": 0.0,
+   "default_amb": true,
+   "default_choice": 0,
+   "default_regret": "0",
+   "default_near": [
+    0,
+    1,
+    2
+   ],
+   "default_near_regrets": [
+    "0",
+    "0",
+    "0"
+   ],
+   "default_second_true_gap": null,
+   "default_match": true,
+   "default_mtime": 1795456573.5317807,
+   "tight_success": false,
+   "tight_msg": "ABNORMAL: ",
+   "tight_nit": 43,
+   "tight_res": 3.327338404801594e-12,
+   "tight_flag_res": false,
+   "tight_margin": 0.0,
+   "tight_amb": true,
+   "tight_choice": 0,
+   "tight_regret": "0",
+   "tight_near": [
+    0,
+    1,
+    2
+   ],
+   "tight_near_regrets": [
+    "0",
+    "0",
+    "0"
+   ],
+   "tight_second_true_gap": null,
+   "tight_match": true,
+   "tight_mtime": 1795456573.5761888
+  },
+  {
+   "tag": "S3R4n3_t-1",
+   "key": 996464,
+   "relevant": false,
+   "W": 210,
+   "n_actions": 3,
+   "same_theta": true,
+   "default_success": true,
+   "default_msg": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+   "default_nit": 40,
+   "default_res": 4.1588989252439035e-08,
+   "default_flag_res": true,
+   "default_margin": 0.0,
+   "default_amb": true,
+   "default_choice": 0,
+   "default_regret": "0",
+   "default_near": [
+    0,
+    1,
+    2
+   ],
+   "default_near_regrets": [
+    "0",
+    "0",
+    "0"
+   ],
+   "default_second_true_gap": null,
+   "default_match": true,
+   "default_mtime": 1795456573.635959,
+   "tight_success": true,
+   "tight_msg": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+   "tight_nit": 40,
+   "tight_res": 4.1588989252439035e-08,
+   "tight_flag_res": true,
+   "tight_margin": 0.0,
+   "tight_amb": true,
+   "tight_choice": 0,
+   "tight_regret": "0",
+   "tight_near": [
+    0,
+    1,
+    2
+   ],
+   "tight_near_regrets": [
+    "0",
+    "0",
+    "0"
+   ],
+   "tight_second_true_gap": null,
+   "tight_match": true,
+   "tight_mtime": 1795456573.6726298
+  },
+  {
+   "tag": "S3R4n3_t-1",
+   "key": 1001545,
+   "relevant": false,
+   "W": 150,
+   "n_actions": 2,
+   "same_theta": true,
+   "default_success": true,
+   "default_msg": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+   "default_nit": 56,
+   "default_res": 1.152728290598759e-08,
+   "default_flag_res": true,
+   "default_margin": 0.0,
+   "default_amb": true,
+   "default_choice": 0,
+   "default_regret": "0",
+   "default_near": [
+    0,
+    1
+   ],
+   "default_near_regrets": [
+    "0",
+    "0"
+   ],
+   "default_second_true_gap": null,
+   "default_match": true,
+   "default_mtime": 1795456573.7374084,
+   "tight_success": true,
+   "tight_msg": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+   "tight_nit": 56,
+   "tight_res": 1.152728290598759e-08,
+   "tight_flag_res": true,
+   "tight_margin": 0.0,
+   "tight_amb": true,
+   "tight_choice": 0,
+   "tight_regret": "0",
+   "tight_near": [
+    0,
+    1
+   ],
+   "tight_near_regrets": [
+    "0",
+    "0"
+   ],
+   "tight_second_true_gap": null,
+   "tight_match": true,
+   "tight_mtime": 1795456573.7702425
+  },
+  {
+   "tag": "S3R4n3_t-1",
+   "key": 1010468,
+   "relevant": false,
+   "W": 60,
+   "n_actions": 3,
+   "same_theta": true,
+   "default_success": false,
+   "default_msg": "ABNORMAL: ",
+   "default_nit": 33,
+   "default_res": 1.5192628266547104e-09,
+   "default_flag_res": false,
+   "default_margin": 0.0,
+   "default_amb": true,
+   "default_choice": 0,
+   "default_regret": "0",
+   "default_near": [
+    0,
+    1,
+    2
+   ],
+   "default_near_regrets": [
+    "0",
+    "0",
+    "0"
+   ],
+   "default_second_true_gap": null,
+   "default_match": true,
+   "default_mtime": 1795456573.8313482,
+   "tight_success": false,
+   "tight_msg": "ABNORMAL: ",
+   "tight_nit": 33,
+   "tight_res": 1.5192628266547104e-09,
+   "tight_flag_res": false,
+   "tight_margin": 0.0,
+   "tight_amb": true,
+   "tight_choice": 0,
+   "tight_regret": "0",
+   "tight_near": [
+    0,
+    1,
+    2
+   ],
+   "tight_near_regrets": [
+    "0",
+    "0",
+    "0"
+   ],
+   "tight_second_true_gap": null,
+   "tight_match": true,
+   "tight_mtime": 1795456573.8678517
+  },
+  {
+   "tag": "S3R4n3_t-1",
+   "key": 1021123,
+   "relevant": false,
+   "W": 210,
+   "n_actions": 3,
+   "same_theta": true,
+   "default_success": true,
+   "default_msg": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+   "default_nit": 36,
+   "default_res": 8.813197394097472e-10,
+   "default_flag_res": false,
+   "default_margin": 0.0,
+   "default_amb": true,
+   "default_choice": 0,
+   "default_regret": "0",
+   "default_near": [
+    0,
+    1,
+    2
+   ],
+   "default_near_regrets": [
+    "0",
+    "0",
+    "0"
+   ],
+   "default_second_true_gap": null,
+   "default_match": true,
+   "default_mtime": 1795456573.9413931,
+   "tight_success": true,
+   "tight_msg": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+   "tight_nit": 36,
+   "tight_res": 8.813197394097472e-10,
+   "tight_flag_res": false,
+   "tight_margin": 0.0,
+   "tight_amb": true,
+   "tight_choice": 0,
+   "tight_regret": "0",
+   "tight_near": [
+    0,
+    1,
+    2
+   ],
+   "tight_near_regrets": [
+    "0",
+    "0",
+    "0"
+   ],
+   "tight_second_true_gap": null,
+   "tight_match": true,
+   "tight_mtime": 1795456574.007806
+  },
+  {
+   "tag": "S3R4n3_t-1",
+   "key": 1030370,
+   "relevant": false,
+   "W": 150,
+   "n_actions": 2,
+   "same_theta": true,
+   "default_success": true,
+   "default_msg": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+   "default_nit": 47,
+   "default_res": 2.9960625091973725e-09,
+   "default_flag_res": false,
+   "default_margin": 1.1709744285326451e-11,
+   "default_amb": true,
+   "default_choice": 0,
+   "default_regret": "0",
+   "default_near": [
+    0,
+    1
+   ],
+   "default_near_regrets": [
+    "0",
+    "0"
+   ],
+   "default_second_true_gap": null,
+   "default_match": true,
+   "default_mtime": 1795456574.091061,
+   "tight_success": true,
+   "tight_msg": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+   "tight_nit": 47,
+   "tight_res": 2.9960625091973725e-09,
+   "tight_flag_res": false,
+   "tight_margin": 1.1709744285326451e-11,
+   "tight_amb": true,
+   "tight_choice": 0,
+   "tight_regret": "0",
+   "tight_near": [
+    0,
+    1
+   ],
+   "tight_near_regrets": [
+    "0",
+    "0"
+   ],
+   "tight_second_true_gap": null,
+   "tight_match": true,
+   "tight_mtime": 1795456574.1369038
+  },
+  {
+   "tag": "S3R4n3_t-1",
+   "key": 1037814,
+   "relevant": false,
+   "W": 150,
+   "n_actions": 2,
+   "same_theta": true,
+   "default_success": true,
+   "default_msg": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+   "default_nit": 58,
+   "default_res": 3.7974411948304976e-09,
+   "default_flag_res": false,
+   "default_margin": 0.0,
+   "default_amb": true,
+   "default_choice": 0,
+   "default_regret": "0",
+   "default_near": [
+    0,
+    1
+   ],
+   "default_near_regrets": [
+    "0",
+    "0"
+   ],
+   "default_second_true_gap": null,
+   "default_match": true,
+   "default_mtime": 1795456574.214604,
+   "tight_success": true,
+   "tight_msg": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+   "tight_nit": 58,
+   "tight_res": 3.7974411948304976e-09,
+   "tight_flag_res": false,
+   "tight_margin": 0.0,
+   "tight_amb": true,
+   "tight_choice": 0,
+   "tight_regret": "0",
+   "tight_near": [
+    0,
+    1
+   ],
+   "tight_near_regrets": [
+    "0",
+    "0"
+   ],
+   "tight_second_true_gap": null,
+   "tight_match": true,
+   "tight_mtime": 1795456574.264738
+  },
+  {
+   "tag": "S3R4n3_t-1",
+   "key": 1042819,
+   "relevant": false,
+   "W": 210,
+   "n_actions": 3,
+   "same_theta": true,
+   "default_success": true,
+   "default_msg": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+   "default_nit": 56,
+   "default_res": 9.560438885003464e-09,
+   "default_flag_res": false,
+   "default_margin": 0.0,
+   "default_amb": true,
+   "default_choice": 0,
+   "default_regret": "0",
+   "default_near": [
+    0,
+    1,
+    2
+   ],
+   "default_near_regrets": [
+    "0",
+    "0",
+    "0"
+   ],
+   "default_second_true_gap": null,
+   "default_match": true,
+   "default_mtime": 1795456574.343856,
+   "tight_success": true,
+   "tight_msg": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+   "tight_nit": 56,
+   "tight_res": 9.560438885003464e-09,
+   "tight_flag_res": false,
+   "tight_margin": 0.0,
+   "tight_amb": true,
+   "tight_choice": 0,
+   "tight_regret": "0",
+   "tight_near": [
+    0,
+    1,
+    2
+   ],
+   "tight_near_regrets": [
+    "0",
+    "0",
+    "0"
+   ],
+   "tight_second_true_gap": null,
+   "tight_match": true,
+   "tight_mtime": 1795456574.384739
+  },
+  {
+   "tag": "S3R4n3_t-1",
+   "key": 1573063,
+   "relevant": false,
+   "W": 90,
+   "n_actions": 3,
+   "same_theta": true,
+   "default_success": true,
+   "default_msg": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+   "default_nit": 54,
+   "default_res": 4.6612379511756785e-09,
+   "default_flag_res": false,
+   "default_margin": 0.0,
+   "default_amb": true,
+   "default_choice": 0,
+   "default_regret": "0",
+   "default_near": [
+    0,
+    1,
+    2
+   ],
+   "default_near_regrets": [
+    "0",
+    "0",
+    "0"
+   ],
+   "default_second_true_gap": null,
+   "default_match": true,
+   "default_mtime": 1795456574.4503098,
+   "tight_success": true,
+   "tight_msg": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+   "tight_nit": 54,
+   "tight_res": 4.6612379511756785e-09,
+   "tight_flag_res": false,
+   "tight_margin": 0.0,
+   "tight_amb": true,
+   "tight_choice": 0,
+   "tight_regret": "0",
+   "tight_near": [
+    0,
+    1,
+    2
+   ],
+   "tight_near_regrets": [
+    "0",
+    "0",
+    "0"
+   ],
+   "tight_second_true_gap": null,
+   "tight_match": true,
+   "tight_mtime": 1795456574.511316
+  },
+  {
+   "tag": "S3R4n3_t-1",
+   "key": 1582850,
+   "relevant": false,
+   "W": 90,
+   "n_actions": 2,
+   "same_theta": true,
+   "default_success": true,
+   "default_msg": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+   "default_nit": 39,
+   "default_res": 1.063053312044815e-09,
+   "default_flag_res": false,
+   "default_margin": 0.0,
+   "default_amb": true,
+   "default_choice": 0,
+   "default_regret": "0",
+   "default_near": [
+    0,
+    1
+   ],
+   "default_near_regrets": [
+    "0",
+    "0"
+   ],
+   "default_second_true_gap": null,
+   "default_match": true,
+   "default_mtime": 1795456574.7111154,
+   "tight_success": true,
+   "tight_msg": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+   "tight_nit": 39,
+   "tight_res": 1.063053312044815e-09,
+   "tight_flag_res": false,
+   "tight_margin": 0.0,
+   "tight_amb": true,
+   "tight_choice": 0,
+   "tight_regret": "0",
+   "tight_near": [
+    0,
+    1
+   ],
+   "tight_near_regrets": [
+    "0",
+    "0"
+   ],
+   "tight_second_true_gap": null,
+   "tight_match": true,
+   "tight_mtime": 1795456574.8427546
+  },
+  {
+   "tag": "S3R4n3_t-1",
+   "key": 1592341,
+   "relevant": false,
+   "W": 90,
+   "n_actions": 3,
+   "same_theta": true,
+   "default_success": false,
+   "default_msg": "ABNORMAL: ",
+   "default_nit": 43,
+   "default_res": 5.849132289625913e-11,
+   "default_flag_res": false,
+   "default_margin": 1.0156077092472167e-12,
+   "default_amb": true,
+   "default_choice": 0,
+   "default_regret": "0",
+   "default_near": [
+    0,
+    1,
+    2
+   ],
+   "default_near_regrets": [
+    "0",
+    "0",
+    "0"
+   ],
+   "default_second_true_gap": null,
+   "default_match": true,
+   "default_mtime": 1795456574.9137967,
+   "tight_success": false,
+   "tight_msg": "ABNORMAL: ",
+   "tight_nit": 43,
+   "tight_res": 5.849132289625913e-11,
+   "tight_flag_res": false,
+   "tight_margin": 1.0156077092472167e-12,
+   "tight_amb": true,
+   "tight_choice": 0,
+   "tight_regret": "0",
+   "tight_near": [
+    0,
+    1,
+    2
+   ],
+   "tight_near_regrets": [
+    "0",
+    "0",
+    "0"
+   ],
+   "tight_second_true_gap": null,
+   "tight_match": true,
+   "tight_mtime": 1795456574.953341
+  },
+  {
+   "tag": "S3R4n3_t-1",
+   "key": 1607578,
+   "relevant": false,
+   "W": 90,
+   "n_actions": 3,
+   "same_theta": true,
+   "default_success": true,
+   "default_msg": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+   "default_nit": 47,
+   "default_res": 1.97565399040478e-08,
+   "default_flag_res": true,
+   "default_margin": 1.00920891910283e-12,
+   "default_amb": true,
+   "default_choice": 0,
+   "default_regret": "0",
+   "default_near": [
+    0,
+    1,
+    2
+   ],
+   "default_near_regrets": [
+    "0",
+    "0",
+    "0"
+   ],
+   "default_second_true_gap": null,
+   "default_match": true,
+   "default_mtime": 1795456575.0090284,
+   "tight_success": true,
+   "tight_msg": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+   "tight_nit": 47,
+   "tight_res": 1.97565399040478e-08,
+   "tight_flag_res": true,
+   "tight_margin": 1.00920891910283e-12,
+   "tight_amb": true,
+   "tight_choice": 0,
+   "tight_regret": "0",
+   "tight_near": [
+    0,
+    1,
+    2
+   ],
+   "tight_near_regrets": [
+    "0",
+    "0",
+    "0"
+   ],
+   "tight_second_true_gap": null,
+   "tight_match": true,
+   "tight_mtime": 1795456575.04157
+  },
+  {
+   "tag": "S3R4n3_t-1",
+   "key": 1626757,
+   "relevant": false,
+   "W": 90,
+   "n_actions": 3,
+   "same_theta": true,
+   "default_success": true,
+   "default_msg": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+   "default_nit": 42,
+   "default_res": 6.928901896685602e-13,
+   "default_flag_res": false,
+   "default_margin": 0.0,
+   "default_amb": true,
+   "default_choice": 0,
+   "default_regret": "0",
+   "default_near": [
+    0,
+    1,
+    2
+   ],
+   "default_near_regrets": [
+    "0",
+    "0",
+    "0"
+   ],
+   "default_second_true_gap": null,
+   "default_match": true,
+   "default_mtime": 1795456575.0939686,
+   "tight_success": true,
+   "tight_msg": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+   "tight_nit": 42,
+   "tight_res": 6.928901896685602e-13,
+   "tight_flag_res": false,
+   "tight_margin": 0.0,
+   "tight_amb": true,
+   "tight_choice": 0,
+   "tight_regret": "0",
+   "tight_near": [
+    0,
+    1,
+    2
+   ],
+   "tight_near_regrets": [
+    "0",
+    "0",
+    "0"
+   ],
+   "tight_second_true_gap": null,
+   "tight_match": true,
+   "tight_mtime": 1795456575.125007
+  },
+  {
+   "tag": "S3R4n3_t-1",
+   "key": 1644418,
+   "relevant": false,
+   "W": 90,
+   "n_actions": 2,
+   "same_theta": true,
+   "default_success": true,
+   "default_msg": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+   "default_nit": 50,
+   "default_res": 9.007946943917489e-09,
+   "default_flag_res": false,
+   "default_margin": 1.4921008878790604e-26,
+   "default_amb": true,
+   "default_choice": 0,
+   "default_regret": "0",
+   "default_near": [
+    0,
+    1
+   ],
+   "default_near_regrets": [
+    "0",
+    "0"
+   ],
+   "default_second_true_gap": null,
+   "default_match": true,
+   "default_mtime": 1795456575.2130268,
+   "tight_success": true,
+   "tight_msg": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+   "tight_nit": 50,
+   "tight_res": 9.007946943917489e-09,
+   "tight_flag_res": false,
+   "tight_margin": 1.4921008878790604e-26,
+   "tight_amb": true,
+   "tight_choice": 0,
+   "tight_regret": "0",
+   "tight_near": [
+    0,
+    1
+   ],
+   "tight_near_regrets": [
+    "0",
+    "0"
+   ],
+   "tight_second_true_gap": null,
+   "tight_match": true,
+   "tight_mtime": 1795456575.2542546
+  },
+  {
+   "tag": "S3R4n3_t-1",
+   "key": 1658799,
+   "relevant": true,
+   "W": 90,
+   "n_actions": 2,
+   "same_theta": true,
+   "default_success": true,
+   "default_msg": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+   "default_nit": 53,
+   "default_res": 4.679030296550479e-08,
+   "default_flag_res": true,
+   "default_margin": 11.000000000000027,
+   "default_amb": false,
+   "default_choice": 1,
+   "default_regret": "0",
+   "default_near": [
+    1
+   ],
+   "default_near_regrets": [
+    "0"
+   ],
+   "default_second_true_gap": null,
+   "default_match": true,
+   "default_mtime": 1795456575.325191,
+   "tight_success": true,
+   "tight_msg": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+   "tight_nit": 53,
+   "tight_res": 4.679030296550479e-08,
+   "tight_flag_res": true,
+   "tight_margin": 11.000000000000027,
+   "tight_amb": false,
+   "tight_choice": 1,
+   "tight_regret": "0",
+   "tight_near": [
+    1
+   ],
+   "tight_near_regrets": [
+    "0"
+   ],
+   "tight_second_true_gap": null,
+   "tight_match": true,
+   "tight_mtime": 1795456575.3687227
+  },
+  {
+   "tag": "S3R4n3_t-1",
+   "key": 1667951,
+   "relevant": false,
+   "W": 36,
+   "n_actions": 3,
+   "same_theta": true,
+   "default_success": false,
+   "default_msg": "ABNORMAL: ",
+   "default_nit": 62,
+   "default_res": 1.513777558859175e-08,
+   "default_flag_res": true,
+   "default_margin": 0.0,
+   "default_amb": true,
+   "default_choice": 0,
+   "default_regret": "0",
+   "default_near": [
+    0,
+    1,
+    2
+   ],
+   "default_near_regrets": [
+    "0",
+    "0",
+    "0"
+   ],
+   "default_second_true_gap": null,
+   "default_match": true,
+   "default_mtime": 1795456575.4721365,
+   "tight_success": false,
+   "tight_msg": "ABNORMAL: ",
+   "tight_nit": 62,
+   "tight_res": 1.513777558859175e-08,
+   "tight_flag_res": true,
+   "tight_margin": 0.0,
+   "tight_amb": true,
+   "tight_choice": 0,
+   "tight_regret": "0",
+   "tight_near": [
+    0,
+    1,
+    2
+   ],
+   "tight_near_regrets": [
+    "0",
+    "0",
+    "0"
+   ],
+   "tight_second_true_gap": null,
+   "tight_match": true,
+   "tight_mtime": 1795456575.5252964
+  }
+ ],
+ "extra_files": []
+}

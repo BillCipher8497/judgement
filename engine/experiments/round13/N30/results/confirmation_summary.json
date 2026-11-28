@@ -1,0 +1,232 @@
+{
+  "stage": "confirmation",
+  "n_blocks": 300,
+  "contrasts": {
+    "C-B": {
+      "score": {
+        "mean": -0.56,
+        "lower": -1.119404425240432,
+        "upper": -0.0005955747595680627,
+        "n": 300,
+        "df": 258.43269417102925,
+        "CI": "paired four-seat stratified Welch-Satterthwaite t95%"
+      },
+      "ties_as_win": {
+        "mean": 0.0033333333333333335,
+        "lower": -0.011361909786172403,
+        "upper": 0.01802857645283907,
+        "n": 300,
+        "df": 205.52219427087562,
+        "CI": "paired four-seat stratified Welch-Satterthwaite t95%"
+      },
+      "table_total": {
+        "mean": -0.2633333333333333,
+        "lower": -1.0175546392281862,
+        "upper": 0.4908879725615196,
+        "n": 300,
+        "df": 262.8164892410455,
+        "CI": "paired four-seat stratified Welch-Satterthwaite t95%"
+      },
+      "mean_opponent": {
+        "mean": 0.09888888888888848,
+        "lower": -0.11674153105194766,
+        "upper": 0.3145193088297246,
+        "n": 300,
+        "df": 251.8029501640596,
+        "CI": "paired four-seat stratified Welch-Satterthwaite t95%"
+      },
+      "active_decisions": {
+        "mean": 0.03666666666666667,
+        "lower": -0.02038464836772101,
+        "upper": 0.09371798170105435,
+        "n": 300,
+        "df": 267.264477929681,
+        "CI": "paired four-seat stratified Welch-Satterthwaite t95%"
+      }
+    },
+    "P-B": {
+      "score": {
+        "mean": -0.02666666666666667,
+        "lower": -0.5347031777794712,
+        "upper": 0.4813698444461379,
+        "n": 300,
+        "df": 279.8449113558994,
+        "CI": "paired four-seat stratified Welch-Satterthwaite t95%"
+      },
+      "ties_as_win": {
+        "mean": 0.0033333333333333335,
+        "lower": -0.014129453570251325,
+        "upper": 0.020796120236917993,
+        "n": 300,
+        "df": 190.5338473749858,
+        "CI": "paired four-seat stratified Welch-Satterthwaite t95%"
+      },
+      "table_total": {
+        "mean": 0.23,
+        "lower": -0.48204787130299565,
+        "upper": 0.9420478713029956,
+        "n": 300,
+        "df": 253.73883389746237,
+        "CI": "paired four-seat stratified Welch-Satterthwaite t95%"
+      },
+      "mean_opponent": {
+        "mean": 0.08555555555555543,
+        "lower": -0.09009933498534282,
+        "upper": 0.26121044609645366,
+        "n": 300,
+        "df": 250.17713228258037,
+        "CI": "paired four-seat stratified Welch-Satterthwaite t95%"
+      },
+      "active_decisions": {
+        "mean": 0.013333333333333334,
+        "lower": -0.04498518657522509,
+        "upper": 0.07165185324189176,
+        "n": 300,
+        "df": 271.4821414760159,
+        "CI": "paired four-seat stratified Welch-Satterthwaite t95%"
+      }
+    },
+    "P-C": {
+      "score": {
+        "mean": 0.5333333333333333,
+        "lower": 0.0002070520606345383,
+        "upper": 1.0664596146060321,
+        "n": 300,
+        "df": 270.5248191482792,
+        "CI": "paired four-seat stratified Welch-Satterthwaite t95%"
+      },
+      "ties_as_win": {
+        "mean": 0.0,
+        "lower": -0.013246245417406367,
+        "upper": 0.013246245417406367,
+        "n": 300,
+        "df": 118.08193775605551,
+        "CI": "paired four-seat stratified Welch-Satterthwaite t95%"
+      },
+      "table_total": {
+        "mean": 0.49333333333333335,
+        "lower": -0.22929014028517397,
+        "upper": 1.2159568069518407,
+        "n": 300,
+        "df": 275.3791246533678,
+        "CI": "paired four-seat stratified Welch-Satterthwaite t95%"
+      },
+      "mean_opponent": {
+        "mean": -0.01333333333333305,
+        "lower": -0.2406534360301147,
+        "upper": 0.21398676936344857,
+        "n": 300,
+        "df": 263.44572790322945,
+        "CI": "paired four-seat stratified Welch-Satterthwaite t95%"
+      },
+      "active_decisions": {
+        "mean": -0.023333333333333334,
+        "lower": -0.08120805106500092,
+        "upper": 0.03454138439833426,
+        "n": 300,
+        "df": 274.7168567184756,
+        "CI": "paired four-seat stratified Welch-Satterthwaite t95%"
+      }
+    }
+  },
+  "ratios": {
+    "C/B": {
+      "per_game_cpu": {
+        "mean": 1.0205001078162903,
+        "lower": 1.0088976150526934,
+        "upper": 1.0321026005798872,
+        "n": 300,
+        "CI": "paired per-game t95%"
+      },
+      "geometric_cpu_logratio": {
+        "mean": 0.015399791553396358,
+        "lower": 0.004172872348704143,
+        "upper": 0.026626710758088572,
+        "n": 300,
+        "CI": "paired per-game t95%"
+      },
+      "pooled_cpu": 1.0169652507123441,
+      "per_game_wall": {
+        "mean": 1.0274651506051449,
+        "lower": 1.0070288486810344,
+        "upper": 1.0479014525292554,
+        "n": 300,
+        "CI": "paired per-game t95%"
+      },
+      "n_games_with_search_both": 300,
+      "n_games_total": 300,
+      "main_phase_cpu": {
+        "mean": 1.0438539626056498,
+        "lower": 1.0239966040961197,
+        "upper": 1.0637113211151799,
+        "n": 300,
+        "CI": "paired per-game t95%"
+      }
+    },
+    "P/B": {
+      "per_game_cpu": {
+        "mean": 1.0158281353585885,
+        "lower": 1.0039179539325884,
+        "upper": 1.0277383167845886,
+        "n": 300,
+        "CI": "paired per-game t95%"
+      },
+      "geometric_cpu_logratio": {
+        "mean": 0.010528448025324294,
+        "lower": -0.001004456998751466,
+        "upper": 0.022061353049400052,
+        "n": 300,
+        "CI": "paired per-game t95%"
+      },
+      "pooled_cpu": 1.0106769724560312,
+      "per_game_wall": {
+        "mean": 1.040263719801347,
+        "lower": 1.015210426096476,
+        "upper": 1.0653170135062178,
+        "n": 300,
+        "CI": "paired per-game t95%"
+      },
+      "n_games_with_search_both": 300,
+      "n_games_total": 300,
+      "main_phase_cpu": {
+        "mean": 1.036971614344297,
+        "lower": 1.0165347342332849,
+        "upper": 1.0574084944553093,
+        "n": 300,
+        "CI": "paired per-game t95%"
+      }
+    }
+  },
+  "C_B_cpu_matched_at_game_level": true,
+  "pilot_cap_hits": {
+    "B": 0,
+    "C": 0,
+    "P": 0
+  },
+  "arm_means": {
+    "B": {
+      "hero_score": 168.23666666666668,
+      "ess": 518.1046358503864,
+      "unique_output": 13.907242063492065,
+      "effective_M": 1583.8612698412699,
+      "sampler_cpu_per_game": 1.5902604166666667,
+      "game_wall": 2.2045607916640195
+    },
+    "C": {
+      "hero_score": 167.67666666666668,
+      "ess": 143.68951681294396,
+      "unique_output": 12.534198412698412,
+      "effective_M": 644.4361904761905,
+      "sampler_cpu_per_game": 1.6172395833333333,
+      "game_wall": 2.164014667333686
+    },
+    "P": {
+      "hero_score": 168.21,
+      "ess": 647.4435555555555,
+      "unique_output": 14.157006613756614,
+      "effective_M": 647.4435555555555,
+      "sampler_cpu_per_game": 1.6072395833333333,
+      "game_wall": 2.1833678073340947
+    }
+  }
+}

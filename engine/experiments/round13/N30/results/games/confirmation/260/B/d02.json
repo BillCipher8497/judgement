@@ -1,0 +1,138 @@
+{
+  "method": "B",
+  "clock": "process_time",
+  "address_prefix": [
+    2570000000,
+    20062,
+    260,
+    99,
+    2
+  ],
+  "pilot_batches": 56,
+  "effective_M": 896,
+  "pilot_cpu": 0.109375,
+  "main_cpu": 0.046875,
+  "sampler_cpu": 0.171875,
+  "pilot_wall": 0.16869710001628846,
+  "main_wall": 0.10821199999190867,
+  "sampler_wall": 0.2773103999788873,
+  "pilot_cap_hit": false,
+  "ess": 567.6887655840769,
+  "max_weight": 0.001765706533831942,
+  "unique_proposals": 896,
+  "unique_output_worlds": 16,
+  "resampling_u": 0.40835457501649053,
+  "K": 16,
+  "info": {
+    "seat": 0,
+    "n_players": 4,
+    "dealer": 1,
+    "n_cards": 4,
+    "trump": -1,
+    "hand": 4398113619968,
+    "bids": [
+      [
+        2,
+        4
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "tricks_won": [
+      0,
+      0,
+      2,
+      0
+    ],
+    "current_trick": [
+      [
+        2,
+        19
+      ],
+      [
+        3,
+        45
+      ]
+    ],
+    "history": [
+      [
+        2,
+        12
+      ],
+      [
+        3,
+        8
+      ],
+      [
+        0,
+        11
+      ],
+      [
+        1,
+        40
+      ],
+      [
+        2,
+        24
+      ],
+      [
+        3,
+        47
+      ],
+      [
+        0,
+        36
+      ],
+      [
+        1,
+        16
+      ],
+      [
+        2,
+        19
+      ],
+      [
+        3,
+        45
+      ]
+    ],
+    "trick_winners": [
+      2,
+      2
+    ],
+    "voids": [
+      2,
+      1,
+      0,
+      2
+    ],
+    "phase": 1,
+    "cards_left_counts": [
+      2,
+      2,
+      1,
+      1
+    ]
+  },
+  "legal": 4398113619968,
+  "chosen": 26,
+  "scores": {
+    "26": 160.0,
+    "42": 160.0
+  },
+  "search_cpu": 0.0,
+  "search_wall": 0.0006782999844290316,
+  "decision_index": 2,
+  "hero": 0,
+  "raw_sha256": "36e80855cb99834c82438c371f7116c27f0b7f79811ea23de7ab35427494d7e3"
+}

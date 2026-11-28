@@ -1,0 +1,138 @@
+{
+  "method": "C",
+  "clock": "process_time",
+  "address_prefix": [
+    2570000000,
+    20062,
+    62,
+    99,
+    3
+  ],
+  "pilot_batches": 18,
+  "effective_M": 288,
+  "pilot_cpu": 0.109375,
+  "main_cpu": 0.09375,
+  "sampler_cpu": 0.203125,
+  "pilot_wall": 0.12008229998173192,
+  "main_wall": 0.10334870003862306,
+  "sampler_wall": 0.2236782999825664,
+  "pilot_cap_hit": false,
+  "ess": 5.402365102831591,
+  "max_weight": 0.22640559249002223,
+  "unique_proposals": 287,
+  "unique_output_worlds": 6,
+  "resampling_u": 0.012470785390663042,
+  "K": 16,
+  "info": {
+    "seat": 2,
+    "n_players": 4,
+    "dealer": 1,
+    "n_cards": 4,
+    "trump": -1,
+    "hand": 35184439197696,
+    "bids": [
+      [
+        2,
+        1
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        4
+      ]
+    ],
+    "tricks_won": [
+      1,
+      0,
+      1,
+      0
+    ],
+    "current_trick": [
+      [
+        0,
+        15
+      ],
+      [
+        1,
+        50
+      ]
+    ],
+    "history": [
+      [
+        2,
+        38
+      ],
+      [
+        3,
+        35
+      ],
+      [
+        0,
+        27
+      ],
+      [
+        1,
+        36
+      ],
+      [
+        2,
+        14
+      ],
+      [
+        3,
+        46
+      ],
+      [
+        0,
+        22
+      ],
+      [
+        1,
+        47
+      ],
+      [
+        0,
+        15
+      ],
+      [
+        1,
+        50
+      ]
+    ],
+    "trick_winners": [
+      2,
+      0
+    ],
+    "voids": [
+      0,
+      2,
+      0,
+      2
+    ],
+    "phase": 1,
+    "cards_left_counts": [
+      1,
+      1,
+      2,
+      2
+    ]
+  },
+  "legal": 35184439197696,
+  "chosen": 26,
+  "scores": {
+    "26": 176.0,
+    "45": 176.0
+  },
+  "search_cpu": 0.0,
+  "search_wall": 0.0008153999806381762,
+  "decision_index": 3,
+  "hero": 2,
+  "raw_sha256": "be00b23f10d6388b72929e0482103ad712fd7b5adcfdeeb9c8c5ffe8696f9521"
+}

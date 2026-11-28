@@ -1,0 +1,121 @@
+{
+  "method": "C",
+  "clock": "process_time",
+  "address_prefix": [
+    2560000000,
+    20062,
+    277,
+    99,
+    4
+  ],
+  "pilot_batches": 25,
+  "effective_M": 400,
+  "pilot_cpu": 0.109375,
+  "main_cpu": 0.125,
+  "sampler_cpu": 0.234375,
+  "pilot_wall": 0.1253162999637425,
+  "main_wall": 0.12834530003601685,
+  "sampler_wall": 0.2538778999587521,
+  "pilot_cap_hit": false,
+  "ess": 21.98428808011098,
+  "max_weight": 0.19940589272876993,
+  "unique_proposals": 400,
+  "unique_output_worlds": 13,
+  "resampling_u": 0.9087205433464166,
+  "K": 16,
+  "info": {
+    "seat": 1,
+    "n_players": 4,
+    "dealer": 2,
+    "n_cards": 3,
+    "trump": -1,
+    "hand": 603979776,
+    "bids": [
+      [
+        3,
+        3
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        2,
+        1
+      ]
+    ],
+    "tricks_won": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "current_trick": [
+      [
+        3,
+        37
+      ],
+      [
+        0,
+        35
+      ]
+    ],
+    "history": [
+      [
+        3,
+        12
+      ],
+      [
+        0,
+        23
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        3,
+        37
+      ],
+      [
+        0,
+        35
+      ]
+    ],
+    "trick_winners": [
+      3
+    ],
+    "voids": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "phase": 1,
+    "cards_left_counts": [
+      1,
+      2,
+      2,
+      1
+    ]
+  },
+  "legal": 603979776,
+  "chosen": 26,
+  "scores": {
+    "26": 160.0,
+    "29": 160.0
+  },
+  "search_cpu": 0.0,
+  "search_wall": 0.00046930002281442285,
+  "decision_index": 4,
+  "hero": 1,
+  "raw_sha256": "b931b411d475b4ae81ac00b5fcf04d8efad43aa8bdcfb643056a32da4d80f2c8"
+}

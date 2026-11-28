@@ -1,0 +1,138 @@
+{
+  "method": "P",
+  "clock": "process_time",
+  "address_prefix": [
+    2560000000,
+    20062,
+    184,
+    99,
+    2
+  ],
+  "pilot_batches": 23,
+  "effective_M": 368,
+  "pilot_cpu": 0.109375,
+  "main_cpu": 0.109375,
+  "sampler_cpu": 0.21875,
+  "pilot_wall": 0.12037429999327287,
+  "main_wall": 0.13114489999134094,
+  "sampler_wall": 0.25179149996256456,
+  "pilot_cap_hit": false,
+  "ess": 367.9999999999999,
+  "max_weight": 0.002717391304347826,
+  "unique_proposals": 368,
+  "unique_output_worlds": 16,
+  "resampling_u": 0.5382763090405154,
+  "K": 16,
+  "info": {
+    "seat": 0,
+    "n_players": 4,
+    "dealer": 1,
+    "n_cards": 4,
+    "trump": -1,
+    "hand": 71468255805440,
+    "bids": [
+      [
+        2,
+        4
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "tricks_won": [
+      0,
+      0,
+      2,
+      0
+    ],
+    "current_trick": [
+      [
+        2,
+        49
+      ],
+      [
+        3,
+        15
+      ]
+    ],
+    "history": [
+      [
+        2,
+        11
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        0,
+        7
+      ],
+      [
+        1,
+        9
+      ],
+      [
+        2,
+        12
+      ],
+      [
+        3,
+        24
+      ],
+      [
+        0,
+        25
+      ],
+      [
+        1,
+        10
+      ],
+      [
+        2,
+        49
+      ],
+      [
+        3,
+        15
+      ]
+    ],
+    "trick_winners": [
+      2,
+      2
+    ],
+    "voids": [
+      1,
+      0,
+      0,
+      9
+    ],
+    "phase": 1,
+    "cards_left_counts": [
+      2,
+      2,
+      1,
+      1
+    ]
+  },
+  "legal": 71468255805440,
+  "chosen": 46,
+  "scores": {
+    "40": 150.0,
+    "46": 160.0
+  },
+  "search_cpu": 0.0,
+  "search_wall": 0.0005786000401712954,
+  "decision_index": 2,
+  "hero": 0,
+  "raw_sha256": "271385d551e1c56075d3d9b8222fdca0b71756ffec42cdc9801d28e2601dedc4"
+}

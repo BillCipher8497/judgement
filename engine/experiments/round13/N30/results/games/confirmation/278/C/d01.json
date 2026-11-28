@@ -1,0 +1,146 @@
+{
+  "method": "C",
+  "clock": "process_time",
+  "address_prefix": [
+    2570000000,
+    20062,
+    278,
+    99,
+    1
+  ],
+  "pilot_batches": 20,
+  "effective_M": 320,
+  "pilot_cpu": 0.109375,
+  "main_cpu": 0.109375,
+  "sampler_cpu": 0.21875,
+  "pilot_wall": 0.10031999996863306,
+  "main_wall": 0.10556579998228699,
+  "sampler_wall": 0.2061380999512039,
+  "pilot_cap_hit": false,
+  "ess": 31.959926442705758,
+  "max_weight": 0.11717173948054871,
+  "unique_proposals": 313,
+  "unique_output_worlds": 14,
+  "resampling_u": 0.29486030070869984,
+  "K": 16,
+  "info": {
+    "seat": 2,
+    "n_players": 4,
+    "dealer": 1,
+    "n_cards": 4,
+    "trump": -1,
+    "hand": 17609365913600,
+    "bids": [
+      [
+        2,
+        0
+      ],
+      [
+        3,
+        3
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "tricks_won": [
+      0,
+      0,
+      0,
+      2
+    ],
+    "current_trick": [
+      [
+        3,
+        4
+      ],
+      [
+        0,
+        45
+      ],
+      [
+        1,
+        19
+      ]
+    ],
+    "history": [
+      [
+        2,
+        2
+      ],
+      [
+        3,
+        9
+      ],
+      [
+        0,
+        37
+      ],
+      [
+        1,
+        7
+      ],
+      [
+        3,
+        24
+      ],
+      [
+        0,
+        32
+      ],
+      [
+        1,
+        20
+      ],
+      [
+        2,
+        18
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        0,
+        45
+      ],
+      [
+        1,
+        19
+      ]
+    ],
+    "trick_winners": [
+      3,
+      3
+    ],
+    "voids": [
+      3,
+      1,
+      0,
+      0
+    ],
+    "phase": 1,
+    "cards_left_counts": [
+      1,
+      1,
+      2,
+      1
+    ]
+  },
+  "legal": 17609365913600,
+  "chosen": 34,
+  "scores": {
+    "34": 160.0,
+    "44": 160.0
+  },
+  "search_cpu": 0.0,
+  "search_wall": 0.0006072000251151621,
+  "decision_index": 1,
+  "hero": 2,
+  "raw_sha256": "cb91b0ae7f9cd0778494ec4f64e630ed07e11fc5bcafffb0dc61227c6b9fb88f"
+}

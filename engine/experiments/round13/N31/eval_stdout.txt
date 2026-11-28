@@ -1,0 +1,156 @@
+N31 eval screen: C-A {'mean': -0.01631532906832961, 'lower': -0.04244026258032095, 'upper': 0.009809604443661728, 'n_keys': 283, 'n_hand_clusters': 17, 'CI': 'own-hand cluster-robust t95 (df=G-1)'}
+N31 eval confirmation: C-A {'mean': -0.03251229052500525, 'lower': -0.0588518752753288, 'upper': -0.006172705774681698, 'n_keys': 336, 'n_hand_clusters': 26, 'CI': 'own-hand cluster-robust t95 (df=G-1)'}
+{
+ "screen": {
+  "n_keys": 1024,
+  "n_relevant": 283,
+  "n_hands_relevant": 17,
+  "C-A_regret": {
+   "mean": -0.01631532906832961,
+   "lower": -0.04244026258032095,
+   "upper": 0.009809604443661728,
+   "n_keys": 283,
+   "n_hand_clusters": 17,
+   "CI": "own-hand cluster-robust t95 (df=G-1)"
+  },
+  "B-A_regret": {
+   "mean": -0.006929030921963786,
+   "lower": -0.03172346633720187,
+   "upper": 0.017865404493274298,
+   "n_keys": 283,
+   "n_hand_clusters": 17,
+   "CI": "own-hand cluster-robust t95 (df=G-1)"
+  },
+  "C-B_regret": {
+   "mean": -0.009386298146365825,
+   "lower": -0.03030635120846341,
+   "upper": 0.01153375491573176,
+   "n_keys": 283,
+   "n_hand_clusters": 17,
+   "CI": "own-hand cluster-robust t95 (df=G-1)"
+  },
+  "A_mean_regret": {
+   "mean": 0.11251135088927615,
+   "lower": 0.01841133764418039,
+   "upper": 0.20661136413437192,
+   "n_keys": 283,
+   "n_hand_clusters": 17,
+   "CI": "own-hand cluster-robust t95 (df=G-1)"
+  },
+  "A_wrong_rate": {
+   "mean": 0.0431095406360424,
+   "lower": 0.015102198911041757,
+   "upper": 0.07111688236104305,
+   "n_keys": 283,
+   "n_hand_clusters": 17,
+   "CI": "own-hand cluster-robust t95 (df=G-1)"
+  },
+  "A_joint_kl": {
+   "mean": 1.1085941352159456,
+   "lower": 1.0110249052558404,
+   "upper": 1.2061633651760508,
+   "n_keys": 1024,
+   "n_hand_clusters": 19,
+   "CI": "own-hand cluster-robust t95 (df=G-1)"
+  },
+  "A_marg_err": {
+   "mean": 0.3421646787867236,
+   "lower": 0.32989425928039817,
+   "upper": 0.354435098293049,
+   "n_keys": 1024,
+   "n_hand_clusters": 19,
+   "CI": "own-hand cluster-robust t95 (df=G-1)"
+  },
+  "A_seed_t95": {
+   "mean": 0.11251135088927615,
+   "half": 0.02173492235853773,
+   "n_seeds": 5,
+   "CI": "optimizer-seed only"
+  },
+  "B_mean_regret": {
+   "mean": 0.10558231996731236,
+   "lower": 0.017074317556347085,
+   "upper": 0.19409032237827764,
+   "n_keys": 283,
+   "n_hand_clusters": 17,
+   "CI": "own-hand cluster-robust t95 (df=G-1)"
+  },
+  "B_wrong_rate": {
+   "mean": 0.045936395759717315,
+   "lower": 0.01661496534751425,
+   "upper": 0.07525782617192038,
+   "n_keys": 283,
+   "n_hand_clusters": 17,
+   "CI": "own-hand cluster-robust t95 (df=G-1)"
+  },
+  "B_joint_kl": {
+   "mean": 1.0711821277640994,
+   "lower": 0.9787775517038839,
+   "upper": 1.1635867038243148,
+   "n_keys": 1024,
+   "n_hand_clusters": 19,
+   "CI": "own-hand cluster-robust t95 (df=G-1)"
+  },
+  "B_marg_err": {
+   "mean": 0.3324656363670835,
+   "lower": 0.3161786131602038,
+   "upper": 0.3487526595739632,
+   "n_keys": 1024,
+   "n_hand_clusters": 19,
+   "CI": "own-hand cluster-robust t95 (df=G-1)"
+  },
+  "B_seed_t95": {
+   "mean": 0.10558231996731235,
+   "half": 0.01327683720106532,
+   "n_seeds": 5,
+   "CI": "optimizer-seed only"
+  },
+  "C_mean_regret": {
+   "mean": 0.09619602182094654,
+   "lower": 0.02207991482727821,
+   "upper": 0.17031212881461488,
+   "n_keys": 283,
+   "n_hand_clusters": 17,
+   "CI": "own-hand cluster-robust t95 (df=G-1)"
+  },
+  "C_wrong_rate": {
+   "mean": 0.040282685512367494,
+   "lower": 0.015187274781111645,
+   "upper": 0.06537809624362334,
+   "n_keys": 283,
+   "n_hand_clusters": 17,
+   "CI": "own-hand cluster-robust t95 (df=G-1)"
+  },
+  "C_joint_kl": {
+   "mean": 0.9062219038979347,
+   "lower": 0.8456568913214829,
+   "upper": 0.9667869164743864,
+   "n_keys": 1024,
+   "n_hand_clusters": 19,
+   "CI": "own-hand cluster-robust t95 (df=G-1)"
+  },
+  "C_marg_err": {
+   "mean": 0.310094701436297,
+   "lower": 0.2950148278880448,
+   "upper": 0.32517457498454927,
+   "n_keys": 1024,
+   "n_hand_clusters": 19,
+   "CI": "own-hand cluster-robust t95 (df=G-1)"
+  },
+  "C_seed_t95": {
+   "mean": 0.09619602182094653,
+   "half": 0.024349060113174645,
+   "n_seeds": 5,
+   "CI": "optimizer-seed only"
+  },
+  "pstar_mean_regret": {
+   "mean": 0.011061985413149053,
+   "lower": -0.0018356563915499832,
+   "upper": 0.02395962721784809,
+   "n_keys": 283,
+   "n_hand_clusters": 17,
+   "CI": "own-hand cluster-robust t95 (df=G-1)"
+  },
+  "pstar_wrong_count": 5,
+  "uniform_mean_regret": {
+   "mean": 0.271527734565

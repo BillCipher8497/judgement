@@ -1,0 +1,138 @@
+{
+  "method": "B",
+  "clock": "process_time",
+  "address_prefix": [
+    2560000000,
+    20062,
+    51,
+    99,
+    2
+  ],
+  "pilot_batches": 85,
+  "effective_M": 1360,
+  "pilot_cpu": 0.109375,
+  "main_cpu": 0.09375,
+  "sampler_cpu": 0.203125,
+  "pilot_wall": 0.12196130002848804,
+  "main_wall": 0.12341439997544512,
+  "sampler_wall": 0.2457748000160791,
+  "pilot_cap_hit": false,
+  "ess": 124.2574873492053,
+  "max_weight": 0.008189005786874698,
+  "unique_proposals": 1359,
+  "unique_output_worlds": 16,
+  "resampling_u": 0.05743392605064679,
+  "K": 16,
+  "info": {
+    "seat": 3,
+    "n_players": 4,
+    "dealer": 1,
+    "n_cards": 4,
+    "trump": -1,
+    "hand": 2286984185774080,
+    "bids": [
+      [
+        2,
+        0
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        3
+      ]
+    ],
+    "tricks_won": [
+      0,
+      2,
+      0,
+      0
+    ],
+    "current_trick": [
+      [
+        1,
+        17
+      ],
+      [
+        2,
+        46
+      ]
+    ],
+    "history": [
+      [
+        2,
+        43
+      ],
+      [
+        3,
+        40
+      ],
+      [
+        0,
+        41
+      ],
+      [
+        1,
+        47
+      ],
+      [
+        1,
+        24
+      ],
+      [
+        2,
+        22
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        0,
+        37
+      ],
+      [
+        1,
+        17
+      ],
+      [
+        2,
+        46
+      ]
+    ],
+    "trick_winners": [
+      1,
+      1
+    ],
+    "voids": [
+      2,
+      0,
+      2,
+      2
+    ],
+    "phase": 1,
+    "cards_left_counts": [
+      2,
+      1,
+      1,
+      2
+    ]
+  },
+  "legal": 2286984185774080,
+  "chosen": 51,
+  "scores": {
+    "45": 120.0,
+    "51": 160.0
+  },
+  "search_cpu": 0.0,
+  "search_wall": 0.000624899985268712,
+  "decision_index": 2,
+  "hero": 3,
+  "raw_sha256": "d62551cf3d18b53cd727d4f26797e849d3cab61bc67cd510c0aa4ce7dd095155"
+}

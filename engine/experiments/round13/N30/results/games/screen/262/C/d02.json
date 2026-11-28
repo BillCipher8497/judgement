@@ -1,0 +1,138 @@
+{
+  "method": "C",
+  "clock": "process_time",
+  "address_prefix": [
+    2560000000,
+    20062,
+    262,
+    99,
+    2
+  ],
+  "pilot_batches": 18,
+  "effective_M": 288,
+  "pilot_cpu": 0.109375,
+  "main_cpu": 0.09375,
+  "sampler_cpu": 0.203125,
+  "pilot_wall": 0.09767930000089109,
+  "main_wall": 0.09312819998012856,
+  "sampler_wall": 0.1910416999598965,
+  "pilot_cap_hit": false,
+  "ess": 54.08756795389411,
+  "max_weight": 0.08915953596404992,
+  "unique_proposals": 288,
+  "unique_output_worlds": 16,
+  "resampling_u": 0.2504275842611636,
+  "K": 16,
+  "info": {
+    "seat": 2,
+    "n_players": 4,
+    "dealer": 1,
+    "n_cards": 4,
+    "trump": -1,
+    "hand": 299067162755072,
+    "bids": [
+      [
+        2,
+        0
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "tricks_won": [
+      2,
+      0,
+      0,
+      0
+    ],
+    "current_trick": [
+      [
+        0,
+        47
+      ],
+      [
+        1,
+        46
+      ]
+    ],
+    "history": [
+      [
+        2,
+        30
+      ],
+      [
+        3,
+        31
+      ],
+      [
+        0,
+        32
+      ],
+      [
+        1,
+        12
+      ],
+      [
+        0,
+        11
+      ],
+      [
+        1,
+        5
+      ],
+      [
+        2,
+        21
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        0,
+        47
+      ],
+      [
+        1,
+        46
+      ]
+    ],
+    "trick_winners": [
+      0,
+      0
+    ],
+    "voids": [
+      0,
+      4,
+      1,
+      0
+    ],
+    "phase": 1,
+    "cards_left_counts": [
+      1,
+      1,
+      2,
+      2
+    ]
+  },
+  "legal": 299067162755072,
+  "chosen": 44,
+  "scores": {
+    "44": 150.0,
+    "48": 0.0
+  },
+  "search_cpu": 0.0,
+  "search_wall": 0.0006454999675042927,
+  "decision_index": 2,
+  "hero": 2,
+  "raw_sha256": "9ffc26fe800d2a33099c9f77f41f4fcf3b25d6f80da8871c4e0a6ec2740d59ec"
+}

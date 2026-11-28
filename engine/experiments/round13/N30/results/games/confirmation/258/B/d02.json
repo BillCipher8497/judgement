@@ -1,0 +1,138 @@
+{
+  "method": "B",
+  "clock": "process_time",
+  "address_prefix": [
+    2570000000,
+    20062,
+    258,
+    99,
+    2
+  ],
+  "pilot_batches": 76,
+  "effective_M": 1216,
+  "pilot_cpu": 0.109375,
+  "main_cpu": 0.09375,
+  "sampler_cpu": 0.203125,
+  "pilot_wall": 0.10468079999554902,
+  "main_wall": 0.10157669999171048,
+  "sampler_wall": 0.20666810002876446,
+  "pilot_cap_hit": false,
+  "ess": 554.8278478321911,
+  "max_weight": 0.001810236825097717,
+  "unique_proposals": 1215,
+  "unique_output_worlds": 16,
+  "resampling_u": 0.6630279216366048,
+  "K": 16,
+  "info": {
+    "seat": 2,
+    "n_players": 4,
+    "dealer": 1,
+    "n_cards": 4,
+    "trump": -1,
+    "hand": 70369817919488,
+    "bids": [
+      [
+        2,
+        1
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "tricks_won": [
+      1,
+      0,
+      1,
+      0
+    ],
+    "current_trick": [
+      [
+        0,
+        17
+      ],
+      [
+        1,
+        18
+      ]
+    ],
+    "history": [
+      [
+        2,
+        38
+      ],
+      [
+        3,
+        9
+      ],
+      [
+        0,
+        10
+      ],
+      [
+        1,
+        35
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        3,
+        20
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        21
+      ],
+      [
+        0,
+        17
+      ],
+      [
+        1,
+        18
+      ]
+    ],
+    "trick_winners": [
+      2,
+      0
+    ],
+    "voids": [
+      4,
+      1,
+      0,
+      5
+    ],
+    "phase": 1,
+    "cards_left_counts": [
+      1,
+      1,
+      2,
+      2
+    ]
+  },
+  "legal": 70369817919488,
+  "chosen": 46,
+  "scores": {
+    "30": 88.0,
+    "46": 154.0
+  },
+  "search_cpu": 0.0,
+  "search_wall": 0.0006921000313013792,
+  "decision_index": 2,
+  "hero": 2,
+  "raw_sha256": "82a5f751907071bee63238bcd30c77569caca01d27bf97c483672c2c692bc193"
+}

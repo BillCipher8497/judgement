@@ -1,0 +1,138 @@
+{
+  "method": "C",
+  "clock": "process_time",
+  "address_prefix": [
+    2560000000,
+    20062,
+    184,
+    99,
+    2
+  ],
+  "pilot_batches": 18,
+  "effective_M": 288,
+  "pilot_cpu": 0.109375,
+  "main_cpu": 0.078125,
+  "sampler_cpu": 0.1875,
+  "pilot_wall": 0.09710359998280182,
+  "main_wall": 0.09225919999880716,
+  "sampler_wall": 0.18962479999754578,
+  "pilot_cap_hit": false,
+  "ess": 14.807669786626013,
+  "max_weight": 0.23925818288265216,
+  "unique_proposals": 288,
+  "unique_output_worlds": 13,
+  "resampling_u": 0.5382763090405154,
+  "K": 16,
+  "info": {
+    "seat": 0,
+    "n_players": 4,
+    "dealer": 1,
+    "n_cards": 4,
+    "trump": -1,
+    "hand": 71468255805440,
+    "bids": [
+      [
+        2,
+        4
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "tricks_won": [
+      0,
+      0,
+      2,
+      0
+    ],
+    "current_trick": [
+      [
+        2,
+        49
+      ],
+      [
+        3,
+        15
+      ]
+    ],
+    "history": [
+      [
+        2,
+        11
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        0,
+        7
+      ],
+      [
+        1,
+        9
+      ],
+      [
+        2,
+        12
+      ],
+      [
+        3,
+        24
+      ],
+      [
+        0,
+        25
+      ],
+      [
+        1,
+        10
+      ],
+      [
+        2,
+        49
+      ],
+      [
+        3,
+        15
+      ]
+    ],
+    "trick_winners": [
+      2,
+      2
+    ],
+    "voids": [
+      1,
+      0,
+      0,
+      9
+    ],
+    "phase": 1,
+    "cards_left_counts": [
+      2,
+      2,
+      1,
+      1
+    ]
+  },
+  "legal": 71468255805440,
+  "chosen": 46,
+  "scores": {
+    "40": 140.0,
+    "46": 160.0
+  },
+  "search_cpu": 0.0,
+  "search_wall": 0.0005937999812886119,
+  "decision_index": 2,
+  "hero": 0,
+  "raw_sha256": "f3791cbbecef253be8fbdaaab3bb0838173c0bd8f9b00e2ac00cf601deb1bc7c"
+}

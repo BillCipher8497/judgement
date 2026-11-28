@@ -1,0 +1,138 @@
+{
+  "method": "B",
+  "clock": "process_time",
+  "address_prefix": [
+    2570000000,
+    20062,
+    195,
+    99,
+    3
+  ],
+  "pilot_batches": 105,
+  "effective_M": 1680,
+  "pilot_cpu": 0.109375,
+  "main_cpu": 0.125,
+  "sampler_cpu": 0.234375,
+  "pilot_wall": 0.1020905000041239,
+  "main_wall": 0.13567990000592545,
+  "sampler_wall": 0.2380801000399515,
+  "pilot_cap_hit": false,
+  "ess": 129.62601905534243,
+  "max_weight": 0.008017307506322725,
+  "unique_proposals": 1675,
+  "unique_output_worlds": 16,
+  "resampling_u": 0.7845864828879907,
+  "K": 16,
+  "info": {
+    "seat": 3,
+    "n_players": 4,
+    "dealer": 1,
+    "n_cards": 4,
+    "trump": -1,
+    "hand": 9895604649984,
+    "bids": [
+      [
+        2,
+        0
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "tricks_won": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "current_trick": [
+      [
+        1,
+        44
+      ],
+      [
+        2,
+        42
+      ]
+    ],
+    "history": [
+      [
+        2,
+        0
+      ],
+      [
+        3,
+        12
+      ],
+      [
+        0,
+        6
+      ],
+      [
+        1,
+        39
+      ],
+      [
+        3,
+        14
+      ],
+      [
+        0,
+        7
+      ],
+      [
+        1,
+        21
+      ],
+      [
+        2,
+        11
+      ],
+      [
+        1,
+        44
+      ],
+      [
+        2,
+        42
+      ]
+    ],
+    "trick_winners": [
+      3,
+      1
+    ],
+    "voids": [
+      2,
+      1,
+      2,
+      0
+    ],
+    "phase": 1,
+    "cards_left_counts": [
+      2,
+      1,
+      1,
+      2
+    ]
+  },
+  "legal": 9895604649984,
+  "chosen": 40,
+  "scores": {
+    "40": 176.0,
+    "43": 176.0
+  },
+  "search_cpu": 0.0,
+  "search_wall": 0.0006200000061653554,
+  "decision_index": 3,
+  "hero": 3,
+  "raw_sha256": "7b519ad70f74ff7220ad74ff417a481833fa1692082e2ade30e11a5e80bfe107"
+}

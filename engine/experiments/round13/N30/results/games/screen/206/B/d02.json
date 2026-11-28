@@ -1,0 +1,138 @@
+{
+  "method": "B",
+  "clock": "process_time",
+  "address_prefix": [
+    2560000000,
+    20062,
+    206,
+    99,
+    2
+  ],
+  "pilot_batches": 131,
+  "effective_M": 2096,
+  "pilot_cpu": 0.109375,
+  "main_cpu": 0.125,
+  "sampler_cpu": 0.234375,
+  "pilot_wall": 0.10661740001523867,
+  "main_wall": 0.12834579998161644,
+  "sampler_wall": 0.2352021000115201,
+  "pilot_cap_hit": false,
+  "ess": 37.69521478651345,
+  "max_weight": 0.03394261875226751,
+  "unique_proposals": 2088,
+  "unique_output_worlds": 16,
+  "resampling_u": 0.5982903298106526,
+  "K": 16,
+  "info": {
+    "seat": 2,
+    "n_players": 4,
+    "dealer": 1,
+    "n_cards": 4,
+    "trump": -1,
+    "hand": 39582418599936,
+    "bids": [
+      [
+        2,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "tricks_won": [
+      1,
+      0,
+      1,
+      0
+    ],
+    "current_trick": [
+      [
+        0,
+        39
+      ],
+      [
+        1,
+        11
+      ]
+    ],
+    "history": [
+      [
+        2,
+        25
+      ],
+      [
+        3,
+        41
+      ],
+      [
+        0,
+        22
+      ],
+      [
+        1,
+        15
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        3,
+        30
+      ],
+      [
+        0,
+        8
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        0,
+        39
+      ],
+      [
+        1,
+        11
+      ]
+    ],
+    "trick_winners": [
+      2,
+      0
+    ],
+    "voids": [
+      0,
+      8,
+      0,
+      3
+    ],
+    "phase": 1,
+    "cards_left_counts": [
+      1,
+      1,
+      2,
+      2
+    ]
+  },
+  "legal": 39582418599936,
+  "chosen": 42,
+  "scores": {
+    "42": 154.0,
+    "45": 143.0
+  },
+  "search_cpu": 0.0,
+  "search_wall": 0.00034600001526996493,
+  "decision_index": 2,
+  "hero": 2,
+  "raw_sha256": "ec2622b9bb1d997c33be701fa4c3b9e2d002c3dcd8533a3c21af9141e69498b0"
+}

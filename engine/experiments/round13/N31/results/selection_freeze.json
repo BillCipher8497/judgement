@@ -1,0 +1,30 @@
+{
+ "utc": "2026-11-27T18:28:43.023931+00:00",
+ "selection_sha256": "e78022f40460e1a23eef528daf68fa48b184fabd930d92b51df6f3b23b75c691",
+ "meta": {
+  "n_eligible": 62034,
+  "n_excluded_ids": 447,
+  "splits": {
+   "train": {
+    "eligible_in_split": 41368,
+    "chosen": 8000,
+    "hands": 149
+   },
+   "validation": {
+    "eligible_in_split": 4857,
+    "chosen": 1000,
+    "hands": 18
+   },
+   "screen": {
+    "eligible_in_split": 6128,
+    "chosen": 1024,
+    "hands": 19
+   },
+   "confirmation": {
+    "eligible_in_split": 9681,
+    "chosen": 1024,
+    "hands": 28
+   }
+  }
+ }
+}

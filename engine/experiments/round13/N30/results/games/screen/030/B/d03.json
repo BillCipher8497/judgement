@@ -1,0 +1,138 @@
+{
+  "method": "B",
+  "clock": "process_time",
+  "address_prefix": [
+    2560000000,
+    20062,
+    30,
+    99,
+    3
+  ],
+  "pilot_batches": 96,
+  "effective_M": 1536,
+  "pilot_cpu": 0.109375,
+  "main_cpu": 0.0625,
+  "sampler_cpu": 0.171875,
+  "pilot_wall": 0.12039109994657338,
+  "main_wall": 0.11654210003325716,
+  "sampler_wall": 0.23715099995024502,
+  "pilot_cap_hit": false,
+  "ess": 178.12011042749643,
+  "max_weight": 0.00569648305097072,
+  "unique_proposals": 1535,
+  "unique_output_worlds": 16,
+  "resampling_u": 0.012405543946658715,
+  "K": 16,
+  "info": {
+    "seat": 2,
+    "n_players": 4,
+    "dealer": 1,
+    "n_cards": 4,
+    "trump": -1,
+    "hand": 17716740096,
+    "bids": [
+      [
+        2,
+        0
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "tricks_won": [
+      1,
+      1,
+      0,
+      0
+    ],
+    "current_trick": [
+      [
+        0,
+        45
+      ],
+      [
+        1,
+        44
+      ]
+    ],
+    "history": [
+      [
+        2,
+        13
+      ],
+      [
+        3,
+        43
+      ],
+      [
+        0,
+        14
+      ],
+      [
+        1,
+        24
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        18
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        0,
+        12
+      ],
+      [
+        0,
+        45
+      ],
+      [
+        1,
+        44
+      ]
+    ],
+    "trick_winners": [
+      1,
+      0
+    ],
+    "voids": [
+      0,
+      0,
+      1,
+      2
+    ],
+    "phase": 1,
+    "cards_left_counts": [
+      1,
+      1,
+      2,
+      2
+    ]
+  },
+  "legal": 17716740096,
+  "chosen": 34,
+  "scores": {
+    "29": 120.0,
+    "34": 150.0
+  },
+  "search_cpu": 0.0,
+  "search_wall": 0.0004811999970115721,
+  "decision_index": 3,
+  "hero": 2,
+  "raw_sha256": "5903e5f929a7a1bc1e7b473acf66a46a31d3e17ad55ea6c03b7c9158bec35e63"
+}

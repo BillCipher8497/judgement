@@ -1,0 +1,138 @@
+{
+  "method": "B",
+  "clock": "process_time",
+  "address_prefix": [
+    2560000000,
+    20062,
+    18,
+    99,
+    3
+  ],
+  "pilot_batches": 69,
+  "effective_M": 1104,
+  "pilot_cpu": 0.109375,
+  "main_cpu": 0.09375,
+  "sampler_cpu": 0.203125,
+  "pilot_wall": 0.10187150002457201,
+  "main_wall": 0.14835899998433888,
+  "sampler_wall": 0.25060000002849847,
+  "pilot_cap_hit": false,
+  "ess": 376.39945166616104,
+  "max_weight": 0.00267596818099611,
+  "unique_proposals": 1104,
+  "unique_output_worlds": 16,
+  "resampling_u": 0.43802821175366546,
+  "K": 16,
+  "info": {
+    "seat": 2,
+    "n_players": 4,
+    "dealer": 1,
+    "n_cards": 4,
+    "trump": -1,
+    "hand": 1125900980584448,
+    "bids": [
+      [
+        2,
+        0
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "tricks_won": [
+      1,
+      0,
+      0,
+      1
+    ],
+    "current_trick": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        7
+      ]
+    ],
+    "history": [
+      [
+        2,
+        27
+      ],
+      [
+        3,
+        38
+      ],
+      [
+        0,
+        21
+      ],
+      [
+        1,
+        32
+      ],
+      [
+        3,
+        14
+      ],
+      [
+        0,
+        19
+      ],
+      [
+        1,
+        16
+      ],
+      [
+        2,
+        48
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        7
+      ]
+    ],
+    "trick_winners": [
+      3,
+      0
+    ],
+    "voids": [
+      4,
+      0,
+      2,
+      0
+    ],
+    "phase": 1,
+    "cards_left_counts": [
+      1,
+      1,
+      2,
+      2
+    ]
+  },
+  "legal": 1125900980584448,
+  "chosen": 50,
+  "scores": {
+    "30": 140.0,
+    "50": 150.0
+  },
+  "search_cpu": 0.0,
+  "search_wall": 0.0006474999827332795,
+  "decision_index": 3,
+  "hero": 2,
+  "raw_sha256": "8a8614ca457aeb2ca8c2d6dd1f2d5d45681d3586ad456da93c74bea264dd280b"
+}

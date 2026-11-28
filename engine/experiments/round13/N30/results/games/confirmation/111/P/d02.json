@@ -1,0 +1,146 @@
+{
+  "method": "P",
+  "clock": "process_time",
+  "address_prefix": [
+    2570000000,
+    20062,
+    111,
+    99,
+    2
+  ],
+  "pilot_batches": 25,
+  "effective_M": 400,
+  "pilot_cpu": 0.109375,
+  "main_cpu": 0.109375,
+  "sampler_cpu": 0.21875,
+  "pilot_wall": 0.11076359997969121,
+  "main_wall": 0.11201479996088892,
+  "sampler_wall": 0.22297259996412322,
+  "pilot_cap_hit": false,
+  "ess": 399.99999999999994,
+  "max_weight": 0.0025,
+  "unique_proposals": 386,
+  "unique_output_worlds": 16,
+  "resampling_u": 0.8441344780343009,
+  "K": 16,
+  "info": {
+    "seat": 3,
+    "n_players": 4,
+    "dealer": 1,
+    "n_cards": 4,
+    "trump": -1,
+    "hand": 2147485696,
+    "bids": [
+      [
+        2,
+        0
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "tricks_won": [
+      2,
+      0,
+      0,
+      0
+    ],
+    "current_trick": [
+      [
+        0,
+        42
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        2,
+        10
+      ]
+    ],
+    "history": [
+      [
+        2,
+        27
+      ],
+      [
+        3,
+        26
+      ],
+      [
+        0,
+        36
+      ],
+      [
+        1,
+        30
+      ],
+      [
+        0,
+        22
+      ],
+      [
+        1,
+        12
+      ],
+      [
+        2,
+        20
+      ],
+      [
+        3,
+        18
+      ],
+      [
+        0,
+        42
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        2,
+        10
+      ]
+    ],
+    "trick_winners": [
+      0,
+      0
+    ],
+    "voids": [
+      0,
+      10,
+      8,
+      0
+    ],
+    "phase": 1,
+    "cards_left_counts": [
+      1,
+      1,
+      1,
+      2
+    ]
+  },
+  "legal": 2147485696,
+  "chosen": 31,
+  "scores": {
+    "11": 0.0,
+    "31": 44.0
+  },
+  "search_cpu": 0.0,
+  "search_wall": 0.0005716999876312912,
+  "decision_index": 2,
+  "hero": 3,
+  "raw_sha256": "c4f293994d3e4fcbfa86512c71294e9a1b763f733167da6ce6ffec3b42b4f47c"
+}

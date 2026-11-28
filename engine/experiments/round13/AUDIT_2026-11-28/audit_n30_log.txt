@@ -1,0 +1,69 @@
+  screen block 0 read
+  screen block 25 read
+  screen block 50 read
+  screen block 75 read
+  screen block 100 read
+  screen block 125 read
+  screen block 150 read
+  screen block 175 read
+  screen block 200 read
+  screen block 225 read
+  screen block 250 read
+  screen block 275 read
+screen done; problems so far 0
+  confirmation block 0 read
+  confirmation block 25 read
+  confirmation block 50 read
+  confirmation block 75 read
+  confirmation block 100 read
+  confirmation block 125 read
+  confirmation block 150 read
+  confirmation block 175 read
+  confirmation block 200 read
+  confirmation block 225 read
+  confirmation block 250 read
+  confirmation block 275 read
+confirmation done; problems so far 0
+surplus: {'n': 13690, 'mean': 0.0002773466033601169, 'max': 0.015625, 'frac_nonzero': 0.01775018261504748}
+{
+ "C-B": {
+  "screen": [
+   -0.2966666666666667,
+   -0.8512573342605763,
+   0.25792400092724294
+  ],
+  "confirmation": [
+   -0.56,
+   -1.119404425240432,
+   -0.0005955747595680627
+  ],
+  "reading": "no replicated difference"
+ },
+ "P-B": {
+  "screen": [
+   0.5066666666666667,
+   0.005268117787218363,
+   1.008065215546115
+  ],
+  "confirmation": [
+   -0.02666666666666667,
+   -0.5347031777794712,
+   0.4813698444461379
+  ],
+  "reading": "no replicated difference"
+ },
+ "P-C": {
+  "screen": [
+   0.8033333333333333,
+   0.2872729078654419,
+   1.3193937588012248
+  ],
+  "confirmation": [
+   0.5333333333333333,
+   0.0002070520606345383,
+   1.0664596146060321
+  ],
+  "reading": "better"
+ }
+}
+TOTAL PROBLEMS: 0

@@ -1,0 +1,138 @@
+{
+  "method": "C",
+  "clock": "process_time",
+  "address_prefix": [
+    2570000000,
+    20062,
+    245,
+    99,
+    2
+  ],
+  "pilot_batches": 21,
+  "effective_M": 336,
+  "pilot_cpu": 0.109375,
+  "main_cpu": 0.109375,
+  "sampler_cpu": 0.21875,
+  "pilot_wall": 0.10726049996446818,
+  "main_wall": 0.11607390001881868,
+  "sampler_wall": 0.22361159999854863,
+  "pilot_cap_hit": false,
+  "ess": 54.34111546258945,
+  "max_weight": 0.056844667002726466,
+  "unique_proposals": 335,
+  "unique_output_worlds": 16,
+  "resampling_u": 0.3174379287393143,
+  "K": 16,
+  "info": {
+    "seat": 1,
+    "n_players": 4,
+    "dealer": 1,
+    "n_cards": 4,
+    "trump": -1,
+    "hand": 2253998836940800,
+    "bids": [
+      [
+        2,
+        0
+      ],
+      [
+        3,
+        3
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "tricks_won": [
+      0,
+      0,
+      0,
+      2
+    ],
+    "current_trick": [
+      [
+        3,
+        46
+      ],
+      [
+        0,
+        43
+      ]
+    ],
+    "history": [
+      [
+        2,
+        26
+      ],
+      [
+        3,
+        38
+      ],
+      [
+        0,
+        12
+      ],
+      [
+        1,
+        30
+      ],
+      [
+        3,
+        9
+      ],
+      [
+        0,
+        47
+      ],
+      [
+        1,
+        22
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        46
+      ],
+      [
+        0,
+        43
+      ]
+    ],
+    "trick_winners": [
+      3,
+      3
+    ],
+    "voids": [
+      5,
+      1,
+      0,
+      0
+    ],
+    "phase": 1,
+    "cards_left_counts": [
+      1,
+      2,
+      2,
+      1
+    ]
+  },
+  "legal": 2253998836940800,
+  "chosen": 41,
+  "scores": {
+    "41": 160.0,
+    "51": 0.0
+  },
+  "search_cpu": 0.0,
+  "search_wall": 0.0007009999826550484,
+  "decision_index": 2,
+  "hero": 1,
+  "raw_sha256": "f641b1c3d3b1980a589d7d9900cf5375bb5821332bd764f1de160bf3f92fad3e"
+}

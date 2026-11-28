@@ -1,0 +1,26 @@
+{
+ "n_eligible": 62034,
+ "n_excluded_ids": 447,
+ "splits": {
+  "train": {
+   "eligible_in_split": 41368,
+   "chosen": 8000,
+   "hands": 149
+  },
+  "validation": {
+   "eligible_in_split": 4857,
+   "chosen": 1000,
+   "hands": 18
+  },
+  "screen": {
+   "eligible_in_split": 6128,
+   "chosen": 1024,
+   "hands": 19
+  },
+  "confirmation": {
+   "eligible_in_split": 9681,
+   "chosen": 1024,
+   "hands": 28
+  }
+ }
+}

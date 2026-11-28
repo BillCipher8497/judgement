@@ -1,0 +1,146 @@
+{
+  "method": "C",
+  "clock": "process_time",
+  "address_prefix": [
+    2560000000,
+    20062,
+    258,
+    99,
+    2
+  ],
+  "pilot_batches": 23,
+  "effective_M": 368,
+  "pilot_cpu": 0.109375,
+  "main_cpu": 0.0625,
+  "sampler_cpu": 0.171875,
+  "pilot_wall": 0.10586609999882057,
+  "main_wall": 0.11048229999141768,
+  "sampler_wall": 0.21652529999846593,
+  "pilot_cap_hit": false,
+  "ess": 19.747160958604027,
+  "max_weight": 0.1276328512821709,
+  "unique_proposals": 357,
+  "unique_output_worlds": 14,
+  "resampling_u": 0.1051435017032123,
+  "K": 16,
+  "info": {
+    "seat": 2,
+    "n_players": 4,
+    "dealer": 1,
+    "n_cards": 4,
+    "trump": -1,
+    "hand": 1280,
+    "bids": [
+      [
+        2,
+        0
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "tricks_won": [
+      0,
+      0,
+      0,
+      2
+    ],
+    "current_trick": [
+      [
+        3,
+        28
+      ],
+      [
+        0,
+        22
+      ],
+      [
+        1,
+        45
+      ]
+    ],
+    "history": [
+      [
+        2,
+        26
+      ],
+      [
+        3,
+        38
+      ],
+      [
+        0,
+        24
+      ],
+      [
+        1,
+        29
+      ],
+      [
+        3,
+        33
+      ],
+      [
+        0,
+        9
+      ],
+      [
+        1,
+        17
+      ],
+      [
+        2,
+        30
+      ],
+      [
+        3,
+        28
+      ],
+      [
+        0,
+        22
+      ],
+      [
+        1,
+        45
+      ]
+    ],
+    "trick_winners": [
+      3,
+      3
+    ],
+    "voids": [
+      4,
+      4,
+      0,
+      0
+    ],
+    "phase": 1,
+    "cards_left_counts": [
+      1,
+      1,
+      2,
+      1
+    ]
+  },
+  "legal": 1280,
+  "chosen": 8,
+  "scores": {
+    "8": 160.0,
+    "10": 160.0
+  },
+  "search_cpu": 0.0,
+  "search_wall": 0.00038569996831938624,
+  "decision_index": 2,
+  "hero": 2,
+  "raw_sha256": "edc74393375d7a93079b50d6b365bddd4ac1113a0a6d70266c356c215472a775"
+}

@@ -1,0 +1,138 @@
+{
+  "method": "C",
+  "clock": "process_time",
+  "address_prefix": [
+    2570000000,
+    20062,
+    258,
+    99,
+    2
+  ],
+  "pilot_batches": 18,
+  "effective_M": 288,
+  "pilot_cpu": 0.109375,
+  "main_cpu": 0.09375,
+  "sampler_cpu": 0.203125,
+  "pilot_wall": 0.10479999997187406,
+  "main_wall": 0.12035990000003949,
+  "sampler_wall": 0.22550319996662438,
+  "pilot_cap_hit": false,
+  "ess": 26.713168162353092,
+  "max_weight": 0.1566954407589956,
+  "unique_proposals": 287,
+  "unique_output_worlds": 15,
+  "resampling_u": 0.6630279216366048,
+  "K": 16,
+  "info": {
+    "seat": 2,
+    "n_players": 4,
+    "dealer": 1,
+    "n_cards": 4,
+    "trump": -1,
+    "hand": 70369817919488,
+    "bids": [
+      [
+        2,
+        1
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "tricks_won": [
+      1,
+      0,
+      1,
+      0
+    ],
+    "current_trick": [
+      [
+        0,
+        17
+      ],
+      [
+        1,
+        18
+      ]
+    ],
+    "history": [
+      [
+        2,
+        38
+      ],
+      [
+        3,
+        9
+      ],
+      [
+        0,
+        10
+      ],
+      [
+        1,
+        35
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        3,
+        20
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        21
+      ],
+      [
+        0,
+        17
+      ],
+      [
+        1,
+        18
+      ]
+    ],
+    "trick_winners": [
+      2,
+      0
+    ],
+    "voids": [
+      4,
+      1,
+      0,
+      5
+    ],
+    "phase": 1,
+    "cards_left_counts": [
+      1,
+      1,
+      2,
+      2
+    ]
+  },
+  "legal": 70369817919488,
+  "chosen": 46,
+  "scores": {
+    "30": 121.0,
+    "46": 176.0
+  },
+  "search_cpu": 0.0,
+  "search_wall": 0.0007037000032141805,
+  "decision_index": 2,
+  "hero": 2,
+  "raw_sha256": "e2327d65b0eb948c9e6d5c080df8b279d4219c32d9bd7c46a962c433f496b56c"
+}

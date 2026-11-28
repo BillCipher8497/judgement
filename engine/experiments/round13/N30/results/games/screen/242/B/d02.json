@@ -1,0 +1,146 @@
+{
+  "method": "B",
+  "clock": "process_time",
+  "address_prefix": [
+    2560000000,
+    20062,
+    242,
+    99,
+    2
+  ],
+  "pilot_batches": 93,
+  "effective_M": 1488,
+  "pilot_cpu": 0.109375,
+  "main_cpu": 0.09375,
+  "sampler_cpu": 0.203125,
+  "pilot_wall": 0.10929049999685958,
+  "main_wall": 0.11855869996361434,
+  "sampler_wall": 0.22815679997438565,
+  "pilot_cap_hit": false,
+  "ess": 858.6979034755329,
+  "max_weight": 0.0011677461249376437,
+  "unique_proposals": 1453,
+  "unique_output_worlds": 16,
+  "resampling_u": 0.0030826414870729346,
+  "K": 16,
+  "info": {
+    "seat": 2,
+    "n_players": 4,
+    "dealer": 1,
+    "n_cards": 4,
+    "trump": -1,
+    "hand": 2080,
+    "bids": [
+      [
+        2,
+        0
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "tricks_won": [
+      0,
+      0,
+      0,
+      2
+    ],
+    "current_trick": [
+      [
+        3,
+        6
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        36
+      ]
+    ],
+    "history": [
+      [
+        2,
+        40
+      ],
+      [
+        3,
+        50
+      ],
+      [
+        0,
+        48
+      ],
+      [
+        1,
+        31
+      ],
+      [
+        3,
+        51
+      ],
+      [
+        0,
+        25
+      ],
+      [
+        1,
+        10
+      ],
+      [
+        2,
+        47
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        36
+      ]
+    ],
+    "trick_winners": [
+      3,
+      3
+    ],
+    "voids": [
+      8,
+      9,
+      0,
+      0
+    ],
+    "phase": 1,
+    "cards_left_counts": [
+      1,
+      1,
+      2,
+      1
+    ]
+  },
+  "legal": 2080,
+  "chosen": 5,
+  "scores": {
+    "5": 150.0,
+    "11": 0.0
+  },
+  "search_cpu": 0.0,
+  "search_wall": 0.0005533000221475959,
+  "decision_index": 2,
+  "hero": 2,
+  "raw_sha256": "adf29f07bbbcfcc907a6e8c71fd55fed228006567768d25d896a261144e1ddce"
+}

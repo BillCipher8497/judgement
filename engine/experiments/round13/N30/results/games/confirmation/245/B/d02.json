@@ -1,0 +1,138 @@
+{
+  "method": "B",
+  "clock": "process_time",
+  "address_prefix": [
+    2570000000,
+    20062,
+    245,
+    99,
+    2
+  ],
+  "pilot_batches": 133,
+  "effective_M": 2128,
+  "pilot_cpu": 0.109375,
+  "main_cpu": 0.203125,
+  "sampler_cpu": 0.3125,
+  "pilot_wall": 0.11590309999883175,
+  "main_wall": 0.25747740000952035,
+  "sampler_wall": 0.37388800003100187,
+  "pilot_cap_hit": false,
+  "ess": 946.5120466265382,
+  "max_weight": 0.0010607196245371157,
+  "unique_proposals": 2126,
+  "unique_output_worlds": 16,
+  "resampling_u": 0.3174379287393143,
+  "K": 16,
+  "info": {
+    "seat": 1,
+    "n_players": 4,
+    "dealer": 1,
+    "n_cards": 4,
+    "trump": -1,
+    "hand": 2253998836940800,
+    "bids": [
+      [
+        2,
+        0
+      ],
+      [
+        3,
+        3
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "tricks_won": [
+      0,
+      0,
+      0,
+      2
+    ],
+    "current_trick": [
+      [
+        3,
+        46
+      ],
+      [
+        0,
+        43
+      ]
+    ],
+    "history": [
+      [
+        2,
+        26
+      ],
+      [
+        3,
+        38
+      ],
+      [
+        0,
+        12
+      ],
+      [
+        1,
+        30
+      ],
+      [
+        3,
+        9
+      ],
+      [
+        0,
+        47
+      ],
+      [
+        1,
+        22
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        46
+      ],
+      [
+        0,
+        43
+      ]
+    ],
+    "trick_winners": [
+      3,
+      3
+    ],
+    "voids": [
+      5,
+      1,
+      0,
+      0
+    ],
+    "phase": 1,
+    "cards_left_counts": [
+      1,
+      2,
+      2,
+      1
+    ]
+  },
+  "legal": 2253998836940800,
+  "chosen": 41,
+  "scores": {
+    "41": 130.0,
+    "51": 0.0
+  },
+  "search_cpu": 0.0,
+  "search_wall": 0.002341299958061427,
+  "decision_index": 2,
+  "hero": 1,
+  "raw_sha256": "969ce2c5e7f14564e905f9ee93dbe9669f61faaadda298f322d982f7391924bc"
+}

@@ -1,0 +1,138 @@
+{
+  "method": "B",
+  "clock": "process_time",
+  "address_prefix": [
+    2560000000,
+    20062,
+    246,
+    99,
+    3
+  ],
+  "pilot_batches": 81,
+  "effective_M": 1296,
+  "pilot_cpu": 0.109375,
+  "main_cpu": 0.109375,
+  "sampler_cpu": 0.21875,
+  "pilot_wall": 0.11988640000345185,
+  "main_wall": 0.10944119998021051,
+  "sampler_wall": 0.22970999998506159,
+  "pilot_cap_hit": false,
+  "ess": 964.5580897140345,
+  "max_weight": 0.0010381188934327796,
+  "unique_proposals": 1292,
+  "unique_output_worlds": 16,
+  "resampling_u": 0.6814578815851787,
+  "K": 16,
+  "info": {
+    "seat": 2,
+    "n_players": 4,
+    "dealer": 1,
+    "n_cards": 4,
+    "trump": -1,
+    "hand": 563018672898048,
+    "bids": [
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "tricks_won": [
+      1,
+      0,
+      1,
+      0
+    ],
+    "current_trick": [
+      [
+        0,
+        16
+      ],
+      [
+        1,
+        17
+      ]
+    ],
+    "history": [
+      [
+        2,
+        11
+      ],
+      [
+        3,
+        9
+      ],
+      [
+        0,
+        38
+      ],
+      [
+        1,
+        33
+      ],
+      [
+        2,
+        27
+      ],
+      [
+        3,
+        12
+      ],
+      [
+        0,
+        29
+      ],
+      [
+        1,
+        28
+      ],
+      [
+        0,
+        16
+      ],
+      [
+        1,
+        17
+      ]
+    ],
+    "trick_winners": [
+      2,
+      0
+    ],
+    "voids": [
+      1,
+      1,
+      0,
+      4
+    ],
+    "phase": 1,
+    "cards_left_counts": [
+      1,
+      1,
+      2,
+      2
+    ]
+  },
+  "legal": 563018672898048,
+  "chosen": 36,
+  "scores": {
+    "36": 0.0,
+    "49": 0.0
+  },
+  "search_cpu": 0.0,
+  "search_wall": 0.0006756999646313488,
+  "decision_index": 3,
+  "hero": 2,
+  "raw_sha256": "cc874fdfd67cf4125cbf26b4bb9ec9fc9af629153cef25b57fde466300064199"
+}

@@ -1,0 +1,138 @@
+{
+  "method": "C",
+  "clock": "process_time",
+  "address_prefix": [
+    2560000000,
+    20062,
+    233,
+    99,
+    3
+  ],
+  "pilot_batches": 21,
+  "effective_M": 336,
+  "pilot_cpu": 0.109375,
+  "main_cpu": 0.09375,
+  "sampler_cpu": 0.203125,
+  "pilot_wall": 0.10012250003637746,
+  "main_wall": 0.10151329997461289,
+  "sampler_wall": 0.20181629998842254,
+  "pilot_cap_hit": false,
+  "ess": 65.60425370551879,
+  "max_weight": 0.057484032919249105,
+  "unique_proposals": 335,
+  "unique_output_worlds": 16,
+  "resampling_u": 0.33109288876900844,
+  "K": 16,
+  "info": {
+    "seat": 1,
+    "n_players": 4,
+    "dealer": 1,
+    "n_cards": 4,
+    "trump": -1,
+    "hand": 158329674399744,
+    "bids": [
+      [
+        2,
+        0
+      ],
+      [
+        3,
+        3
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "tricks_won": [
+      0,
+      0,
+      0,
+      2
+    ],
+    "current_trick": [
+      [
+        3,
+        35
+      ],
+      [
+        0,
+        3
+      ]
+    ],
+    "history": [
+      [
+        2,
+        13
+      ],
+      [
+        3,
+        25
+      ],
+      [
+        0,
+        16
+      ],
+      [
+        1,
+        22
+      ],
+      [
+        3,
+        21
+      ],
+      [
+        0,
+        31
+      ],
+      [
+        1,
+        42
+      ],
+      [
+        2,
+        20
+      ],
+      [
+        3,
+        35
+      ],
+      [
+        0,
+        3
+      ]
+    ],
+    "trick_winners": [
+      3,
+      3
+    ],
+    "voids": [
+      6,
+      2,
+      0,
+      0
+    ],
+    "phase": 1,
+    "cards_left_counts": [
+      1,
+      2,
+      2,
+      1
+    ]
+  },
+  "legal": 158329674399744,
+  "chosen": 44,
+  "scores": {
+    "44": 150.0,
+    "47": 150.0
+  },
+  "search_cpu": 0.0,
+  "search_wall": 0.0005372999585233629,
+  "decision_index": 3,
+  "hero": 1,
+  "raw_sha256": "97b3baf0034527098fc3a89603fc7af0bc6c5b9bafc1e448a9c03823083ad8db"
+}

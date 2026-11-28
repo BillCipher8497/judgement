@@ -1,0 +1,138 @@
+{
+  "method": "B",
+  "clock": "process_time",
+  "address_prefix": [
+    2560000000,
+    20062,
+    262,
+    99,
+    2
+  ],
+  "pilot_batches": 61,
+  "effective_M": 976,
+  "pilot_cpu": 0.109375,
+  "main_cpu": 0.078125,
+  "sampler_cpu": 0.1875,
+  "pilot_wall": 0.09583299997029826,
+  "main_wall": 0.0836859000264667,
+  "sampler_wall": 0.17987120000179857,
+  "pilot_cap_hit": false,
+  "ess": 430.56838251447,
+  "max_weight": 0.0023321750144270474,
+  "unique_proposals": 976,
+  "unique_output_worlds": 16,
+  "resampling_u": 0.2504275842611636,
+  "K": 16,
+  "info": {
+    "seat": 2,
+    "n_players": 4,
+    "dealer": 1,
+    "n_cards": 4,
+    "trump": -1,
+    "hand": 299067162755072,
+    "bids": [
+      [
+        2,
+        0
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "tricks_won": [
+      2,
+      0,
+      0,
+      0
+    ],
+    "current_trick": [
+      [
+        0,
+        47
+      ],
+      [
+        1,
+        46
+      ]
+    ],
+    "history": [
+      [
+        2,
+        30
+      ],
+      [
+        3,
+        31
+      ],
+      [
+        0,
+        32
+      ],
+      [
+        1,
+        12
+      ],
+      [
+        0,
+        11
+      ],
+      [
+        1,
+        5
+      ],
+      [
+        2,
+        21
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        0,
+        47
+      ],
+      [
+        1,
+        46
+      ]
+    ],
+    "trick_winners": [
+      0,
+      0
+    ],
+    "voids": [
+      0,
+      4,
+      1,
+      0
+    ],
+    "phase": 1,
+    "cards_left_counts": [
+      1,
+      1,
+      2,
+      2
+    ]
+  },
+  "legal": 299067162755072,
+  "chosen": 44,
+  "scores": {
+    "44": 150.0,
+    "48": 10.0
+  },
+  "search_cpu": 0.0,
+  "search_wall": 0.0013577999779954553,
+  "decision_index": 2,
+  "hero": 2,
+  "raw_sha256": "33e16ef0eb945acd39b097a476d754f5828c29f221e6881c7f08f3c68a23f39c"
+}

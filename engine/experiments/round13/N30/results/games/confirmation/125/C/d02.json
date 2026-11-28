@@ -1,0 +1,138 @@
+{
+  "method": "C",
+  "clock": "process_time",
+  "address_prefix": [
+    2570000000,
+    20062,
+    125,
+    99,
+    2
+  ],
+  "pilot_batches": 23,
+  "effective_M": 368,
+  "pilot_cpu": 0.109375,
+  "main_cpu": 0.109375,
+  "sampler_cpu": 0.21875,
+  "pilot_wall": 0.10871990001760423,
+  "main_wall": 0.10940269997809082,
+  "sampler_wall": 0.21831879997625947,
+  "pilot_cap_hit": false,
+  "ess": 101.19066533516661,
+  "max_weight": 0.05612936249942089,
+  "unique_proposals": 368,
+  "unique_output_worlds": 16,
+  "resampling_u": 0.22859903601236364,
+  "K": 16,
+  "info": {
+    "seat": 1,
+    "n_players": 4,
+    "dealer": 1,
+    "n_cards": 4,
+    "trump": -1,
+    "hand": 2251799813685252,
+    "bids": [
+      [
+        2,
+        1
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "tricks_won": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "current_trick": [
+      [
+        3,
+        15
+      ],
+      [
+        0,
+        10
+      ]
+    ],
+    "history": [
+      [
+        2,
+        25
+      ],
+      [
+        3,
+        19
+      ],
+      [
+        0,
+        20
+      ],
+      [
+        1,
+        22
+      ],
+      [
+        2,
+        26
+      ],
+      [
+        3,
+        30
+      ],
+      [
+        0,
+        27
+      ],
+      [
+        1,
+        18
+      ],
+      [
+        3,
+        15
+      ],
+      [
+        0,
+        10
+      ]
+    ],
+    "trick_winners": [
+      2,
+      3
+    ],
+    "voids": [
+      2,
+      4,
+      0,
+      0
+    ],
+    "phase": 1,
+    "cards_left_counts": [
+      1,
+      2,
+      2,
+      1
+    ]
+  },
+  "legal": 2251799813685252,
+  "chosen": 2,
+  "scores": {
+    "2": 55.0,
+    "51": 0.0
+  },
+  "search_cpu": 0.0,
+  "search_wall": 0.0006198000046424568,
+  "decision_index": 2,
+  "hero": 1,
+  "raw_sha256": "799c5fb44951b8acd5d540efcde03605d805dd7f77780a8ba30158920686770e"
+}

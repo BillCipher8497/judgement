@@ -1,0 +1,138 @@
+{
+  "method": "C",
+  "clock": "process_time",
+  "address_prefix": [
+    2570000000,
+    20062,
+    150,
+    99,
+    2
+  ],
+  "pilot_batches": 37,
+  "effective_M": 592,
+  "pilot_cpu": 0.109375,
+  "main_cpu": 0.265625,
+  "sampler_cpu": 0.375,
+  "pilot_wall": 0.25057470001047477,
+  "main_wall": 0.29999629996018484,
+  "sampler_wall": 0.5508467999752611,
+  "pilot_cap_hit": false,
+  "ess": 39.89968569614434,
+  "max_weight": 0.10736892753052397,
+  "unique_proposals": 584,
+  "unique_output_worlds": 15,
+  "resampling_u": 0.15151435746768638,
+  "K": 16,
+  "info": {
+    "seat": 2,
+    "n_players": 4,
+    "dealer": 1,
+    "n_cards": 4,
+    "trump": -1,
+    "hand": 4398046543872,
+    "bids": [
+      [
+        2,
+        0
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "tricks_won": [
+      1,
+      1,
+      0,
+      0
+    ],
+    "current_trick": [
+      [
+        0,
+        11
+      ],
+      [
+        1,
+        41
+      ]
+    ],
+    "history": [
+      [
+        2,
+        14
+      ],
+      [
+        3,
+        38
+      ],
+      [
+        0,
+        28
+      ],
+      [
+        1,
+        22
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        2,
+        31
+      ],
+      [
+        3,
+        35
+      ],
+      [
+        0,
+        10
+      ],
+      [
+        0,
+        11
+      ],
+      [
+        1,
+        41
+      ]
+    ],
+    "trick_winners": [
+      1,
+      0
+    ],
+    "voids": [
+      2,
+      1,
+      1,
+      3
+    ],
+    "phase": 1,
+    "cards_left_counts": [
+      1,
+      1,
+      2,
+      2
+    ]
+  },
+  "legal": 4398046543872,
+  "chosen": 15,
+  "scores": {
+    "15": 160.0,
+    "42": 160.0
+  },
+  "search_cpu": 0.0,
+  "search_wall": 0.0006175000453367829,
+  "decision_index": 2,
+  "hero": 2,
+  "raw_sha256": "512ddb8cd81b33ef482bcd1b00a6d3d4c1cbb46cd7c5ac421da1fce072ef046a"
+}

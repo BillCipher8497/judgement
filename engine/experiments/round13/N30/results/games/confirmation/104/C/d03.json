@@ -1,0 +1,138 @@
+{
+  "method": "C",
+  "clock": "process_time",
+  "address_prefix": [
+    2570000000,
+    20062,
+    104,
+    99,
+    3
+  ],
+  "pilot_batches": 23,
+  "effective_M": 368,
+  "pilot_cpu": 0.109375,
+  "main_cpu": 0.09375,
+  "sampler_cpu": 0.203125,
+  "pilot_wall": 0.10849820001749322,
+  "main_wall": 0.12021709996042773,
+  "sampler_wall": 0.22884540003724396,
+  "pilot_cap_hit": false,
+  "ess": 115.24651284333804,
+  "max_weight": 0.026580693551046405,
+  "unique_proposals": 368,
+  "unique_output_worlds": 16,
+  "resampling_u": 0.002361267906386022,
+  "K": 16,
+  "info": {
+    "seat": 0,
+    "n_players": 4,
+    "dealer": 1,
+    "n_cards": 4,
+    "trump": -1,
+    "hand": 550292684800,
+    "bids": [
+      [
+        2,
+        4
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "tricks_won": [
+      0,
+      0,
+      2,
+      0
+    ],
+    "current_trick": [
+      [
+        2,
+        24
+      ],
+      [
+        3,
+        43
+      ]
+    ],
+    "history": [
+      [
+        2,
+        12
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        0,
+        5
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        10
+      ],
+      [
+        3,
+        38
+      ],
+      [
+        0,
+        51
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        2,
+        24
+      ],
+      [
+        3,
+        43
+      ]
+    ],
+    "trick_winners": [
+      2,
+      2
+    ],
+    "voids": [
+      1,
+      0,
+      0,
+      3
+    ],
+    "phase": 1,
+    "cards_left_counts": [
+      2,
+      2,
+      1,
+      1
+    ]
+  },
+  "legal": 550292684800,
+  "chosen": 29,
+  "scores": {
+    "29": 160.0,
+    "39": 160.0
+  },
+  "search_cpu": 0.0,
+  "search_wall": 0.0005325000383891165,
+  "decision_index": 3,
+  "hero": 0,
+  "raw_sha256": "fdf93c91f75e722a7cf5bcc2987238d331c1519c190e8c0e7061f3fdd2b7255a"
+}

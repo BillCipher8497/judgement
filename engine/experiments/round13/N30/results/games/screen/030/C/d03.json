@@ -1,0 +1,138 @@
+{
+  "method": "C",
+  "clock": "process_time",
+  "address_prefix": [
+    2560000000,
+    20062,
+    30,
+    99,
+    3
+  ],
+  "pilot_batches": 21,
+  "effective_M": 336,
+  "pilot_cpu": 0.109375,
+  "main_cpu": 0.09375,
+  "sampler_cpu": 0.203125,
+  "pilot_wall": 0.10093399998731911,
+  "main_wall": 0.10051830002339557,
+  "sampler_wall": 0.2016291000181809,
+  "pilot_cap_hit": false,
+  "ess": 19.62444364666385,
+  "max_weight": 0.1830357512376507,
+  "unique_proposals": 336,
+  "unique_output_worlds": 14,
+  "resampling_u": 0.012405543946658715,
+  "K": 16,
+  "info": {
+    "seat": 2,
+    "n_players": 4,
+    "dealer": 1,
+    "n_cards": 4,
+    "trump": -1,
+    "hand": 17716740096,
+    "bids": [
+      [
+        2,
+        0
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "tricks_won": [
+      1,
+      1,
+      0,
+      0
+    ],
+    "current_trick": [
+      [
+        0,
+        45
+      ],
+      [
+        1,
+        44
+      ]
+    ],
+    "history": [
+      [
+        2,
+        13
+      ],
+      [
+        3,
+        43
+      ],
+      [
+        0,
+        14
+      ],
+      [
+        1,
+        24
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        18
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        0,
+        12
+      ],
+      [
+        0,
+        45
+      ],
+      [
+        1,
+        44
+      ]
+    ],
+    "trick_winners": [
+      1,
+      0
+    ],
+    "voids": [
+      0,
+      0,
+      1,
+      2
+    ],
+    "phase": 1,
+    "cards_left_counts": [
+      1,
+      1,
+      2,
+      2
+    ]
+  },
+  "legal": 17716740096,
+  "chosen": 29,
+  "scores": {
+    "29": 160.0,
+    "34": 160.0
+  },
+  "search_cpu": 0.0,
+  "search_wall": 0.0005590000073425472,
+  "decision_index": 3,
+  "hero": 2,
+  "raw_sha256": "6bc08048867776e157f4776d382f67d1b12237c53c2071f460e2193240880fda"
+}

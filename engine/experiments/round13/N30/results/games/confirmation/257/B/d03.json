@@ -1,0 +1,138 @@
+{
+  "method": "B",
+  "clock": "process_time",
+  "address_prefix": [
+    2570000000,
+    20062,
+    257,
+    99,
+    3
+  ],
+  "pilot_batches": 123,
+  "effective_M": 1968,
+  "pilot_cpu": 0.109375,
+  "main_cpu": 0.140625,
+  "sampler_cpu": 0.25,
+  "pilot_wall": 0.13999009999679402,
+  "main_wall": 0.16402239998569712,
+  "sampler_wall": 0.3046069999691099,
+  "pilot_cap_hit": false,
+  "ess": 1043.586263434496,
+  "max_weight": 0.0009612661338944993,
+  "unique_proposals": 1968,
+  "unique_output_worlds": 16,
+  "resampling_u": 0.5402027000842659,
+  "K": 16,
+  "info": {
+    "seat": 1,
+    "n_players": 4,
+    "dealer": 1,
+    "n_cards": 4,
+    "trump": -1,
+    "hand": 2252899325313024,
+    "bids": [
+      [
+        2,
+        1
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "tricks_won": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "current_trick": [
+      [
+        3,
+        1
+      ],
+      [
+        0,
+        3
+      ]
+    ],
+    "history": [
+      [
+        2,
+        50
+      ],
+      [
+        3,
+        39
+      ],
+      [
+        0,
+        47
+      ],
+      [
+        1,
+        44
+      ],
+      [
+        2,
+        13
+      ],
+      [
+        3,
+        18
+      ],
+      [
+        0,
+        31
+      ],
+      [
+        1,
+        29
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        0,
+        3
+      ]
+    ],
+    "trick_winners": [
+      2,
+      3
+    ],
+    "voids": [
+      2,
+      2,
+      0,
+      0
+    ],
+    "phase": 1,
+    "cards_left_counts": [
+      1,
+      2,
+      2,
+      1
+    ]
+  },
+  "legal": 2252899325313024,
+  "chosen": 51,
+  "scores": {
+    "40": 120.0,
+    "51": 160.0
+  },
+  "search_cpu": 0.0,
+  "search_wall": 0.0006356000085361302,
+  "decision_index": 3,
+  "hero": 1,
+  "raw_sha256": "b0cb7cf66cda0cf6eda1c27511c168f07f2a67923de8454f1bf5c44d9b098c26"
+}

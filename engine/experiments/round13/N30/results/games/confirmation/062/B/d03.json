@@ -1,0 +1,138 @@
+{
+  "method": "B",
+  "clock": "process_time",
+  "address_prefix": [
+    2570000000,
+    20062,
+    62,
+    99,
+    3
+  ],
+  "pilot_batches": 87,
+  "effective_M": 1392,
+  "pilot_cpu": 0.109375,
+  "main_cpu": 0.0625,
+  "sampler_cpu": 0.171875,
+  "pilot_wall": 0.09776259999489412,
+  "main_wall": 0.1669156000134535,
+  "sampler_wall": 0.26486100000329316,
+  "pilot_cap_hit": false,
+  "ess": 5.288837602644875,
+  "max_weight": 0.21733908234653412,
+  "unique_proposals": 1391,
+  "unique_output_worlds": 8,
+  "resampling_u": 0.012470785390663042,
+  "K": 16,
+  "info": {
+    "seat": 2,
+    "n_players": 4,
+    "dealer": 1,
+    "n_cards": 4,
+    "trump": -1,
+    "hand": 35184439197696,
+    "bids": [
+      [
+        2,
+        1
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        4
+      ]
+    ],
+    "tricks_won": [
+      1,
+      0,
+      1,
+      0
+    ],
+    "current_trick": [
+      [
+        0,
+        15
+      ],
+      [
+        1,
+        50
+      ]
+    ],
+    "history": [
+      [
+        2,
+        38
+      ],
+      [
+        3,
+        35
+      ],
+      [
+        0,
+        27
+      ],
+      [
+        1,
+        36
+      ],
+      [
+        2,
+        14
+      ],
+      [
+        3,
+        46
+      ],
+      [
+        0,
+        22
+      ],
+      [
+        1,
+        47
+      ],
+      [
+        0,
+        15
+      ],
+      [
+        1,
+        50
+      ]
+    ],
+    "trick_winners": [
+      2,
+      0
+    ],
+    "voids": [
+      0,
+      2,
+      0,
+      2
+    ],
+    "phase": 1,
+    "cards_left_counts": [
+      1,
+      1,
+      2,
+      2
+    ]
+  },
+  "legal": 35184439197696,
+  "chosen": 26,
+  "scores": {
+    "26": 176.0,
+    "45": 176.0
+  },
+  "search_cpu": 0.0,
+  "search_wall": 0.0004097999772056937,
+  "decision_index": 3,
+  "hero": 2,
+  "raw_sha256": "956b70c2d54a9ec1efbbd2573a5ff9a6645ae16df1baebcbd03d63e1a57adf49"
+}

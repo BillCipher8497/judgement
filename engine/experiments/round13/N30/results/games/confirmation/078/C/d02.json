@@ -1,0 +1,138 @@
+{
+  "method": "C",
+  "clock": "process_time",
+  "address_prefix": [
+    2570000000,
+    20062,
+    78,
+    99,
+    2
+  ],
+  "pilot_batches": 20,
+  "effective_M": 320,
+  "pilot_cpu": 0.109375,
+  "main_cpu": 0.09375,
+  "sampler_cpu": 0.203125,
+  "pilot_wall": 0.11988900002324954,
+  "main_wall": 0.1043047999846749,
+  "sampler_wall": 0.22438640001928434,
+  "pilot_cap_hit": false,
+  "ess": 34.54327972637885,
+  "max_weight": 0.06650982550363944,
+  "unique_proposals": 317,
+  "unique_output_worlds": 16,
+  "resampling_u": 0.9939493030677385,
+  "K": 16,
+  "info": {
+    "seat": 2,
+    "n_players": 4,
+    "dealer": 1,
+    "n_cards": 4,
+    "trump": -1,
+    "hand": 149533581377536,
+    "bids": [
+      [
+        2,
+        0
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "tricks_won": [
+      1,
+      0,
+      1,
+      0
+    ],
+    "current_trick": [
+      [
+        0,
+        18
+      ],
+      [
+        1,
+        30
+      ]
+    ],
+    "history": [
+      [
+        2,
+        2
+      ],
+      [
+        3,
+        19
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        40
+      ],
+      [
+        2,
+        8
+      ],
+      [
+        3,
+        32
+      ],
+      [
+        0,
+        10
+      ],
+      [
+        1,
+        16
+      ],
+      [
+        0,
+        18
+      ],
+      [
+        1,
+        30
+      ]
+    ],
+    "trick_winners": [
+      2,
+      0
+    ],
+    "voids": [
+      0,
+      3,
+      0,
+      1
+    ],
+    "phase": 1,
+    "cards_left_counts": [
+      1,
+      1,
+      2,
+      2
+    ]
+  },
+  "legal": 149533581377536,
+  "chosen": 43,
+  "scores": {
+    "43": 0.0,
+    "47": 0.0
+  },
+  "search_cpu": 0.015625,
+  "search_wall": 0.0005278000026009977,
+  "decision_index": 2,
+  "hero": 2,
+  "raw_sha256": "a26d668e23969d9a28a70f493e103bd756064d235988e8018172939170f0887d"
+}

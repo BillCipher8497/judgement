@@ -1,0 +1,138 @@
+{
+  "method": "C",
+  "clock": "process_time",
+  "address_prefix": [
+    2570000000,
+    20062,
+    260,
+    99,
+    2
+  ],
+  "pilot_batches": 18,
+  "effective_M": 288,
+  "pilot_cpu": 0.109375,
+  "main_cpu": 0.078125,
+  "sampler_cpu": 0.1875,
+  "pilot_wall": 0.1021325999754481,
+  "main_wall": 0.09983269998338073,
+  "sampler_wall": 0.20225679996656254,
+  "pilot_cap_hit": false,
+  "ess": 45.335453885738275,
+  "max_weight": 0.07600250460495696,
+  "unique_proposals": 288,
+  "unique_output_worlds": 15,
+  "resampling_u": 0.40835457501649053,
+  "K": 16,
+  "info": {
+    "seat": 0,
+    "n_players": 4,
+    "dealer": 1,
+    "n_cards": 4,
+    "trump": -1,
+    "hand": 4398113619968,
+    "bids": [
+      [
+        2,
+        4
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "tricks_won": [
+      0,
+      0,
+      2,
+      0
+    ],
+    "current_trick": [
+      [
+        2,
+        19
+      ],
+      [
+        3,
+        45
+      ]
+    ],
+    "history": [
+      [
+        2,
+        12
+      ],
+      [
+        3,
+        8
+      ],
+      [
+        0,
+        11
+      ],
+      [
+        1,
+        40
+      ],
+      [
+        2,
+        24
+      ],
+      [
+        3,
+        47
+      ],
+      [
+        0,
+        36
+      ],
+      [
+        1,
+        16
+      ],
+      [
+        2,
+        19
+      ],
+      [
+        3,
+        45
+      ]
+    ],
+    "trick_winners": [
+      2,
+      2
+    ],
+    "voids": [
+      2,
+      1,
+      0,
+      2
+    ],
+    "phase": 1,
+    "cards_left_counts": [
+      2,
+      2,
+      1,
+      1
+    ]
+  },
+  "legal": 4398113619968,
+  "chosen": 42,
+  "scores": {
+    "26": 150.0,
+    "42": 160.0
+  },
+  "search_cpu": 0.0,
+  "search_wall": 0.0006594000151380897,
+  "decision_index": 2,
+  "hero": 0,
+  "raw_sha256": "79c7c4455cc89dc36a97c868f07797f3c23f79b19ea6c39bcdfbc80754b4bfa2"
+}

@@ -1,0 +1,138 @@
+{
+  "method": "P",
+  "clock": "process_time",
+  "address_prefix": [
+    2560000000,
+    20062,
+    18,
+    99,
+    3
+  ],
+  "pilot_batches": 42,
+  "effective_M": 672,
+  "pilot_cpu": 0.109375,
+  "main_cpu": 0.171875,
+  "sampler_cpu": 0.28125,
+  "pilot_wall": 0.14737439999589697,
+  "main_wall": 0.20947479997994378,
+  "sampler_wall": 0.3571551999775693,
+  "pilot_cap_hit": false,
+  "ess": 672.0000000000002,
+  "max_weight": 0.001488095238095238,
+  "unique_proposals": 672,
+  "unique_output_worlds": 16,
+  "resampling_u": 0.43802821175366546,
+  "K": 16,
+  "info": {
+    "seat": 2,
+    "n_players": 4,
+    "dealer": 1,
+    "n_cards": 4,
+    "trump": -1,
+    "hand": 1125900980584448,
+    "bids": [
+      [
+        2,
+        0
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "tricks_won": [
+      1,
+      0,
+      0,
+      1
+    ],
+    "current_trick": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        7
+      ]
+    ],
+    "history": [
+      [
+        2,
+        27
+      ],
+      [
+        3,
+        38
+      ],
+      [
+        0,
+        21
+      ],
+      [
+        1,
+        32
+      ],
+      [
+        3,
+        14
+      ],
+      [
+        0,
+        19
+      ],
+      [
+        1,
+        16
+      ],
+      [
+        2,
+        48
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        7
+      ]
+    ],
+    "trick_winners": [
+      3,
+      0
+    ],
+    "voids": [
+      4,
+      0,
+      2,
+      0
+    ],
+    "phase": 1,
+    "cards_left_counts": [
+      1,
+      1,
+      2,
+      2
+    ]
+  },
+  "legal": 1125900980584448,
+  "chosen": 50,
+  "scores": {
+    "30": 140.0,
+    "50": 160.0
+  },
+  "search_cpu": 0.0,
+  "search_wall": 0.0006340999971143901,
+  "decision_index": 3,
+  "hero": 2,
+  "raw_sha256": "8ef35b115f51649bcba3e935e3d2308647c5fd9f6e133d74929e8a11b0b45045"
+}

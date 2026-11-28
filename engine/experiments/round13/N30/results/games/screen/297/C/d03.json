@@ -1,0 +1,138 @@
+{
+  "method": "C",
+  "clock": "process_time",
+  "address_prefix": [
+    2560000000,
+    20062,
+    297,
+    99,
+    3
+  ],
+  "pilot_batches": 8,
+  "effective_M": 128,
+  "pilot_cpu": 0.109375,
+  "main_cpu": 0.0625,
+  "sampler_cpu": 0.171875,
+  "pilot_wall": 0.1117641999735497,
+  "main_wall": 0.11126890004379675,
+  "sampler_wall": 0.22326970001449808,
+  "pilot_cap_hit": false,
+  "ess": 16.883332233372432,
+  "max_weight": 0.1320148828316057,
+  "unique_proposals": 128,
+  "unique_output_worlds": 13,
+  "resampling_u": 0.24659120908257814,
+  "K": 16,
+  "info": {
+    "seat": 1,
+    "n_players": 4,
+    "dealer": 1,
+    "n_cards": 4,
+    "trump": -1,
+    "hand": 281475245146112,
+    "bids": [
+      [
+        2,
+        0
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "tricks_won": [
+      1,
+      0,
+      0,
+      1
+    ],
+    "current_trick": [
+      [
+        3,
+        18
+      ],
+      [
+        0,
+        21
+      ]
+    ],
+    "history": [
+      [
+        2,
+        1
+      ],
+      [
+        3,
+        10
+      ],
+      [
+        0,
+        11
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        0,
+        41
+      ],
+      [
+        1,
+        39
+      ],
+      [
+        2,
+        42
+      ],
+      [
+        3,
+        43
+      ],
+      [
+        3,
+        18
+      ],
+      [
+        0,
+        21
+      ]
+    ],
+    "trick_winners": [
+      0,
+      3
+    ],
+    "voids": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "phase": 1,
+    "cards_left_counts": [
+      1,
+      2,
+      2,
+      1
+    ]
+  },
+  "legal": 281475245146112,
+  "chosen": 48,
+  "scores": {
+    "28": 140.0,
+    "48": 160.0
+  },
+  "search_cpu": 0.0,
+  "search_wall": 0.0011500000255182385,
+  "decision_index": 3,
+  "hero": 1,
+  "raw_sha256": "5e2df0d9e08c6500264e458e2dd962f01260d75ae769c6c5a117bc7dfbf12a98"
+}

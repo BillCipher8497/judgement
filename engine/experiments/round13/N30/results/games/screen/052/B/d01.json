@@ -1,0 +1,146 @@
+{
+  "method": "B",
+  "clock": "process_time",
+  "address_prefix": [
+    2560000000,
+    20062,
+    52,
+    99,
+    1
+  ],
+  "pilot_batches": 76,
+  "effective_M": 1216,
+  "pilot_cpu": 0.109375,
+  "main_cpu": 0.09375,
+  "sampler_cpu": 0.203125,
+  "pilot_wall": 0.09912680002162233,
+  "main_wall": 0.09757639997405931,
+  "sampler_wall": 0.1970829000347294,
+  "pilot_cap_hit": false,
+  "ess": 607.2794703062112,
+  "max_weight": 0.001653875426474101,
+  "unique_proposals": 1193,
+  "unique_output_worlds": 16,
+  "resampling_u": 0.7901686161839219,
+  "K": 16,
+  "info": {
+    "seat": 0,
+    "n_players": 4,
+    "dealer": 1,
+    "n_cards": 4,
+    "trump": -1,
+    "hand": 2105344,
+    "bids": [
+      [
+        2,
+        0
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "tricks_won": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "current_trick": [
+      [
+        1,
+        15
+      ],
+      [
+        2,
+        14
+      ],
+      [
+        3,
+        41
+      ]
+    ],
+    "history": [
+      [
+        2,
+        0
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        0,
+        50
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        3,
+        40
+      ],
+      [
+        0,
+        46
+      ],
+      [
+        1,
+        48
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        1,
+        15
+      ],
+      [
+        2,
+        14
+      ],
+      [
+        3,
+        41
+      ]
+    ],
+    "trick_winners": [
+      3,
+      1
+    ],
+    "voids": [
+      1,
+      0,
+      8,
+      2
+    ],
+    "phase": 1,
+    "cards_left_counts": [
+      2,
+      1,
+      1,
+      1
+    ]
+  },
+  "legal": 2105344,
+  "chosen": 13,
+  "scores": {
+    "13": 160.0,
+    "21": 0.0
+  },
+  "search_cpu": 0.0,
+  "search_wall": 0.0007024999940767884,
+  "decision_index": 1,
+  "hero": 0,
+  "raw_sha256": "43fee62f21c6f5456de692101efbde7481d880dc1326f76034280b0947520598"
+}

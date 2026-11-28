@@ -1,0 +1,138 @@
+{
+  "method": "B",
+  "clock": "process_time",
+  "address_prefix": [
+    2570000000,
+    20062,
+    115,
+    99,
+    3
+  ],
+  "pilot_batches": 65,
+  "effective_M": 1040,
+  "pilot_cpu": 0.109375,
+  "main_cpu": 0.078125,
+  "sampler_cpu": 0.1875,
+  "pilot_wall": 0.12460829998599365,
+  "main_wall": 0.09069989999989048,
+  "sampler_wall": 0.2156886999728158,
+  "pilot_cap_hit": false,
+  "ess": 31.727337722172837,
+  "max_weight": 0.03296421924858514,
+  "unique_proposals": 1038,
+  "unique_output_worlds": 16,
+  "resampling_u": 0.18838543620008752,
+  "K": 16,
+  "info": {
+    "seat": 3,
+    "n_players": 4,
+    "dealer": 1,
+    "n_cards": 4,
+    "trump": -1,
+    "hand": 4398113619968,
+    "bids": [
+      [
+        2,
+        1
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "tricks_won": [
+      0,
+      1,
+      1,
+      0
+    ],
+    "current_trick": [
+      [
+        1,
+        4
+      ],
+      [
+        2,
+        49
+      ]
+    ],
+    "history": [
+      [
+        2,
+        37
+      ],
+      [
+        3,
+        36
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        35
+      ],
+      [
+        2,
+        20
+      ],
+      [
+        3,
+        8
+      ],
+      [
+        0,
+        18
+      ],
+      [
+        1,
+        23
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        2,
+        49
+      ]
+    ],
+    "trick_winners": [
+      2,
+      1
+    ],
+    "voids": [
+      4,
+      0,
+      1,
+      2
+    ],
+    "phase": 1,
+    "cards_left_counts": [
+      2,
+      1,
+      1,
+      2
+    ]
+  },
+  "legal": 4398113619968,
+  "chosen": 42,
+  "scores": {
+    "26": 150.0,
+    "42": 160.0
+  },
+  "search_cpu": 0.015625,
+  "search_wall": 0.0007322000456042588,
+  "decision_index": 3,
+  "hero": 3,
+  "raw_sha256": "01b0b92aa74f5d8c67aad49e3af9fd71c3e79dad3ce0c889950d00b0ff840c9d"
+}

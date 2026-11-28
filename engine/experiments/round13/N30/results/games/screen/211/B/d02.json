@@ -1,0 +1,146 @@
+{
+  "method": "B",
+  "clock": "process_time",
+  "address_prefix": [
+    2560000000,
+    20062,
+    211,
+    99,
+    2
+  ],
+  "pilot_batches": 92,
+  "effective_M": 1472,
+  "pilot_cpu": 0.109375,
+  "main_cpu": 0.078125,
+  "sampler_cpu": 0.1875,
+  "pilot_wall": 0.10895780002465472,
+  "main_wall": 0.10842369997408241,
+  "sampler_wall": 0.21770020003896207,
+  "pilot_cap_hit": false,
+  "ess": 86.81341345840214,
+  "max_weight": 0.01207370337879752,
+  "unique_proposals": 1393,
+  "unique_output_worlds": 16,
+  "resampling_u": 0.19278554974185358,
+  "K": 16,
+  "info": {
+    "seat": 3,
+    "n_players": 4,
+    "dealer": 1,
+    "n_cards": 4,
+    "trump": -1,
+    "hand": 2560,
+    "bids": [
+      [
+        2,
+        0
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "tricks_won": [
+      2,
+      0,
+      0,
+      0
+    ],
+    "current_trick": [
+      [
+        0,
+        18
+      ],
+      [
+        1,
+        42
+      ],
+      [
+        2,
+        35
+      ]
+    ],
+    "history": [
+      [
+        2,
+        31
+      ],
+      [
+        3,
+        28
+      ],
+      [
+        0,
+        36
+      ],
+      [
+        1,
+        29
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        1,
+        15
+      ],
+      [
+        2,
+        49
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        0,
+        18
+      ],
+      [
+        1,
+        42
+      ],
+      [
+        2,
+        35
+      ]
+    ],
+    "trick_winners": [
+      0,
+      0
+    ],
+    "voids": [
+      0,
+      3,
+      3,
+      0
+    ],
+    "phase": 1,
+    "cards_left_counts": [
+      1,
+      1,
+      1,
+      2
+    ]
+  },
+  "legal": 2560,
+  "chosen": 9,
+  "scores": {
+    "9": 140.0,
+    "11": 140.0
+  },
+  "search_cpu": 0.0,
+  "search_wall": 0.0004940999788232148,
+  "decision_index": 2,
+  "hero": 3,
+  "raw_sha256": "68aa0361d8e2bb1505eb6501c802b62aea876073e06da393dbd5a1824be60607"
+}

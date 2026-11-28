@@ -1,0 +1,173 @@
+{
+  "method": "P",
+  "clock": "process_time",
+  "address_prefix": [
+    2560000000,
+    20062,
+    173,
+    99,
+    4
+  ],
+  "pilot_batches": 25,
+  "effective_M": 400,
+  "pilot_cpu": 0.109375,
+  "main_cpu": 0.078125,
+  "sampler_cpu": 0.1875,
+  "pilot_wall": 0.09989559999667108,
+  "main_wall": 0.15123550000134856,
+  "sampler_wall": 0.25147580000339076,
+  "pilot_cap_hit": false,
+  "ess": 399.99999999999994,
+  "max_weight": 0.0025,
+  "unique_proposals": 400,
+  "unique_output_worlds": 16,
+  "resampling_u": 0.28572915143590427,
+  "K": 16,
+  "info": {
+    "seat": 1,
+    "n_players": 4,
+    "dealer": 3,
+    "n_cards": 8,
+    "trump": -1,
+    "hand": 578,
+    "bids": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        3,
+        0
+      ]
+    ],
+    "tricks_won": [
+      0,
+      1,
+      4,
+      0
+    ],
+    "current_trick": [],
+    "history": [
+      [
+        0,
+        13
+      ],
+      [
+        1,
+        49
+      ],
+      [
+        2,
+        22
+      ],
+      [
+        3,
+        21
+      ],
+      [
+        2,
+        37
+      ],
+      [
+        3,
+        34
+      ],
+      [
+        0,
+        10
+      ],
+      [
+        1,
+        29
+      ],
+      [
+        2,
+        38
+      ],
+      [
+        3,
+        28
+      ],
+      [
+        0,
+        19
+      ],
+      [
+        1,
+        27
+      ],
+      [
+        2,
+        50
+      ],
+      [
+        3,
+        39
+      ],
+      [
+        0,
+        42
+      ],
+      [
+        1,
+        44
+      ],
+      [
+        2,
+        40
+      ],
+      [
+        3,
+        24
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        1,
+        41
+      ]
+    ],
+    "trick_winners": [
+      2,
+      2,
+      2,
+      2,
+      1
+    ],
+    "voids": [
+      12,
+      2,
+      0,
+      8
+    ],
+    "phase": 1,
+    "cards_left_counts": [
+      3,
+      3,
+      3,
+      3
+    ]
+  },
+  "legal": 578,
+  "chosen": 1,
+  "scores": {
+    "1": 0.0,
+    "6": 0.0,
+    "9": 0.0
+  },
+  "search_cpu": 0.015625,
+  "search_wall": 0.00222540000686422,
+  "decision_index": 4,
+  "hero": 1,
+  "raw_sha256": "57bfa231b7361efffc05124fb0dddc27933a76ee5d1cb81f57d60eefa0e75a2a"
+}

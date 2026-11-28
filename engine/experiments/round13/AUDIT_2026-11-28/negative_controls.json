@@ -1,0 +1,31 @@
+{
+ "unperturbed": {
+  "entries": 5040,
+  "mismatches": 0,
+  "problems": 0
+ },
+ "one_entry_changed": {
+  "detected": true,
+  "msg": [
+   "ctl S3R4n3_t-1/1965: 1 payoff entries differ, e.g. world 7 action 1: mine 10 stored 11"
+  ]
+ },
+ "actions_reversed": {
+  "detected": true,
+  "msg": [
+   "ctl S3R4n3_t-1/1965: actions [np.int64(5), np.int64(4), np.int64(2)] != mine [2, 4, 5]"
+  ]
+ },
+ "world_hands_swapped": {
+  "detected": true,
+  "msg": [
+   "ctl S3R4n3_t-1/1965: my structural world list differs from the stored hands"
+  ]
+ },
+ "row_dropped": {
+  "detected": true,
+  "msg": [
+   "ctl S3R4n3_t-1/1965: 1680 structural worlds, stored table has 1679 rows"
+  ]
+ }
+}

@@ -163,3 +163,144 @@ records the 2026-11-20 audit rests on — N11's certificates, N12's integer acti
 tables, N13's rational certificates and N15's enumeration — are published in
 full. Some published tasks can therefore be read and checked but not re-run end
 to end from this tree alone.
+
+
+## Published addition — 2026-11-28: the boundary track's audit is complete, and the payoff tables are independently re-derived
+
+Two external audits are recorded here. `CLAUDE_AUDIT_2026-11-27.md` covers the
+round13 boundary track (R0 and N20 through N29) and the proofs M20 through M24;
+`CLAUDE_AUDIT_2026-11-28.md` covers the two remaining tasks and closes the one
+weakness the first audit left open. Every verdict was reached by recomputation
+from the saved arrays with readers written for the audit, importing none of the
+task code and rerunning no task verifier.
+
+### The payoff tables are no longer a single point of failure
+
+Every exact result in rounds 12 and 13 rests on tables of integer scores
+Q(w,a): the hero's final round score for each hidden world and legal action,
+under a fixed private heuristic continuation. Until 2026-11-28 those tables had
+only ever been checked against structural invariants, which catch a corrupted
+table but not a subtly wrong rule.
+
+`engine/experiments/round13/AUDIT_2026-11-28/rederive_payoffs.py` is a second
+implementation that shares no code with the `judgement` package or with any
+round12 or round13 task module. It writes out for itself the toy rules (deck
+layout, follow-suit legality, the trump-then-led-suit trick comparison, the
+dealer hook, exact-hit scoring), the 20-byte context decoder, the
+structural-world enumeration from the hero's hand and the observed voids, and
+the fixed target-aware continuation including its trick-win probability and
+tie-breaks. It then recomputed every stored entry.
+
+**778,644 integer entries over 1,951 tables, zero mismatches:** N22 all 64
+multi-step contexts (113,060), N27 all 256 (463,102), N12 all 1,375 one-step
+tables (49,126) and 256 sampled N31 held tables (153,356). Coverage is complete
+for the first three — every stored array in those trees. The stored world-hand
+arrays, owner matrices, unseen-card lists and legal-action lists reproduced
+exactly as well, and four deliberately corrupted inputs were each detected
+(`negative_controls.json`). These are exhaustive integer recomputations over
+fixed finite sets and carry **no sampling interval**. The earlier wording
+"checked by invariants, not re-derived from the engine" is retired.
+
+### N30 — equal-CPU policy games (validated with changes)
+
+`engine/experiments/round13/N30/` publishes the first full-game test of the
+belief-in-search question at matched compute. One hero in seat g mod 4 against
+three target-aware opponents over the full 25-round ladder, searching by PIMC
+MaxN over K=16 resampled worlds, on non-forced decisions with at most three
+cards in no-trump rounds — and playing the heuristic elsewhere, so the arms are
+identical away from searched decisions. Process CPU, predeclared as the
+governing clock before any draw, is matched per decision by an independent
+pilot.
+
+The primary contrast C−B (learned proposal against the uniform-proposal
+bid-likelihood sampler, same target) is **−0.2966667 [−0.8512573, +0.2579240]**
+on the screen stage and **−0.5600000 [−1.1194044, −0.0005956]** on the
+confirmation, n=300 paired games each, four-seat stratified
+Welch–Satterthwaite t95. The predeclared rule requires both intervals on one
+side of zero, so the reading is **no replicated difference** — not an
+equivalence claim. The contrast is CPU-matched at game level in both stages
+(C/B 1.0211 [1.0096, 1.0326] and 1.0205 [1.0089, 1.0321]), and the learned
+proposal's effective sample size is far lower, about 140 against 530. A
+secondary contrast, searching with the learned belief as the target rather than
+as an importance proposal, is above zero in both stages (+0.803 [+0.287,
++1.319]; +0.533 [+0.0002, +1.066]); three secondary contrasts were tested
+without correction and the confirmation bound is marginal, so it is a weak
+indication only.
+
+The audit read every per-game record and **all 13,690 per-decision records at
+full depth** and found 0 problems. It also confirmed that the protocol's
+pre-data amendment sits inside the freeze commit itself rather than being added
+later, so the primary rule was not reinterpreted after the confirmation
+interval came back close to zero. Two corrections were applied: the run is
+**1,806 games** (1,800 of them scientific), not the 5,400 first written, and the
+primary's confirmation sign is decided by six ten-thousandths of a point and
+should not be leaned on.
+
+CPU matching is not wall-clock matching, so no latency claim follows. One
+shared-load host, one hero against three target-aware opponents, no-trump search
+on at most three cards.
+
+### N31 — matched learners at the boundary (validated with changes)
+
+`engine/experiments/round13/N31/` asks whether a trained belief can exploit the
+boundary the exact results locate. Three learners share an encoder, an
+optimizer and their data: a product belief trained on card-holder marginals
+(A), the same family trained on the joint posterior likelihood (B), and a
+four-component mixture of products trained on the joint likelihood (C), five
+seeds each, on 8,000 training keys split by own hand so that no hand straddles
+two splits. Every key id used by the earlier exact tasks — 447 of them — is
+excluded, and the known counterexamples are never seen.
+
+The predeclared primary, mean exact decision regret C−A on decision-relevant
+held keys, is **−0.01633 [−0.04243, +0.00977]** on the screen (283 keys, 17
+hands) and **−0.03251 [−0.05885, −0.00618]** on the confirmation (336, 26),
+own-hand cluster-robust t95: **no replicated difference**. B−A and C−B likewise
+do not replicate, though both the richer objective and the richer family trend
+the expected way in every column.
+
+The more useful finding is the size of the error. The learners' mean regret is
+**0.086 to 0.119** against **0.011 and 0.018** for the ideal product belief on
+the same keys, with wrong choices at 3–4% against 5/283 and 3/336, and joint KL
+of 0.85 to 1.11 nats. A uniform belief is worse still (0.272 [0.038, 0.505];
+0.256 [0.077, 0.435]), so the measure has power. Fitting a belief **per key**
+reaches mean KL 0.378 for the product family and 0.014 for the mixture family on
+the same held keys, so the mixture family can represent these posteriors almost
+exactly and an amortized learner of either family sits roughly a factor of three
+from its own family's floor. **At this scale, learning error is 5 to 10 times the
+effect the boundary creates.**
+
+The audit re-forwarded all **2,048 held keys across all 15 fits** from the raw
+weight tensors with an independent forward pass and exact rational regret; all
+30,720 choices, regrets, KL values and marginal errors matched, with 0 problems.
+It confirmed the pre-fit correction precedes every fit and that the excluded ids
+and known witnesses are absent from every split. One reporting correction was
+applied: "a per-key fit reaches KL 0.03" is a statement about the **mixture**
+family, and the product arms' own family floor on held keys is 0.378, so
+amortisation rather than family capacity accounts for most of their gap.
+
+**Every one of the 15 fits selected the top epoch of its {10, 20, 40} grid with
+validation loss still falling.** The grid was frozen before the data and was not
+extended afterwards, so this comparison is between under-trained pipelines and
+supports no convergence or capacity conclusion. `round13/N32/PROTOCOL.md`
+predeclares the follow-up that asks whether that gap is a budget artifact; it
+has drawn no seeds and run no compute.
+
+These are results on one toy no-trump condition under a fixed private
+continuation, with amortized learners over observable features and few held
+hands. They are not prevalence estimates, not 52-card results and not game
+scores.
+
+### What is withheld here
+
+Round12's N4, N5, N6 and N7 still have no external verdict and stay local, and
+round13's N18 stays held because its results quote N4's interval. The paper
+draft is local. N30's 276 MB of per-decision proposal arrays and N31's 46 MB
+per-key data cache are excluded as regenerable bulk, following the convention
+earlier rounds set; N30's per-decision metadata, which records each decision's
+choice, scores, timings, diagnostics and the SHA-256 of its array file, is
+published in full, so the published tree can be read and checked but the
+sampler arrays themselves cannot be re-verified from it alone. N31's 15
+trained weight files are published (4.3 MB), unlike round12's weights,
+because they are the direct evidence the audit re-forwarded: the N31 result
+can be recomputed from them once the per-key cache is regenerated from the
+frozen corpus and the published selection.

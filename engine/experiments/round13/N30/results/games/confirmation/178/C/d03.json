@@ -1,0 +1,138 @@
+{
+  "method": "C",
+  "clock": "process_time",
+  "address_prefix": [
+    2570000000,
+    20062,
+    178,
+    99,
+    3
+  ],
+  "pilot_batches": 17,
+  "effective_M": 272,
+  "pilot_cpu": 0.109375,
+  "main_cpu": 0.03125,
+  "sampler_cpu": 0.140625,
+  "pilot_wall": 0.11115419998532161,
+  "main_wall": 0.12188550003338605,
+  "sampler_wall": 0.2331449000048451,
+  "pilot_cap_hit": false,
+  "ess": 2.320276302961498,
+  "max_weight": 0.6071478929836508,
+  "unique_proposals": 272,
+  "unique_output_worlds": 4,
+  "resampling_u": 0.40796264079607736,
+  "K": 16,
+  "info": {
+    "seat": 2,
+    "n_players": 4,
+    "dealer": 1,
+    "n_cards": 4,
+    "trump": -1,
+    "hand": 25769803776,
+    "bids": [
+      [
+        2,
+        0
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "tricks_won": [
+      1,
+      1,
+      0,
+      0
+    ],
+    "current_trick": [
+      [
+        0,
+        21
+      ],
+      [
+        1,
+        24
+      ]
+    ],
+    "history": [
+      [
+        2,
+        4
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        0,
+        43
+      ],
+      [
+        1,
+        7
+      ],
+      [
+        1,
+        31
+      ],
+      [
+        2,
+        32
+      ],
+      [
+        3,
+        18
+      ],
+      [
+        0,
+        35
+      ],
+      [
+        0,
+        21
+      ],
+      [
+        1,
+        24
+      ]
+    ],
+    "trick_winners": [
+      1,
+      0
+    ],
+    "voids": [
+      1,
+      0,
+      0,
+      4
+    ],
+    "phase": 1,
+    "cards_left_counts": [
+      1,
+      1,
+      2,
+      2
+    ]
+  },
+  "legal": 25769803776,
+  "chosen": 33,
+  "scores": {
+    "33": 160.0,
+    "34": 160.0
+  },
+  "search_cpu": 0.0,
+  "search_wall": 0.00034410000080242753,
+  "decision_index": 3,
+  "hero": 2,
+  "raw_sha256": "3cd5cf456d8ca973a40e1eea644584b46c39d82f5e7b5a7afdb26e2200ed946e"
+}

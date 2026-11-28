@@ -1,0 +1,34 @@
+  train (same 64 as the self-check) 16/64
+  train (same 64 as the self-check) 32/64
+  train (same 64 as the self-check) 48/64
+  train (same 64 as the self-check) 64/64
+{
+ "label": "train (same 64 as the self-check)",
+ "n_keys": 64,
+ "product_KL_mean": 0.25503289659735306,
+ "product_KL_max": 1.9842533668935611,
+ "mixture4_KL_mean": 0.013612953207831666,
+ "mixture4_KL_max": 0.2686032009659023,
+ "max_final_grad_norm": 1.1963457251194008e-07,
+ "min_product_KL": -2.653433028854124e-14,
+ "min_mixture_KL": 1.3858344715567128e-05
+}
+  screen (held) 16/64
+  screen (held) 32/64
+  screen (held) 48/64
+  screen (held) 64/64
+{
+ "label": "screen (held)",
+ "n_keys": 64,
+ "product_KL_mean": 0.3783919350590628,
+ "product_KL_max": 2.1972245773362182,
+ "mixture4_KL_mean": 0.013860892262824097,
+ "mixture4_KL_max": 0.8840266343220393,
+ "max_final_grad_norm": 2.1215937395390113e-07,
+ "min_product_KL": -1.0436096431476471e-14,
+ "min_mixture_KL": 1.3369194520329586e-05
+}
+{
+ "capacity_product_KL_mean": 0.25503405965136244,
+ "capacity_mixture4_KL_mean": 0.030367423809040242
+}

@@ -1,0 +1,146 @@
+{
+  "method": "B",
+  "clock": "process_time",
+  "address_prefix": [
+    2570000000,
+    20062,
+    137,
+    99,
+    3
+  ],
+  "pilot_batches": 114,
+  "effective_M": 1824,
+  "pilot_cpu": 0.109375,
+  "main_cpu": 0.140625,
+  "sampler_cpu": 0.25,
+  "pilot_wall": 0.09958009998081252,
+  "main_wall": 0.16626829997403547,
+  "sampler_wall": 0.26618859998416156,
+  "pilot_cap_hit": false,
+  "ess": 921.1165322564115,
+  "max_weight": 0.0010892541302538648,
+  "unique_proposals": 1759,
+  "unique_output_worlds": 16,
+  "resampling_u": 0.6677471112422008,
+  "K": 16,
+  "info": {
+    "seat": 1,
+    "n_players": 4,
+    "dealer": 1,
+    "n_cards": 4,
+    "trump": -1,
+    "hand": 137472507904,
+    "bids": [
+      [
+        2,
+        0
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "tricks_won": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "current_trick": [
+      [
+        2,
+        44
+      ],
+      [
+        3,
+        36
+      ],
+      [
+        0,
+        29
+      ]
+    ],
+    "history": [
+      [
+        2,
+        4
+      ],
+      [
+        3,
+        10
+      ],
+      [
+        0,
+        50
+      ],
+      [
+        1,
+        45
+      ],
+      [
+        3,
+        41
+      ],
+      [
+        0,
+        40
+      ],
+      [
+        1,
+        28
+      ],
+      [
+        2,
+        48
+      ],
+      [
+        2,
+        44
+      ],
+      [
+        3,
+        36
+      ],
+      [
+        0,
+        29
+      ]
+    ],
+    "trick_winners": [
+      3,
+      2
+    ],
+    "voids": [
+      9,
+      9,
+      0,
+      8
+    ],
+    "phase": 1,
+    "cards_left_counts": [
+      1,
+      2,
+      1,
+      1
+    ]
+  },
+  "legal": 137472507904,
+  "chosen": 25,
+  "scores": {
+    "25": 0.0,
+    "37": 0.0
+  },
+  "search_cpu": 0.0,
+  "search_wall": 0.0005822000093758106,
+  "decision_index": 3,
+  "hero": 1,
+  "raw_sha256": "0e384e1c3fcfaf32a22c6f3dc76b867b8ee5b8871c646d1f4e9ea9752e271cf8"
+}

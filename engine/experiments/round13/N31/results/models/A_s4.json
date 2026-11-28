@@ -1,0 +1,26 @@
+{
+ "arm": "A",
+ "K": 1,
+ "objective": "marginal_ce",
+ "seed": 4,
+ "selected_epoch": 40,
+ "val_loss": 4.473233797033027,
+ "trace": [
+  {
+   "epoch": 10,
+   "val_loss": 4.9294086086018964
+  },
+  {
+   "epoch": 20,
+   "val_loss": 4.673227736586165
+  },
+  {
+   "epoch": 40,
+   "val_loss": 4.473233797033027
+  }
+ ],
+ "model_sha256": "31df8b3803f8e838ca4da8b3773f649e6564f8d34bf63bb304b64ae36f3903b9",
+ "torch": "2.15.0+cpu",
+ "numpy": "2.5.4",
+ "utc": "2026-11-27T18:48:18.250374+00:00"
+}

@@ -1,0 +1,138 @@
+{
+  "method": "B",
+  "clock": "process_time",
+  "address_prefix": [
+    2560000000,
+    20062,
+    167,
+    99,
+    1
+  ],
+  "pilot_batches": 77,
+  "effective_M": 1232,
+  "pilot_cpu": 0.109375,
+  "main_cpu": 0.0625,
+  "sampler_cpu": 0.171875,
+  "pilot_wall": 0.10796160000609234,
+  "main_wall": 0.0849572999868542,
+  "sampler_wall": 0.1931025999947451,
+  "pilot_cap_hit": false,
+  "ess": 21.479880174642933,
+  "max_weight": 0.049492775985952094,
+  "unique_proposals": 1232,
+  "unique_output_worlds": 16,
+  "resampling_u": 0.5785067310644324,
+  "K": 16,
+  "info": {
+    "seat": 3,
+    "n_players": 4,
+    "dealer": 1,
+    "n_cards": 4,
+    "trump": -1,
+    "hand": 844424930131968,
+    "bids": [
+      [
+        2,
+        0
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "tricks_won": [
+      0,
+      2,
+      0,
+      0
+    ],
+    "current_trick": [
+      [
+        1,
+        46
+      ],
+      [
+        2,
+        32
+      ]
+    ],
+    "history": [
+      [
+        2,
+        41
+      ],
+      [
+        3,
+        43
+      ],
+      [
+        0,
+        39
+      ],
+      [
+        1,
+        44
+      ],
+      [
+        1,
+        11
+      ],
+      [
+        2,
+        21
+      ],
+      [
+        3,
+        26
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        46
+      ],
+      [
+        2,
+        32
+      ]
+    ],
+    "trick_winners": [
+      1,
+      1
+    ],
+    "voids": [
+      0,
+      0,
+      9,
+      1
+    ],
+    "phase": 1,
+    "cards_left_counts": [
+      2,
+      1,
+      1,
+      2
+    ]
+  },
+  "legal": 844424930131968,
+  "chosen": 48,
+  "scores": {
+    "48": 20.0,
+    "49": 20.0
+  },
+  "search_cpu": 0.0,
+  "search_wall": 0.0005168999778106809,
+  "decision_index": 1,
+  "hero": 3,
+  "raw_sha256": "8bdb9f49196d6603fabe362f86d1f5e295314c36c6e34eea43f012a48a5d5e08"
+}

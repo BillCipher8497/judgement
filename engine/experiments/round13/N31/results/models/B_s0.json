@@ -1,0 +1,26 @@
+{
+ "arm": "B",
+ "K": 1,
+ "objective": "joint_nll",
+ "seed": 0,
+ "selected_epoch": 40,
+ "val_loss": 2.7695823352827356,
+ "trace": [
+  {
+   "epoch": 10,
+   "val_loss": 3.08826739532472
+  },
+  {
+   "epoch": 20,
+   "val_loss": 2.871434549296984
+  },
+  {
+   "epoch": 40,
+   "val_loss": 2.7695823352827356
+  }
+ ],
+ "model_sha256": "4422a3e918ab293f917411aa81c03c4cbe22655fba9a1854c72634642695eeee",
+ "torch": "2.15.0+cpu",
+ "numpy": "2.5.4",
+ "utc": "2026-11-27T18:49:43.040495+00:00"
+}

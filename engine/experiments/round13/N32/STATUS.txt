@@ -1,0 +1,16 @@
+# N32 — append-only checkpoints
+
+2026-11-28T09:00:00+00:00 N32 OPENED as a predeclared proposal. PROTOCOL.md written before any
+ data, fit or seed draw. Question: is N31's learner gap a training-budget artifact or structural?
+ New protocol and fresh seeds; N31's grid, models and numbers are untouched. Bases reserved but
+ UNDRAWN: split 2600000000, optimizer 2610000000, domain 0x4E60.
+
+2026-11-28T09:06:40+00:00 N32 collision check PASSED: 0 collisions against 3,159,477 recorded
+ states across 18 seed files, 0 whole-integer token hits across the tracked tree and 9,051
+ untracked text files. 15 optimizer roots and 90 child states reserved, not drawn.
+ See results/preflight.json.
+
+2026-11-28T09:06:40+00:00 N32 NOT LAUNCHED. No absolute hard stop has been recorded, so no compute
+ may start. Per PROTOCOL.md the next session must (1) record a fresh absolute UTC hard stop here,
+ (2) commit the sources before any data, (3) run the resource gate, and (4) record a scope failure
+ rather than reduce the budget, grid, seeds or n if the forecast does not fit.
